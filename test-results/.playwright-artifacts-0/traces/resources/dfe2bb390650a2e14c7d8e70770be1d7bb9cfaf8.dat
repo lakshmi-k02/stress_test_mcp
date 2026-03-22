@@ -1,0 +1,40 @@
+<div class="audiences_survey_top_blk_right_area audience_status_change_btn">
+    <div class="survey_Dots_event audience_menu_no_action" data-audience-id="{{id}}">
+        {{# show_setup }}
+        <button class="mo_status_btn primary_btn audiences_setUp_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-gear"></i>
+            <translatable>Pending Launch</translatable>
+        </button>
+        {{/ show_setup }}
+        {{# show_active }}
+        <button class="mo_status_btn primary_btn live_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-circle"></i>
+            <span><translatable>Active</translatable></span>
+        </button>
+        {{/ show_active }}
+        {{# show_paused }}
+        <button class="mo_status_btn primary_btn paused_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-circle-pause"></i>
+            <span><translatable>Paused</translatable></span>
+        </button>
+        {{/ show_paused }}
+        {{# show_suspended }}
+        <button class="mo_status_btn primary_btn suspended_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-warning"></i>
+            <span><translatable>Suspended</translatable></span>
+        </button>
+        {{/ show_suspended }}
+        {{# show_stopped }}
+        <button class="mo_status_btn primary_btn finished_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-square"></i>
+            <span><translatable>Stopped</translatable></span>
+        </button>        
+        {{/ show_stopped }}
+        {{# show_completed }}
+        <button class="mo_status_btn primary_btn finished_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-badge-check"></i>
+            <span><translatable>Completed</translatable></span>
+        </button>
+        {{/ show_completed }}
+    </div>
+</div>

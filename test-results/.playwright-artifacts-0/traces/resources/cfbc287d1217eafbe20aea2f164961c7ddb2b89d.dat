@@ -1,0 +1,132 @@
+<div class="audienceQuestion_html_file w-100">
+    <div class="audienceQuestion_main_area mo_mb_48 mo_mt_12 mo_box_shadow_border_3 mo_border_radius_12">
+        <div class="mo_p_24 mo_px_32">
+            <div class="d-flex align-items-end audience_section_title mo_gap_6 h-auto">
+                <h5 class="mo_fs_18 mo-fw-400 mo_title_letter_spacing"><translatable>Audience Screener</translatable></h5>
+            </div>
+            <span class="mo_border_bottom_blue d-flex"></span>
+            <div class="mo_mt_12 d-flex gap-2">
+                <span class="mo_slider_sub_title_description my-0">
+                    <span id="standardSelectedQuestionCount" class="mo-fw-600 mo_text_1"></span> <translatable>Standard Screeners</translatable>
+                </span>
+                <span class="mo_vertical_divider"></span>
+                <span class="mo_slider_sub_title_description my-0">
+                    <span id="selectedCustomQuestionCount" class="mo-fw-600 mo_text_1"></span> <translatable>Custom Screeners</translatable>
+                </span>
+            </div>
+        </div>
+        <div class="mo_border_top">
+            <div class="audienceQuestion_main_wrapper" id="used_questions_container">
+                <div class="audienceQuestion_list_area">
+                    <ul class="seurvey_list_parent_blk project_add_question" id="usedQuestionsList">
+                        {{#used_questions}}
+                        {{> questions-view-add-question }}
+                        {{/used_questions}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="audienceQuestion_main_area mo_mb_48 mo_mt_12 mo_box_shadow_border_3 mo_border_radius_12" style="margin-top:12px;">
+        <div class="mo_p_24 mo_px_32">
+            <div class="d-flex justify-content-between align-items-center mo_border_bottom">
+                <div class="d-flex align-items-center d-none">
+                    <p class="mo_text_with_underline"><translatable>Additional Screening Questions</translatable></p>
+                    <div class="mo_vertical_divider mx-2" style="height:32px;"></div>
+                    <div class="aqh_buttons_area gap-1">
+                        <button class="aqh_expand_btn" type="button">
+                            <i class="fa-solid fa-square-plus"></i>
+                            <span><translatable>Expand All</translatable></span>
+                        </button>
+                        <div class="mo_vertical_divider" style="height:32px;"></div>
+                        <button  class="aqh_collapse_btn" type="button">
+                            <i class="fa-solid fa-square-minus"></i>
+                            <span><translatable>Collapse All</translatable></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center answerInputArea">
+                    <div class="audienceQuestion_nav_area">
+                        <div class="mo_createQuestion_nav">
+                            <ul class="border-0">
+                                <li>
+                                    <a role="button" class="question_tab active pt-0" data-item="standard-question">
+                                        <translatable>Standard Questions Library</translatable>
+                                        <span class="mo_createQuestion_nav_count ms-1">{{questions_count}}</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a role="button" class="question_tab pt-0" data-item="user-library">
+                                        <translatable>User Library</translatable>
+                                        <span class="mo_createQuestion_nav_count ms-1">{{count_user_questions}}</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="audienceQuestion_nav_right_blk" style="margin-top:-8px;">
+                   <a 
+                        href="#" 
+                        class="mo_glow_btn mo_glow_secondary"
+                        id="createNewQuestion" 
+                        data-arguments="{'audienceId': '{{audienceId}}'}"
+                        data-url="{{page.base_folder}}/templates/tpls/project-audience-screener.mustache">
+                        <i class="fa-solid fa-plus-circle"></i>
+                        <translatable>Create New Question</translatable>
+                    </a>
+                </div>
+            </div>
+            <div class="d-flex align-items-center gap-2 mo_mt_12 ">
+                <div class="col">
+                    <input placeholder="Search for..." id="question-library-search" class="mo_dark_input_bg w-100" style="height:38px;">
+                </div>
+                <div class="goTo_wrapper">
+                    <button class="goTo_btn tooltip-dropdown-trigger mo_nav_btn_1" type="button">
+                        <span><translatable>Select category</translatable></span>
+                        <i class="fa-light fa-chevron-down"></i>
+                    </button>
+                    <div class="goTo_hover_event h-auto" data-tooltip-dropdown="" style="width:350px;">
+                        <ul class="goTo_item h-100 audienceQuestion_filter_list_blk">
+                            <li class="mt-0 me-0 ms-0 h-auto pt-0">
+                                <button class="audienceQuestion_single_filter_list" data-name="all">
+                                    <p>All</p>
+                                    <span>({{questions_count}})</span>
+                                </button>
+                            </li>
+                            <div class="d-flex align-items-center">
+                                <span class="mo_nav__line"></span>
+                            </div>
+
+                            {{#categories}}
+                            <li class="mt-0 me-0 ms-0 h-auto pt-0">
+                                
+                                <button class="audienceQuestion_single_filter_list" data-name="{{name}}">
+                                    <p>{{name}}</p>
+                                    <span>({{count}})</span>
+                                </button>
+                                
+                            <li class="mt-0 me-0 ms-0 h-auto pt-0">
+                            {{/categories}}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="mo_border_top">
+            <div class="audienceQuestion_main_wrapper" id="new_questions_container">
+                <div class="audienceQuestion_list_area">
+                    <ul class="seurvey_list_parent_blk project_add_question mo_un_selected_questions_list">
+                        {{#questions}}
+                        {{> questions-view-add-question }}
+                        {{/questions}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

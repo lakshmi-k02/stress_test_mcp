@@ -1,0 +1,365 @@
+{
+  "config": {
+    "configFile": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/playwright.config.ts",
+    "rootDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 600000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reporters/businessReporter.ts",
+        {
+          "outputFolder": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/business/2026-03-22T14-07-38-632Z"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/html/2026-03-22T14-07-38-632Z",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/results/2026-03-22T14-07-38-632Z.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "edit-existing-survey-question.spec.ts",
+      "file": "edit-existing-survey-question.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Edit existing survey question flow",
+          "file": "edit-existing-survey-question.spec.ts",
+          "line": 173,
+          "column": 6,
+          "specs": [
+            {
+              "title": "opens an existing survey and appends configured questions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1800000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 229358,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[edit-flow] loaded config file: test-data.edit-flow.json\n"
+                        },
+                        {
+                          "text": "[edit-flow] target existing survey: \"March 22 custom_survey\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] questions to append: 3\n"
+                        },
+                        {
+                          "text": "[edit-flow] preview enabled: no | publish enabled: no\n"
+                        },
+                        {
+                          "text": "[edit-flow] navigating to login page\n"
+                        },
+                        {
+                          "text": "[edit-flow] logging in as: prasan.k02@proton.me\n"
+                        },
+                        {
+                          "text": "[edit-flow] login completed; opening dashboard survey\n"
+                        },
+                        {
+                          "text": "[edit-flow][dashboard] preparing to open existing survey: \"March 22 custom_survey\"\n"
+                        },
+                        {
+                          "text": "[edit-flow][dashboard] opening recent projects menu\n"
+                        },
+                        {
+                          "text": "[edit-flow][dashboard] switching to Recent tab\n"
+                        },
+                        {
+                          "text": "[edit-flow][dashboard] filtering projects with search text: \"March 22 custom_survey\"\n"
+                        },
+                        {
+                          "text": "[edit-flow][dashboard] found 7 matching survey entries; selecting the first one in the list\n"
+                        },
+                        {
+                          "text": "[edit-flow][dashboard] clicking first visible survey result for: \"March 22 custom_survey\"\n"
+                        },
+                        {
+                          "text": "[edit-flow][dashboard] survey opened: \"March 22 custom_survey\"\n"
+                        },
+                        {
+                          "text": "[edit-flow][designer] moving from audience step to question section\n"
+                        },
+                        {
+                          "text": "[edit-flow][designer] question section is ready\n"
+                        },
+                        {
+                          "text": "[edit-flow] processing scenario 1/3\n"
+                        },
+                        {
+                          "text": "[edit-flow] starting question add: \"How confident are you in the survey results?\" [single-choice]\n"
+                        },
+                        {
+                          "text": "[edit-flow] opening \"Add to Survey\" menu\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD TO SURVEY...\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: Question\n"
+                        },
+                        {
+                          "text": "[edit-flow] question composer is visible\n"
+                        },
+                        {
+                          "text": "[edit-flow] question type already set to Single Choice\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling question text: \"How confident are you in the survey results?\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling answer 1: \"Very confident\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling answer 2: \"Confident\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD ANSWER\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling answer 3: \"Neutral\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD ANSWER\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling answer 4: \"Not confident\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD ANSWER\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling answer 5: \"Not at all confident\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] submitting question to survey: \"How confident are you in the survey results?\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD QUESTION TO SURVEY\n"
+                        },
+                        {
+                          "text": "[edit-flow] question added successfully: \"How confident are you in the survey results?\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] waiting 1100ms before next scenario\n"
+                        },
+                        {
+                          "text": "[edit-flow] processing scenario 2/3\n"
+                        },
+                        {
+                          "text": "[edit-flow] starting question add: \"Which parts of this experience should we improve first?\" [multi-choice]\n"
+                        },
+                        {
+                          "text": "[edit-flow] opening \"Add to Survey\" menu\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD TO SURVEY...\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: Question\n"
+                        },
+                        {
+                          "text": "[edit-flow] question composer is visible\n"
+                        },
+                        {
+                          "text": "[edit-flow] switching question type to Multiple Choice\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: Single Choice\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: SELECT QUESTION TYPE\n"
+                        },
+                        {
+                          "text": "[edit-flow] question type confirmed: Multiple Choice\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling question text: \"Which parts of this experience should we improve first?\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling answer 1: \"Question clarity\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling answer 2: \"Answer choices\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD ANSWER\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling answer 3: \"Survey length\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD ANSWER\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling answer 4: \"Visual design\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD ANSWER\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling answer 5: \"Navigation\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] submitting question to survey: \"Which parts of this experience should we improve first?\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD QUESTION TO SURVEY\n"
+                        },
+                        {
+                          "text": "[edit-flow] question added successfully: \"Which parts of this experience should we improve first?\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] waiting 1100ms before next scenario\n"
+                        },
+                        {
+                          "text": "[edit-flow] processing scenario 3/3\n"
+                        },
+                        {
+                          "text": "[edit-flow] starting question add: \"What additional feedback would you like to add about this survey?\" [open-end]\n"
+                        },
+                        {
+                          "text": "[edit-flow] opening \"Add to Survey\" menu\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD TO SURVEY...\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: Question\n"
+                        },
+                        {
+                          "text": "[edit-flow] question composer is visible\n"
+                        },
+                        {
+                          "text": "[edit-flow] switching question type to Open End\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: Single Choice\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: SELECT QUESTION TYPE\n"
+                        },
+                        {
+                          "text": "[edit-flow] question type confirmed: Open End\n"
+                        },
+                        {
+                          "text": "[edit-flow] filling question text: \"What additional feedback would you like to add about this survey?\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] question type does not require answer options\n"
+                        },
+                        {
+                          "text": "[edit-flow] submitting question to survey: \"What additional feedback would you like to add about this survey?\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] clicking: ADD QUESTION TO SURVEY\n"
+                        },
+                        {
+                          "text": "[edit-flow] question added successfully: \"What additional feedback would you like to add about this survey?\"\n"
+                        },
+                        {
+                          "text": "[edit-flow] waiting 1100ms before next scenario\n"
+                        },
+                        {
+                          "text": "[edit-flow] edit existing survey flow completed\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-22T14:07:42.946Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0397acd8f160cb089b67-9d2dbe42c569f14f2096",
+              "file": "edit-existing-survey-question.spec.ts",
+              "line": 179,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-03-22T14:07:38.648Z",
+    "duration": 239797.473,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

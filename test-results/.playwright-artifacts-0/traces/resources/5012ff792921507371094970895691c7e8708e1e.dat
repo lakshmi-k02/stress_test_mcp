@@ -1,0 +1,38 @@
+<div class="answerPopulation_statistic_wrapper mt-3">
+	<div class="answerPopulation_statistic_header">
+		<span class="apsh_1">
+			<p class="mo_question_type_icon_wrapper"><translatable>Interlocked Quotas</translatable></p>
+		</span>
+		{{^ answer_filter_not_matching_all}}
+		<h4 class="apsh_2"><translatable>Requested</translatable></h4>
+		<h4 class="apsh_2"><translatable>Achieved</translatable></h4>
+		<h4 class="apsh_3"><translatable>Available</translatable></h4>
+		{{/ answer_filter_not_matching_all}}
+	</div>
+	<ul style="height:auto;">
+		{{#answers}}
+		    {{^ answer_filter_not_matching}}
+				<li class="feasible_stats_li position-relative">
+					<ul class="all_answer_blk">
+						{{#answers_array}}
+							<li class="mo_survey_overview_answer_wrapper px-3 py-1 d-flex gap-2 answer_single_child">
+								<div class="mo_answer_blue_bg">
+									<span class="optional_answer">
+										{{answerName}}
+									</span>
+								</div>
+							</li>
+						{{/answers_array}}
+					</ul>
+					<p class="apsh_summary">{{amount_completes}}</p>
+					<p class="apsh_summary">{{count_completes}}</p>
+					<p class="apsh_summary">
+						<i class="fa-duotone fa-people-group {{#is_feasible}} progress_success {{/is_feasible}} {{^is_feasible}} progress_warning {{/is_feasible}}"></i>{{feasible_max}}
+					</p>
+					<div class="given_answer_progress" style="width:{{quota_progress_percentage}}%"></div>
+				</li>
+			{{/ answer_filter_not_matching}}
+		{{/answers}}
+	</ul>
+	
+</div>

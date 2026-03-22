@@ -1,0 +1,183 @@
+<div class="designerOverview_progress_click_event">
+    <div class="designerOverview_header_progress_wrapper">
+        <div class="designerOverview_header_progress_left">
+            {{# is_started }}
+            {{# is_soft_launch_running}}
+                {{! <i class="fa-light fa-bars-progress dohp_count"></i> }}
+                {{! <span class="bamboo"></span> }}
+            {{/ is_soft_launch_running}}
+            {{# show_in_survey}}
+            <p>
+                <span class="dohp_count">{{in_survey}}</span>
+                <translatable>active in survey</translatable>
+            </p>
+            <span class="bamboo"></span>
+            {{/ show_in_survey}}
+            <p>
+                <span class="dohp_count">{{completes}}</span>
+                <translatable>of</translatable>
+                <span class="dohp_number">{{requested_completes}}</span>
+                <translatable>Completes</translatable>
+            </p>
+            <div class="progress_bar">
+                <span class="progress-bar-fill" style="width: {{progress_percent}}%;"></span>
+            </div>
+            {{/ is_started }}
+            {{^ is_started }}
+            <p>
+                <span class="dohp_number" id="project-requested-completes">{{requested_completes}}</span>
+                <translatable>Requested Completes</translatable>
+            </p>
+            {{# field_duration}}
+            <span class="bamboo"></span>
+            <p>
+                <translatable>Est. Field Duration:</translatable> 
+                <span class="dohp_number">
+                    {{field_duration}} <translatable>{{field_duration_type}}(s)</translatable>
+                </span>
+            </p>
+            {{/ field_duration}}
+            {{/ is_started }}
+        </div>
+
+        <div class="designerOverview_header_progress_right">
+            <div class="designerOverview_progress_right_text">
+                {{# is_started }}
+                {{# field_duration}}
+                <p>
+                    <translatable>Est. Field Duration:</translatable> 
+                    <span>
+                        {{field_duration}} {{field_duration_type}}(s)
+                    </span>
+                </p>
+                <span class="bamboo"></span>
+                {{/ field_duration}}
+                {{/ is_started }}
+                {{^ hide_cost_details}}
+                    {{^is_project_status_completed}}
+                        <p>
+                            {{^ is_feasibility_run_pending}}
+                            <span class="text-uppercase" id="project-total-cost">
+                                {{{currency_symbol}}}{{total_cost}}
+                            </span>
+                            {{/ is_feasibility_run_pending}}
+                            {{# is_feasibility_run_pending}}
+                                -
+                            {{/ is_feasibility_run_pending}}
+                            <span class="mo_slider_sub_title_description mo-fw-400 my-0"><translatable>Remaining Cost</translatable><span>
+                        </p>
+                    {{/is_project_status_completed}}
+                    {{#is_project_status_completed}}
+                        <p>
+                            <span class="text-uppercase" id="project-total-spent">
+                                {{{currency_symbol}}}{{total_spent}}
+                            </span>
+                            Total Spent
+                        </p>
+                    {{/is_project_status_completed}}
+                {{/ hide_cost_details}}
+                {{#create_date}}
+                <p class="created_date_label">
+                    <translatable>Created Date:</translatable>
+                    <span class="">
+                        {{create_date}}
+                    </span>
+                </p>
+                {{/create_date}}
+            </div>
+            {{#expand_details}}
+            {{! <span class="survey_tooltip survey_tooltip--plus">
+                <i class="fa-solid fa-square-plus"></i>
+            </span> }}
+            {{/expand_details}}
+        </div>
+    </div>
+
+    <div class="designerOverview_hide_part">
+        <div class="audienceQuestion_header">
+            <div class="audienceQuestion_header_left_wrapper">
+                {{# not_feasible_audiences_count }}
+                <div class="aqh_single_item">
+                    <div class="aqh_single_item_container">
+                        <span class="aqh_label">
+                            <span class="audience_not_feasible">
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+                            </span>
+                            {{not_feasible_audiences_count}}
+                        </span>
+                        <span class="aqh_text">
+                            <translatable>Feasibility</translatable>
+                        </span>
+                    </div>
+                    <div class="audience_hover_pill_area" style="display: none;">
+                        <p class="pill_body_text">
+                            <strong>{{not_feasible_audiences_count}} <translatable>audience(s) have a potential feasibility issue.</translatable></strong>
+                        </p>
+                    </div>
+                </div>
+                {{/ not_feasible_audiences_count }}
+
+                {{# completes }}
+                <div class="aqh_single_item">
+                    <span class="aqh_label aqh_label_primary">
+                        {{completes}}
+                    </span>
+                    <span class="aqh_text">
+                        <translatable>Completes</translatable>
+                    </span>
+                </div>
+                {{/ completes }}
+
+                <div class="aqh_single_item">
+                    <span class="aqh_label">
+                        {{requested_completes}}
+                    </span>
+                    <span class="aqh_text">
+                        <translatable>Requested Completes</translatable>
+                    </span>
+                </div>
+
+                <div class="aqh_single_item">
+                    <p class="aqh_label">
+                        <i class="fa-light fa-clock"></i>
+                        {{field_duration}}
+                        <span class="aqh_small_text">{{field_duration_type}}(s)</span>
+                    </p>
+                    <span class="aqh_text">
+                        <translatable>Est. Field Duration</translatable>
+                    </span>
+                </div>
+            </div>
+
+            <div class="audienceQuestion_header_right_wrapper">
+                <div class="aqh_single_item">
+                    <p class="aqh_label">
+                        {{! <i class="fa-light fa-dollar-sign"></i> }}
+                        {{cpi}}
+                        <span class="aqh_small_text">{{currency}}</span>
+                    </p>
+                    <span class="aqh_text">
+                        <translatable>Cost per Interview</translatable>
+                    </span>
+                </div>
+
+                <div class="aqh_single_item">
+                    <p class="aqh_label">
+                        {{! <i class="fa-light fa-dollar-sign"></i> }}
+                        {{total_cost}}
+                        <span class="aqh_small_text">usd</span>
+                    </p>
+                    <span class="aqh_text">
+                        <translatable>Total Cost</translatable>
+                    </span>
+                </div>
+
+                <div class="aqh_tab designOverview_header_close_tab">
+                    <span class="survey_tooltip survey_tooltip--minus">
+                        <i class="fa-solid fa-square-minus"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

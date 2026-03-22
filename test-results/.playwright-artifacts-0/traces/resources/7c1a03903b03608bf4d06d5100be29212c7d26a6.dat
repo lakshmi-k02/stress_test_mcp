@@ -1,0 +1,18 @@
+<div class="settings_item " data-country="{{country.country_code}}" role="button" data-id="{{country.id}}" 
+    data-languages="{{country.languages}}" data-lang-code-standard="{{country.lang_code_standard}}">
+    <div class="d-flex justify-content-between settings_top_area">
+        <div class="settings_title ">
+            <img    
+            style="height:24px;"
+            src="{{page.base_folder}}/{{page.assets_folder}}/img/flags/{{country.country_code}}.svg" 
+            alt="{{country.name}}" 
+            class="rounded-3 me-1" />
+            <span>{{country.name}}</span>
+        </div>
+        <div class="checkEvent_area ">
+            <div class="aud_custom_check " role="button">
+                <i class="fa-light fa-check"></i>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,11 @@
+<div class="expand_collapse_btn_blk">
+    <button class="expand_btn" type="button">
+        <i class="fa-solid fa-square-plus"></i>
+        <span><translatable>Expand All</translatable></span>
+    </button>
+
+    <button  class="collapse_btn" type="button">
+        <i class="fa-solid fa-square-minus"></i>
+        <span><translatable>Collapse All</translatable></span>
+    </button>
+</div>

@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-03-22T14:11:38.455Z",
+  "runStatus": "passed",
+  "totalDurationMs": 239797.473,
+  "totals": {
+    "tests": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "averages": {
+    "testDurationMs": 229358,
+    "appLatencyMs": 0
+  },
+  "tests": [
+    {
+      "title": "opens an existing survey and appends configured questions",
+      "file": "edit-existing-survey-question.spec.ts",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 229358,
+      "appLatencyMs": 0,
+      "businessSteps": [],
+      "slowestStep": "No Step Metrics Captured",
+      "slowestStepMs": 0,
+      "timedOutSteps": 0
+    }
+  ]
+}

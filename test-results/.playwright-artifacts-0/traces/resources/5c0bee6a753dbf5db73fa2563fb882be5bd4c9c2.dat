@@ -1,0 +1,31 @@
+<div class="table-responsive">
+	<table class="table table-row-dashed table-row-gray-300 align-middle gs-0 gy-4">
+		<thead>
+			<tr class="fw-bolder text-muted">
+				<th>Link</th>
+				<th>Create </th>
+				<th>Used</th>
+				<th>Used Date</th>
+				<th>Click Id</th>
+				<th></th>
+			</tr>
+		</thead>
+			{{#multiple_enternal_links}}
+			<tr>
+				<td>{{entry_link}}</td>
+				<td>{{created_datetime}}</td>
+				<td>{{disp_status}}</td>
+				<td>{{disp_used_datetime}}</td>
+				<td>{{disp_used_by_klick_id}}</td>
+				<td>
+					<button class="btn-delete-link mo_action_btn_3" link-id="{{id}}">
+						<i class="fa-light fa-trash mo_text_red"></i>
+						Delete
+					</button>
+				</td>
+			</tr>
+			{{/multiple_enternal_links}}
+		<tbody>
+		</tbody>
+	</table>
+</div>

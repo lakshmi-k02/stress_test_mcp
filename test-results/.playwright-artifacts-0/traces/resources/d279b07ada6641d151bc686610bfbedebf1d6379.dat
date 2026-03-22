@@ -1,0 +1,95 @@
+<div class="audiences_survey_top_blk position-relative" data-audience-id="{{id}}">
+    {{^ isResultsScreen }}
+    {{^ isDashBoardScreen }}
+    <div class="audienceQuestionExpandCollapseBtnWrapper hideForResult position-absolute" style="top:-54px;">
+        <div class="d-flex align-items-center mo_gap_10">
+            <button class="aqh_expand_btn mo_glow_btn mo_glow_cancel" type="button" id="audienceQuestionExpandBtn">
+                <i class="fa-light fa-square-plus"></i>
+            </button>
+            <button class="aqh_collapse_btn mo_glow_btn mo_glow_cancel" type="button" id="audienceQuestionCollapseBtn">
+                <i class="fa-light fa-square-minus"></i>
+            </button>
+        </div>
+    </div>
+    {{/ isDashBoardScreen }}
+    {{/ isResultsScreen }}
+    <div class="audiences_survey_top_blk_left_area open_edit_question_offcanvas offcanvas_open" data-audience-id="{{id}}" role="button"
+                    data-url="{{page.base_folder}}/templates/tpls/project-audience-edit.mustache"
+                    data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{id}}'}"
+                    audience-id="{{id}}"
+                    >
+        <i class="audiences_survey_flag" style="position:relative;">
+            <img 
+                src="{{page.base_folder}}/{{page.assets_folder}}/img/flags/{{flag}}.svg" 
+                alt="{{country_name}}" 
+                class="rounded-3" />
+                <div class="audience_hover_pill_area" style="display: none; text-wrap: nowrap">
+                    <p class="pill_body_text" style="display:block !important">
+                        Audience ID: 
+                        <span class="ms-1" audience-id="{{id}}"> 
+                            {{id}} 
+                            <i class="audience-id-ref fa-light fa-copy ms-1 copyAudienceId" role="button" audience-id="{{id}}" data-audience-id="{{id}}" ></i>
+                        </span> 
+                        <br />
+                        Country: {{country_name}}
+                    </p>
+                </div>
+        </i>
+        {{# isDashBoardScreen }}
+            <div class="audience_name_id_wrapper">
+                <span class="mo_slider_sub_title_description m-0 p-0">{{id}}</span>
+                <p class="audience_name_label">
+                    <a 
+                        role="button"
+                        class="open_edit_audience_offcanvas offcanvas_open mo_fs_18 mo-fw-400 mo_title_letter_spacing"
+                        href="{{page.base_folder}}/?page=project-new&step=setup&project_id={{projectId}}&audience_id={{id}}" 
+                        data-project-id="{{projectId}}" 
+                        data-audience_id="{{id}}" 
+                        target="_self">{{name}}</a>
+                </p>
+            </div>
+            
+        {{/ isDashBoardScreen }}
+        {{^ isDashBoardScreen }}
+            {{^ showSideBarOnAudienceNameClick }}
+            <div class="audience_name_id_wrapper">
+                <span class="mo_slider_sub_title_description m-0 p-0">{{id}}</span>
+                <p class="audience_name_label mo_fs_18 mo-fw-400 mo_title_letter_spacing">{{name}}</p>
+            </div>
+            {{/ showSideBarOnAudienceNameClick }}
+        {{/ isDashBoardScreen }}
+        {{# showSideBarOnAudienceNameClick }}
+        <div class="audience_name_id_wrapper">
+            <span class="mo_slider_sub_title_description m-0 p-0">{{id}}</span>
+            <p class="audience_name_label"> 
+                <a role="button"
+                    class="open_edit_audience_offcanvas offcanvas_open mo_fs_18 mo-fw-400 mo_title_letter_spacing"
+                    data-url="{{page.base_folder}}/templates/tpls/project-audience-edit.mustache"
+                    data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{id}}'}"
+                    audience-id="{{id}}">
+                    {{name}}
+                </a>
+            </p>
+        </div>
+        {{/ showSideBarOnAudienceNameClick }}
+        {{# audience_questions }}
+        <div class="designerDetails_inner_header_left align-items-center" style="display:none;">
+            <button class="expand_btn" type="button" id="audienceQuestionExpandBtnTrigger">
+                <i class="fa-solid fa-square-plus"></i>
+                <span>Expand All</span>
+            </button>
+            <span class="separator" style="margin-left:10px; margin-right:10px; height:20px"></span>
+            <button class="collapse_btn" type="button" id="audienceQuestionCollapseBtnTrigger">
+                <i class="fa-solid fa-square-minus"></i>
+                <span>Collapse All</span>
+            </button>
+        </div>
+        {{/ audience_questions }}
+    </div>
+    {{# menu }}
+    {{> audience-overview-status }}
+    {{> audience-overview-menu }}
+    {{/ menu }}
+    
+    
+</div>

@@ -1,0 +1,62 @@
+<!--
+<div class="answerPopulation_statistic_wrapper mt-3">
+	<div class="answerPopulation_statistic_header">
+		<span class="apsh_1">
+			<p class="audience_hover_pill">{{question_key}}</p>
+		</span>
+		<h4 class="apsh_2"><translatable>Requested</translatable></h4>
+		<h4 class="apsh_2"><translatable>Achieved</translatable></h4>
+		<h4 class="apsh_3"><translatable>Available</translatable></h4>
+	</div>
+	<ul style="height:auto;">
+		<li class="feasible_stats_li position-relative" style="margin-bottom:12px;">
+		<ul class="all_answer_blk apsh_title" >
+		{{#answers}}
+			{{#selected}}
+				<li class="answer_single_child feasible_modal_no_quota" data-answer-key="{{answer_key}}" data-answer-id="{{id}}">
+					<div class="given_answer checking_answer_audience checking_answer_readonly active {{#is_quota_achieved}} quota_achieved {{/is_quota_achieved}} gap-0" >
+						<div class="answer_click_blk">
+							<span class="ban_answer" style="display: none;">
+								<i class="fa-light fa-ban"></i>
+							</span>
+							<span class="check_answer">
+							</span>
+						</div>
+						<span class="optional_answer">
+							{{answer_text}}
+						</span>
+					</div>
+				</li>
+			{{/selected}}
+		{{/answers}}</ul>
+		
+		{{#audience}}
+			<p class="apsh_summary">{{requested_completes}}</p>
+			<p class="apsh_summary">{{completes}}</p>
+			<p class="apsh_summary"><i class="fa-duotone fa-people-group {{#is_feasible}} progress_success {{/is_feasible}} {{^is_feasible}} progress_warning {{/is_feasible}}""></i>{{max_fessibilty_calc}}</p>
+			<div class="given_answer_progress" style="width:{{quota_progress_percentage}}%"></div>
+		{{/audience}}
+		</li>
+	</ul>
+</div>
+-->
+<div class="answerPopulation_statistic_wrapper mt-3">
+	<div class="answerPopulation_statistic_header">
+		<span class="apsh_1">
+			<p class="mo_question_type_icon_wrapper">{{question_key}}</p>
+		</span>
+		<!--<h4 class="apsh_2"><translatable>Requested Completes</translatable></h4>-->
+		<h4 class="apsh_3"><translatable>Distribution</translatable></h4>
+		<h4 class="apsh_3"><translatable>Available</translatable></h4>
+	</div>
+	<ul style="height:auto;">
+		{{#answer_statistics}}
+			<li class="feasible_stats_li">
+				<p class="apsh_title">{{answer_text}}</p>
+				<!--<p class="apsh_summary">{{requested_completes}}</p>-->
+				<p class="apsh_summary">{{percent_answered_target}}%</p>
+				<p class="apsh_summary"><i class="fa-duotone fa-people-group {{#is_feasible}} progress_success {{/is_feasible}} {{^is_feasible}} progress_warning {{/is_feasible}}"></i>{{max_fessibilty_calc}}</p>
+			</li>
+		{{/answer_statistics}}
+	</ul>
+</div>

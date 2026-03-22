@@ -1,0 +1,52 @@
+<div>
+	<div class="d-flex w-100" style="gap:10px">
+		{{^ is_show_all_columns}}
+			<div class="col">
+				<span class="mo_question_type_icon_wrapper">{{translated_question_language}} (as seen by respondents)</span>
+				<h4 class="mb-3" style="margin-top:16px;">
+				{{question_text}}
+				</h4>
+			</div>
+		{{/is_show_all_columns}}
+	</div>
+	<div class="row">
+		<div class=" {{# is_show_all_columns}} translation-border col-6 {{/ is_show_all_columns}} {{^ is_show_all_columns}} col-12 {{/ is_show_all_columns}}">
+			{{# is_show_all_columns}}
+				<div>
+					<span class="mo_question_type_icon_wrapper">{{question_language}}</span>
+					<h4 class="mb-3" style="margin-top:16px;">{{question_text}}</h4>
+				</div>
+			{{/is_show_all_columns}}
+			{{#answers}}
+				<div class="answer_module_list">
+					<span class="answer_module_list__text answer_module_list__label">{{actual_text}}</span>
+				</div>
+			{{/answers}}
+		</div>
+		{{#is_show_all_columns}}
+		<div class="col-6">
+			{{# is_show_all_columns}}
+				<div>
+					<span class="mo_question_type_icon_wrapper">{{translated_question_language}} (as seen by respondents)</span>
+					<h4 class="mb-3" style="margin-top:16px;">
+					{{translated_question_text}}
+						{{^ translated_question_text}}
+							N/A
+						{{/ translated_question_text}}
+					</h4>
+				</div>
+			{{/is_show_all_columns}}
+			{{#answers}}
+				<div class="answer_module_list">
+					<span class="answer_module_list__text answer_module_list__label">
+					{{translated_text}}
+					{{^ translated_text}}
+						N/A
+					{{/ translated_text}}
+					</span>
+				</div>
+			{{/answers}}
+		</div>
+		{{/is_show_all_columns}}
+	</div>
+</div>

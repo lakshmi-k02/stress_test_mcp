@@ -4,6 +4,7 @@ type QuestionAction = 'delete' | 'duplicate' | 'moveUp' | 'moveDown';
 
 export class SurveyDesignerPage {
   private readonly page: Page;
+  private readonly actionDelayMs = 300;
 
   public constructor(page: Page) {
     this.page = page;
@@ -15,6 +16,18 @@ export class SurveyDesignerPage {
 
   private get saveSurveyButton(): Locator {
     return this.page.locator('button, a').filter({ hasText: /save|publish/i }).first();
+  }
+
+  private get nextStepButton(): Locator {
+    return this.page.locator('.mo_action_btn.mo_action_btn_secondary.next__btn').first();
+  }
+
+  private get editScreeningCriteriaButton(): Locator {
+    return this.page.getByRole('button', { name: /edit screening criteria/i }).first();
+  }
+
+  private get addToSurveyMenuButton(): Locator {
+    return this.page.getByRole('button', { name: /add to survey/i }).first();
   }
 
   private get activeFileInput(): Locator {
@@ -56,6 +69,16 @@ export class SurveyDesignerPage {
   public async waitForReady(): Promise<void> {
     await expect(this.page.locator('body')).toBeVisible();
     await expect(this.addQuestionButton).toBeVisible({ timeout: 30_000 });
+  }
+
+  public async openQuestionSectionFromAudienceStep(): Promise<void> {
+    console.log('[edit-flow][designer] moving from audience step to question section');
+    await expect(this.nextStepButton).toBeVisible({ timeout: 60_000 });
+    await this.nextStepButton.click();
+    await this.page.waitForTimeout(this.actionDelayMs);
+    await expect(this.editScreeningCriteriaButton).toBeVisible({ timeout: 60_000 });
+    await expect(this.addToSurveyMenuButton).toBeVisible({ timeout: 60_000 });
+    console.log('[edit-flow][designer] question section is ready');
   }
 
   public async getQuestionCount(): Promise<number> {

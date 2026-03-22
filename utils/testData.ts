@@ -34,17 +34,30 @@ export interface StressTimingData {
   stepLoggingEnabled?: boolean;
 }
 
+export interface EditExistingSurveyQuestionData {
+  enabled?: boolean;
+  publish?: boolean;
+  preview?: boolean;
+  surveyName?: string;
+  scenarioIds?: string[];
+  scenarios?: CreateSurveyQuestionScenario[];
+}
+
 interface TestDataFile {
   credentials?: Partial<TestCredentials>;
   projectSetup?: ProjectSetupData | ProjectSetupData[];
   surveyLanguage?: string;
   createSurveyQuestion?: CreateSurveyQuestionData;
+  editExistingSurveyQuestion?: EditExistingSurveyQuestionData;
   timing?: StressTimingData;
 }
 
-const testDataPath = path.resolve(__dirname, '../data/test-data.json');
+function resolveTestDataPath(fileName = 'test-data.json'): string {
+  return path.resolve(__dirname, '../data', fileName);
+}
 
-function readTestDataFile(): TestDataFile {
+function readTestDataFile(fileName = 'test-data.json'): TestDataFile {
+  const testDataPath = resolveTestDataPath(fileName);
   if (!fs.existsSync(testDataPath)) {
     return {};
   }
@@ -53,20 +66,20 @@ function readTestDataFile(): TestDataFile {
   return JSON.parse(raw) as TestDataFile;
 }
 
-export function getTestCredentials(): TestCredentials {
-  const data = readTestDataFile();
+export function getTestCredentials(fileName = 'test-data.json'): TestCredentials {
+  const data = readTestDataFile(fileName);
   const email = data.credentials?.email ?? process.env.MAKEOPINION_EMAIL ?? '';
   const password = data.credentials?.password ?? process.env.MAKEOPINION_PASSWORD ?? '';
 
   return { email, password };
 }
 
-export function getProjectSetupData(): ProjectSetupData {
-  return getProjectSetupsData()[0] ?? {};
+export function getProjectSetupData(fileName = 'test-data.json'): ProjectSetupData {
+  return getProjectSetupsData(fileName)[0] ?? {};
 }
 
-export function getProjectSetupsData(): ProjectSetupData[] {
-  const data = readTestDataFile();
+export function getProjectSetupsData(fileName = 'test-data.json'): ProjectSetupData[] {
+  const data = readTestDataFile(fileName);
   const sampleSizeFromEnv = process.env.MAKEOPINION_SAMPLE_SIZE;
   const projectSetups = Array.isArray(data.projectSetup)
     ? data.projectSetup
@@ -80,8 +93,8 @@ export function getProjectSetupsData(): ProjectSetupData[] {
   }));
 }
 
-export function getSurveyLanguage(): string {
-  const data = readTestDataFile();
+export function getSurveyLanguage(fileName = 'test-data.json'): string {
+  const data = readTestDataFile(fileName);
   return data.surveyLanguage ?? process.env.MAKEOPINION_SURVEY_LANGUAGE ?? 'English';
 }
 
@@ -115,8 +128,41 @@ export function getCreateSurveyQuestionData(): Required<Omit<CreateSurveyQuestio
   };
 }
 
-export function getStressTimingData(): StressTimingData {
-  const data = readTestDataFile();
+export function getEditExistingSurveyQuestionData(
+  fileName = 'test-data.edit-flow.json'
+): Required<Omit<EditExistingSurveyQuestionData, 'scenarios'>> & {
+  scenarios: CreateSurveyQuestionScenario[];
+} {
+  const data = readTestDataFile(fileName);
+  const config = data.editExistingSurveyQuestion ?? {};
+  const selectedScenarioIds = (
+    process.env.MAKEOPINION_EDIT_SURVEY_SCENARIOS
+      ?.split(',')
+      .map((value) => value.trim())
+      .filter(Boolean) ??
+    config.scenarioIds ??
+    []
+  ).map((value) => value.toLowerCase());
+
+  const scenarios = (config.scenarios ?? [])
+    .filter((scenario) => selectedScenarioIds.length === 0 || selectedScenarioIds.includes(scenario.id.toLowerCase()))
+    .map((scenario) => ({
+      ...scenario,
+      answers: Array.isArray(scenario.answers) ? scenario.answers : []
+    }));
+
+  return {
+    enabled: config.enabled !== false,
+    publish: config.publish !== false,
+    preview: config.preview !== false,
+    surveyName: config.surveyName ?? '',
+    scenarioIds: selectedScenarioIds,
+    scenarios
+  };
+}
+
+export function getStressTimingData(fileName = 'test-data.json'): StressTimingData {
+  const data = readTestDataFile(fileName);
 
   return {
     stepAttempts: data.timing?.stepAttempts,

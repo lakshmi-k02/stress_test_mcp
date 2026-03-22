@@ -1,0 +1,45 @@
+<div class="mt-3 mb-3">
+	<table class="table table-bordered" id="project-feasibility-table">
+		<thead>
+			<th><translatable>Audience Name</translatable></th>
+			<th><translatable>Audience Country</translatable></th>
+			<th>IR (%)</th>
+			<th>LOI <translatable>(min)</translatable></th>
+			<th><translatable>Field Duration (Days)</translatable></th>
+			<th><translatable>Requested Completes</translatable></th>
+			{{^ trackerFeasibilityExists}}
+				<th><translatable>Max Completes</translatable></th>
+			{{/trackerFeasibilityExists}}
+			{{# trackerFeasibilityExists}}
+				<th><translatable>Max Completes / wave</translatable></th>
+			{{/trackerFeasibilityExists}}
+			<th>CPI <translatable>(Currency)</translatable></th>
+			<th><translatable>Audience Cost</translatable></th>
+		</thead>
+		<tbody>
+			{{# audiences}}
+				<tr>
+					<td>{{name}}</td>
+					<td>{{country_name}}</td>
+					<td>{{incidence}}</td>
+					<td>{{loi}}</td>
+					<td>{{field_duration}}</td>
+					<td>{{requested_completes}}</td>
+					{{^ trackerFeasibilityExists}}
+						<td>{{feasible_max}}</td>
+					{{/ trackerFeasibilityExists}}
+					{{# trackerFeasibilityExists}}
+						<td>{{feasible_max_per_wave}}</td>
+					{{/ trackerFeasibilityExists}}
+					<td>{{cpi}}({{currency}})</td>
+					{{^ trackerFeasibilityExists}}
+						<td>{{total_cost}}</td>
+					{{/ trackerFeasibilityExists}}
+					{{# trackerFeasibilityExists}}
+						<td>{{total_cost_per_wave}}</td>
+					{{/ trackerFeasibilityExists}}
+				</tr>
+				{{/ audiences}}
+		</tbody>
+	</table>
+</div>

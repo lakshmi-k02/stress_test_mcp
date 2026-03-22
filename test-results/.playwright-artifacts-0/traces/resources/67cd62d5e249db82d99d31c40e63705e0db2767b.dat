@@ -1,0 +1,353 @@
+
+{{^is_edit_mode}}
+<div class="d-flex flex-column mo_mt_12 projectTypeInfoWrapper">
+    <div class="d-grid mo_project_type_select_wrapper mo_border_1">
+        <div class="d-flex p-4 mo_project_type_select position-relative text-center projectTypeSelectorWrapper align-items-center">
+            <div class="d-flex align-itesm-center  gap-3 m-auto">
+                <i class="fa-solid fa-people-group mo_fs_42"></i>
+                <span class="mo-fw-400 mo_fs_18 m-auto"><translatable>Sample</translatable></span>
+            </div>
+            <input type="radio" 
+            class="position-absolute w-100 h-100 mo_left_0 mo_top_0 mo_opacity_0 projectTypeRadio"
+             name="projectCreateType" role="button" 
+            {{^is_default_internal_survey}} checked{{/is_default_internal_survey}} 
+            value="1"
+            />
+            <i class="fa-solid fa-info-circle mo_create_project_type_icon projectTypeInfoIconExternal"></i>  
+        </div>
+        <div class="d-flex p-4 mo_project_type_select position-relative text-center projectTypeSelectorWrapper align-items-center">
+            <div class="d-flex align-itesm-center gap-3 m-auto">
+                <i class="fa-solid fa-list-check mo_fs_42"></i>
+                <span class="mo-fw-400 mo_fs_18 m-auto"><translatable>Survey</translatable></span>
+            </div>
+           
+            <input type="radio" 
+                class="position-absolute w-100 h-100 mo_left_0 mo_top_0 mo_opacity_0 projectTypeRadio"
+                    name="projectCreateType" role="button"
+                    {{#is_default_internal_survey}} checked{{/is_default_internal_survey}}
+                    value="2"
+                    />
+            <i class="fa-solid fa-info-circle mo_create_project_type_icon projectTypeInfoIconInternal"></i>
+        </div>
+    </div>
+    <div class="audience_hover_pill_area externalToolTip" style="display: none; left: 129px; top: 75px;">
+        <p class="pill_body_text">
+            <p class="mo_text_2 mo_fs_12"><translatable>Use Make Opinion Respondent to be redirected to an external survey</translatable></p>
+        </p>
+    </div>
+    <div class="audience_hover_pill_area internalToolTip" style="display: none; right: 55px; top: 75px;">
+        <p class="pill_body_text">
+            <p class="mo_text_2 mo_fs_12"><translatable>Create and run the survey with Make Opinion Survey Designer</translatable></p>
+        </p>
+    </div>
+</div>
+{{/is_edit_mode}}
+{{#is_edit_mode}}
+<div class="mo_createQuestion_nav mb-3">
+    <ul id="editProjectNav" style="display:none">
+        <li>
+            <a class="editProjectNavItem active" role="button" data-show-item="general-settings">General Settings</a>
+        </li>
+        <li>
+            <a class="editProjectNavItem" role="button" data-show-item="mass-updates">Bulk Updates</a>
+        </li>
+    </ul>
+</div>
+{{/is_edit_mode}}
+<div id="general-settings" class="editProjectTabContent mo_mt_32 d-flex flex-column gap-4 mo_pt_24">
+    <div class="d-flex flex-column gap-1">
+        <label class="mo_fs_12 mo_text_2"><translatable>Project Name</translatable></label>
+        <input 
+            class="w-100 mo_dark_input_bg"
+            type="text"
+            minlength="3"
+            maxlength="150"
+            placeholder="Please insert name..."
+            value="{{project_name}}"
+            id="new-project-name" />
+    </div>
+    <div class="d-flex flex-column gap-1">
+        <label class="mo_fs_12 mo_text_2"><translatable>Project Description (Optional)</translatable></label>
+        <div class="cpm_textarea">
+            <textarea 
+                class="mt-0 mo_dark_input_bg"
+                translatable-attribute="placeholder"
+                placeholder="Please insert description..."
+                id="new-project-description">{{description}}</textarea>
+        </div>
+    </div>
+   {{!  <div class="d-flex flex-row gap-3 align-items-center d-none"><!--FIXME: Implementation pending-condition-based-hiding-->
+        <div class="">
+            <label class="mo_fs_12 mo_text_2"><translatable>Default Wave Duration:</translatable></label>
+            <input id="default-wave-duration" type=text class="ai_2 mo_dark_input_bg" placeholder="0" value="0" style="width: 64px"/>
+        </div>
+        <div class="">
+            <label class="mo_fs_12 mo_text_2"><translatable>Default Elimination Period:</translatable></label>
+            <input id="default-elimination-period" type=text class="ai_2 mo_dark_input_bg" placeholder="0" value="0" style="width: 64px"/>
+        </div>
+    </div> }}
+    <div class="d-flex gap-2 mo_mt_24">
+        <div class="d-flex flex-column gap-1 col-6">
+            <label class="mo_fs_12 mo_text_2"><translatable>Preferred Currency</translatable></label>
+            <div class="select_area">
+                <select id="new-project-currency" class="mo_bg_1" placeholder="Please select currency...">
+                    {{#currencies}}
+                        <option {{#selected}} selected{{/selected}} value="{{value}}" data-currency-id="{{id}}">{{value}}</option>
+                    {{/currencies}}
+                </select>
+
+                <span>
+                    <i class="fa-light fa-chevron-down"></i>
+                </span>
+            </div>
+        </div>
+        <div class="d-flex flex-column gap-1 col">
+            <label class="mo_fs_12 mo_text_2"><translatable>Project Managers</translatable></label>
+            <div class="select_area_create_project w-100">
+                <div class="goTo_wrapper">
+                    <button class="goTo_btn tooltip-dropdown-trigger mo_bg_1" type="button">
+                        <translatable>Select project managers</translatable>
+                        <i class="fa-light fa-chevron-down"></i>
+                    </button>
+                    <div class="create_project_managers goTo_hover_event" data-tooltip-dropdown style="position: fixed; left: 50%; height: 300px;">
+                        <div class="managers_email_wrapper">
+                            <div class="goTo_search">
+                                <span class="fa fa-search"></span>
+                                <input placeholder="Search for project manager..." id="project-manager-search" />
+                            </div>
+                            <ul id="project_managers">
+                                {{#team_members}}
+                                    <div class="settings_item" data-value="{{value}}" role="button" data-text="{{text}}" id="projectManager{{value}}">
+                                        <div class="d-flex justify-content-between settings_top_area">
+                                            <div class="settings_title ">
+                                                <span>{{text}}</span>
+                                            </div>
+                                            <div class="checkEvent_area ">
+                                                <div class="aud_custom_check " role="button">
+                                                    <i class="fa-light fa-check"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                {{/team_members}}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {{#admin_session}}
+        <div class="d-flex flex-column gap-1 col-6 d-none">
+            <label class="mo_fs_12 mo_text_2"><translatable>Field Managers</translatable></label>
+            <div class="select_area_create_project w-100">
+                 <div class="goTo_wrapper">
+                    <button class="goTo_btn tooltip-dropdown-trigger" type="button">
+                        <translatable>Select field managers</translatable>
+                        <i class="fa-light fa-chevron-down"></i>
+                    </button>
+                    <div class="create_project_managers goTo_hover_event" data-tooltip-dropdown>
+                        <div class="managers_email_wrapper">
+                            <div class="goTo_search">
+                                <span class="fa fa-search"></span>
+                                <input translatable-attribute="placeholder" placeholder="Search for field manager..." id="field-manager-search" />
+                            </div>
+                            <ul id="field_managers">
+                                {{#admin_users}}
+                                    <div class="settings_item" data-value="{{value}}" role="button" data-text="{{text}}" id="fieldManager{{value}}">
+                                        <div class="d-flex justify-content-between settings_top_area">
+                                            <div class="settings_title ">
+                                                <span>{{text}}</span>
+                                            </div>
+                                            <div class="checkEvent_area ">
+                                                <div class="aud_custom_check " role="button">
+                                                    <i class="fa-light fa-check"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                {{/admin_users}}
+                            </ul>
+                        </div>
+                    </div>
+                 </div>
+                
+            </div>
+        </div>
+        {{/admin_session}}
+
+    </div> 
+    
+    <div class="d-flex flex-column gap-2 d-none">
+        <label class="mo_fs_12 mo_text_2"><translatable>Customer Type</translatable></label>
+        <div class="select_area">
+            <select id="new-project-sample-type-id" class="mo_bg_1" placeholder="Please select customer type...">
+                {{#sample_types}}
+                    <option {{^is_active}} disabled{{/is_active}}{{#selected}} selected{{/selected}} value="{{id}}">{{name}}</option>
+                {{/sample_types}}
+            </select>
+
+            <span>
+                <i class="fa-light fa-chevron-down"></i>
+            </span>
+        </div>
+    </div>
+    {{#admin_session}}
+    <div class="d-flex flex-column gap-1 mo_mt_24">
+        <label class="mo_fs_12 mo_text_2"><translatable>Project Type</translatable></label>
+        <div class="select_area">
+            <select id="new-project-sample-research-type-id" translatable-attribute="placeholder" placeholder="Please select project type..." class="mo_bg_1 {{#admin_session}} hasError {{/admin_session}}">
+                        {{#admin_session}}
+                        <option value="0" translatable-option>Please Select</option>
+                        {{/admin_session}}
+                {{#research_types}}
+                    <option {{^is_active}} disabled{{/is_active}}{{#selected}} selected{{/selected}} value="{{id}}">{{name}}</option>
+                {{/research_types}}
+            </select>
+
+            <span>
+                <i class="fa-light fa-chevron-down"></i>
+            </span>
+        </div>
+    </div>
+    {{/admin_session}}
+
+    <div id="wave-settings-section" class="d-flex gap-2 mo_mt_24 d-none">
+        <div class="d-flex flex-column gap-1">
+          <label class="mo_fs_12 mo_text_2" for="default-wave-duration"><translatable>Wave Duration</translatable></label>
+          <div class="mo_input_unit_wrapper">
+            <input id="default-wave-duration" type="text" placeholder="0" value="{{tracker_fesibility_default_wave_duration}}" />
+            <span class="mo_input_unit_label"><translatable>days</translatable></span>
+          </div>
+        </div>
+        <div class="d-flex flex-column col gap-1">
+          <label class="mo_fs_12 mo_text_2" for="default-elimination-period"><translatable>Elimination Period</translatable></label>
+          <div class="mo_input_unit_wrapper">
+            <input id="default-elimination-period" type="text" placeholder="0" value="{{tracker_fesibility_default_elimination_period}}" />
+            <span class="mo_input_unit_label"><translatable>days</translatable></span>
+          </div>
+        </div>
+    </div>
+
+    <div id="new_task_section_name" class="d-flex flex-column gap-1 d-none">
+        <label class="mo_fs_12 mo_text_2"><translatable>Task Name (will be displayed to respondents)</translatable></label>
+        <input 
+            class="w-100 mo_dark_input_bg"
+            type="text"
+            minlength="3"
+            maxlength="150"
+            placeholder="Please insert task name..."
+            value="{{task_name}}"
+            id="new-task-name" />
+    </div>
+    <div id="new_task_section_description" class="d-flex flex-column gap-1 d-none">
+        <label class="mo_fs_12 mo_text_2"><translatable>Task Description (will be displayed to respondents)</translatable></label>
+        <div class="cpm_textarea">
+            <textarea 
+                class="mt-0 mo_dark_input_bg"
+                translatable-attribute="placeholder"
+                placeholder="Please insert task description..."
+                id="new-task-description">{{task_description}}</textarea>
+        </div>
+    </div>
+    
+    {{#admin_session}}
+    <div class="cpm_select_blk" style="display:none">
+        <label class="mo_fs_12 mo_text_2"><translatable>Billing Managers:</translatable></label>
+        <div class="select_area_create_project w-100">
+            <div class="goTo_wrapper">
+                <button class="goTo_btn tooltip-dropdown-trigger" type="button">
+                    <translatable>Select billing managers</translatable>
+                    <i class="fa-light fa-chevron-down"></i>
+                </button>
+                <div class="create_project_managers goTo_hover_event" data-tooltip-dropdown>
+                    <div class="managers_email_wrapper">
+                        <div class="goTo_search">
+                            <span class="fa fa-search"></span>
+                            <input placeholder="Search for billing manager..." id="billing-manager-search" />
+                        </div>
+                        <ul id="billing_managers">
+                            {{#admin_users}}
+                                <div class="settings_item" data-value="{{value}}" role="button" data-text="{{text}}" id="billingManager{{value}}">
+                                    <div class="d-flex justify-content-between settings_top_area">
+                                        <div class="settings_title ">
+                                            <span>{{text}}</span>
+                                        </div>
+                                        <div class="checkEvent_area ">
+                                            <div class="aud_custom_check " role="button">
+                                                <i class="fa-light fa-check"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            {{/admin_users}}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cpm_select_blk" style="display:none;">
+        <label class="mo_fs_12 mo_text_2"><translatable>Priority:</translatable></label>
+        <div class="select_area">
+            <select id="service_level" placeholder="Please select the priority..." class="mo_bg_1">
+            {{#priorities}}
+                <option {{#selected}} selected{{/selected}} value="{{id}}">{{name}}</option>
+            {{/priorities}}
+            </select>
+
+            <span>
+                <i class="fa-light fa-chevron-down"></i>
+            </span>
+        </div>
+    </div>
+
+    {{/admin_session}}
+
+    <div class="cpm_select_area d-none">
+        {{#template_category}}
+        <div class="cpm_select_blk " style="display:none">
+            <label class="mo_fs_12 mo_text_2"><translatable>Selected Template:</translatable></label>
+            <div class="cpm_template_elements">
+                <div class="cpm_template_header">
+                    <h4>{{template_category}}</h4>
+                    <span class="nav__line"></span>
+                </div>
+
+                <div class="cpm_template_contents">
+                    <h3>{{template_name}}</h3>
+                    <p>{{template_description}}</p>
+                </div>
+            </div>
+        </div>
+        {{/template_category}}
+        <span class="badge badge-danger" style="display:none;" id="emptyProjectType"><translatable>Please Select Project Type to continue</translatable></span>
+    </div>
+    <div id="wave-warning-alert" class="mo_alert_wrapper mo_alert_danger d-none">
+        <div class="d-flex align-items-center justify-content-between">
+            <p>
+                <span>
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </span>
+                <span class="mo_alert_text"><translatable>Wave Duration and Elimination Period must be valid numbers greater than 0.</translatable></span>
+            </p>
+        </div>
+    </div>
+    {{#communication_about_project_issues}}
+    <div class="d-flex gap-2 align-items-center mo_mt_24">
+        <label class="mo_custom_check_with_input" for="chk-receive-communication">
+            <i class="fa-light fa-check"></i>
+            <input type="checkbox" id="chk-receive-communication" style="opacity:0;" checked />
+        </label>
+        <span>
+            <label for="chk-receive-communication">
+                <translatable>Receive email updates from the Make Opinion team about project progress</translatable>
+            </label>
+        </span>
+    </div>
+    {{/communication_about_project_issues}}
+</div>
+
+<div style="display:none" id="mass-updates" class="editProjectTabContent">
+{{> edit-project-mass-audience-update}}
+</div>

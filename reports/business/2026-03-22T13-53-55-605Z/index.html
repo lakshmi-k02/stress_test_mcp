@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Test Report</title>
+  <style>
+    :root {
+      --bg: #f6f3eb;
+      --panel: #fffdf8;
+      --ink: #1f1a17;
+      --muted: #6f655d;
+      --line: #ded4c7;
+      --accent: #0f766e;
+      --warn: #b45309;
+      --bad: #b42318;
+      --good: #166534;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(15,118,110,0.10), transparent 25%),
+        linear-gradient(180deg, #f8f5ef 0%, var(--bg) 100%);
+    }
+    .wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin: 0 0 8px;
+    }
+    .sub {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .card, .tableWrap {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(31, 26, 23, 0.05);
+    }
+    .card {
+      padding: 18px;
+    }
+    .label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .value {
+      font-size: 1.4rem;
+      line-height: 1.2;
+    }
+    .tableWrap {
+      overflow: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 980px;
+    }
+    .stepsTable {
+      min-width: 640px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      background: rgba(255,255,255,0.7);
+    }
+    .stepsTable th, .stepsTable td {
+      padding: 10px 12px;
+      font-size: 0.9rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th {
+      font-size: 0.9rem;
+      color: var(--muted);
+      background: rgba(222, 212, 199, 0.2);
+    }
+    .title {
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .meta, .muted {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .pill {
+      display: inline-block;
+      margin: 0 8px 8px 0;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(15,118,110,0.08);
+      color: var(--accent);
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+    .status {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      text-transform: capitalize;
+      background: rgba(111,101,93,0.1);
+    }
+    .status-passed { color: var(--good); background: rgba(22,101,52,0.10); }
+    .status-failed, .status-timedOut, .status-interrupted { color: var(--bad); background: rgba(180,35,24,0.10); }
+    .status-skipped { color: var(--warn); background: rgba(180,83,9,0.10); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Business-Friendly Test Report</h1>
+    <div class="sub">Generated 2026-03-22T13:55:42.432Z · Focused on application latency and scenario outcomes.</div>
+    <div class="cards">
+      
+            <div class="card">
+              <div class="label">Run Status</div>
+              <div class="value">failed</div>
+            </div>
+          
+            <div class="card">
+              <div class="label">Tests</div>
+              <div class="value">1</div>
+            </div>
+          
+            <div class="card">
+              <div class="label">Average App Latency</div>
+              <div class="value">0 ms</div>
+            </div>
+          
+            <div class="card">
+              <div class="label">Average Test Duration</div>
+              <div class="value">1.5 min</div>
+            </div>
+          
+            <div class="card">
+              <div class="label">Slowest Scenario</div>
+              <div class="value">opens an existing survey and appends configured questions (0 ms)</div>
+            </div>
+          
+    </div>
+    <div class="tableWrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Scenario</th>
+            <th>Status</th>
+            <th>App Latency</th>
+            <th>Total Test Time</th>
+            <th>Business Steps</th>
+            <th>Slowest Point</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>
+            <div class="title">opens an existing survey and appends configured questions</div>
+            <div class="meta">edit-existing-survey-question.spec.ts · chromium</div>
+          </td>
+          <td><span class="status status-failed">failed</span></td>
+          <td>0 ms</td>
+          <td>1.5 min</td>
+          <td><span class="muted">No business step data captured</span></td>
+          <td>
+            <div>No Step Metrics Captured</div>
+            <div class="meta">0 ms</div>
+          </td>
+          <td><div>Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator:  locator(&#39;a[href*=&quot;project_id&quot;]&#39;).filter({ hasText: /March 22 custom_survey/i }…</div></td>
+        </tr>
+      </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

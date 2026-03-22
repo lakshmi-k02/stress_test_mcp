@@ -1,0 +1,39 @@
+<div id="zip-code-edit-collection">
+    <div class=" d-flex flex-row gap-2 mb-1">
+        <div class="align-self-center">
+            <strong>
+                <translatable>Collection Name</translatable>
+            </strong>
+        </div>
+        <div class="flex-grow-1">
+            <input type="text" class="w-100" id="zip-code-collection-name" value="{{collectionName}}" readonly></input>
+        </div>
+    </div>
+    <div class="mo_alert_wrapper mo_alert_danger" id="collectionNameErrorWrapper" style="display:none;">
+        <div class="d-flex align-items-center justify-content-between">
+            <p>
+                <span>
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </span>
+                <span class="mo_alert_text">Collection name can not be empty</span>
+            </p>
+        </div>
+    </div>
+    <div class="d-flex flex-column mb-3 cpm_textarea h-100">
+        <textarea placeholder="Please insert zip codes..." class="w-100 p-2 h-100" id="zip-code-zips">{{zipcodes}}</textarea>
+        <small class="fst-italic">
+            <translatable>Paste comma, semicolon or breakdown separated zipcodes.</translatable>
+        </small>
+    </div>
+    <div class="d-flex flex-row answer_single_child">
+        <div class="survey_question__blk w-100 py-2">
+            <input type="checkbox" id="zip-code-ignore-errors" />
+            <label for="zip-code-ignore-errors">
+                <translatable>Skip Zip Code validation</translatable>
+            </label>
+            <span class="survey_tooltip survey_tooltip--help">
+                <i class="fa-light fa-circle-question"></i>
+            </span>
+        </div>
+    </div>
+</div>

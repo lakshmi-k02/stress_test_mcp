@@ -1,0 +1,28 @@
+<div>
+    {{#is_lottie}}
+    <div class="d-{{#hide}}none{{/hide}}{{^hide}}block{{/hide}} justify-content-center align-items-center mt-3 mb-5" {{#spinner_id}} id="{{spinner_id}}"{{/spinner_id}}>
+        <div class="d-flex justify-content-center align-items-center">
+            <dotlottie-player autoplay loop mode="normal"
+                src="{{url}}"
+                style="width:300px; height:300px;">
+            </dotlottie-player>
+        </div>
+        <div class="surveyPrompt_loader_content" style="width:100%">
+            <h4 class="loadingMainText">{{loading_text}}</h4>
+            <p class="mo_text_blue">{{loading_sub_text}}</p>
+        </div>
+    </div>
+    {{/is_lottie}}
+    {{^is_lottie}}
+    <div class="d-{{#hide}}none{{/hide}}{{^hide}}flex{{/hide}} justify-content-center p-5 w-100 spinner-container"{{#spinner_id}} id="{{spinner_id}}"{{/spinner_id}}>
+        <div class="spinner-border" role="status">
+            {{#loading}}
+            <span class="sr-only">{{loading}}</span>
+            {{/loading}}
+            {{^loading}}
+            <span class="sr-only">Loading...</span>
+            {{/loading}}
+        </div>
+    </div>
+    {{/is_lottie}}
+</div>

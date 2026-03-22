@@ -1,0 +1,11 @@
+<li data-audience-id="{{href}}" role="button">
+    <a>
+            <img    
+            style="height:24px;"
+            src="{{page.base_folder}}/{{page.assets_folder}}/img/flags/{{flag}}.svg" 
+            alt="{{country_name}}" 
+            class="rounded-3 me-1" />
+        <span id="link-text">{{link_text}}</span>
+        {{> audience-overview-status-icon-only}}
+    </a>
+</li>

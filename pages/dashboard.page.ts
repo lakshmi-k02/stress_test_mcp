@@ -20,6 +20,10 @@ export class DashboardPage {
     }).first();
   }
 
+  private escapeRegExp(value: string): string {
+    return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
   public get createSurveyButton(): Locator {
     return this.locatorByLabels([/create survey/i, /new survey/i, /survey designer/i]);
   }
@@ -34,6 +38,18 @@ export class DashboardPage {
 
   public get continueButton(): Locator {
     return this.page.getByRole('button', { name: /continue/i });
+  }
+
+  public get recentProjectsButton(): Locator {
+    return this.page.getByRole('button', { name: /recent projects/i }).first();
+  }
+
+  public get recentTabButton(): Locator {
+    return this.page.getByRole('button', { name: /recent\s+\d+/i }).first();
+  }
+
+  public get projectSearchInput(): Locator {
+    return this.page.getByRole('textbox', { name: /search project name, id, etc|search for projects/i }).first();
   }
 
   private async waitForUiReady(): Promise<void> {
@@ -94,5 +110,43 @@ export class DashboardPage {
     }
 
     await this.clickWhenReady(this.createSurveyButton);
+  }
+
+  public async openExistingSurveyByName(surveyName: string): Promise<void> {
+    console.log(`[edit-flow][dashboard] preparing to open existing survey: "${surveyName}"`);
+    await this.waitForReady();
+
+    if (await this.recentProjectsButton.isVisible().catch(() => false)) {
+      console.log('[edit-flow][dashboard] opening recent projects menu');
+      await this.clickWhenReady(this.recentProjectsButton);
+    }
+
+    if (await this.recentTabButton.isVisible().catch(() => false)) {
+      console.log('[edit-flow][dashboard] switching to Recent tab');
+      await this.clickWhenReady(this.recentTabButton);
+    }
+
+    if (surveyName && (await this.projectSearchInput.isVisible().catch(() => false))) {
+      console.log(`[edit-flow][dashboard] filtering projects with search text: "${surveyName}"`);
+      await this.projectSearchInput.fill(surveyName);
+      await this.waitForUiReady();
+    }
+
+    const visibleProjectCards = this.page
+      .locator('main a[href*="project_id"]:visible')
+      .filter({ hasText: new RegExp(this.escapeRegExp(surveyName), 'i') });
+
+    const visibleProjectCount = await visibleProjectCards.count();
+    console.log(`[edit-flow][dashboard] found ${visibleProjectCount} matching survey entries; selecting the first one in the list`);
+
+    if (visibleProjectCount === 0) {
+      throw new Error(`No visible survey entries found for "${surveyName}" after filtering the dashboard list.`);
+    }
+
+    const projectLink = visibleProjectCards.first();
+
+    console.log(`[edit-flow][dashboard] clicking first visible survey result for: "${surveyName}"`);
+    await this.clickWhenReady(projectLink, 60_000);
+    console.log(`[edit-flow][dashboard] survey opened: "${surveyName}"`);
   }
 }

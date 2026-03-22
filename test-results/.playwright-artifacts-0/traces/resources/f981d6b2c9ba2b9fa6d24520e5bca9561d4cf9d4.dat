@@ -1,0 +1,56 @@
+<div class="audiences_survey_top_blk_right_area audience_status_change_btn ms-auto">
+    <div class="survey_Dots_event audience_menu_no_action status_icons" data-audience-id="{{id}}">
+        {{# show_setup }}
+        <button class="mo_status_btn primary_btn audiences_setUp_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-gear"></i>
+        </button>
+        {{/ show_setup }}
+        {{# show_active }}
+        <button class="mo_status_btn primary_btn live_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-circle"></i>
+        </button>
+        {{/ show_active }}
+        {{# show_paused }}
+        <button class="mo_status_btn primary_btn paused_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-circle-pause"></i>
+        </button>
+        {{/ show_paused }}
+        {{# show_suspended }}
+        <button class="mo_status_btn primary_btn paused_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-warning"></i>
+        </button>
+        {{/ show_suspended }}
+        {{# show_stopped }}
+        <button class="mo_status_btn primary_btn finished_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-square"></i>
+        </button>        
+        {{/ show_stopped }}
+        {{# show_completed }}
+        <button class="mo_status_btn primary_btn finished_btn tooltip-dropdown-trigger pe-none">
+            <i class="fa-solid fa-badge-check"></i>
+        </button>
+        {{/ show_completed }}
+        <div class="audience_hover_pill_area" style="display: none; width: auto; right:0px;">
+            <p class="pill_body_text text-nowrap">
+                {{# show_setup }}
+                Pending Launch
+                {{/ show_setup }}
+                {{# show_active }}
+                Active
+                {{/ show_active }}
+                {{# show_paused }}
+                Paused
+                {{/ show_paused }}
+                {{# show_suspended }}
+                Suspended
+                {{/ show_suspended }}
+                {{# show_stopped }}
+                Stopped        
+                {{/ show_stopped }}
+                {{# show_completed }}
+                Completed
+                {{/ show_completed }}
+            </p>
+        </div>
+    </div>
+</div>

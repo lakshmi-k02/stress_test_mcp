@@ -1,0 +1,47 @@
+
+{{#custom_screener_msg_objs}}
+<div>
+	<div class="mo_alert_wrapper mo_alert_info feasibility_running_msg" data-question-id="{{questionId}}" data-audience-id="{{audienceId}}"
+		style="{{^ isFeasibilityRunning}}{{# isWaitingForFeasibiltyCheck}}display:none{{/ isWaitingForFeasibiltyCheck }}{{/ isFeasibilityRunning}}">
+		<div class="d-flex align-items-center justify-content-between">
+			<p>
+				<span>
+					<i class="fa-solid fa-triangle-exclamation"></i>
+				</span>
+				<span class="mo_alert_text">
+					<span>
+						<b>{{customScreenerId}}</b>
+						<translatable>is live</translatable>:
+						<span data-question-id="{{questionId}}" data-audience-id="{{audienceId}}" class="feasibility-current-count">{{feasibilityCurrentCount}}</span>
+						<translatable>answers collected</translatable>
+					</span>
+				</span>
+			</p>
+			<button type="button" class="mo_glow_btn mo_glow_secondary_strong btn-view-screen-states-from-audience-details"
+				data-question-id="{{questionId}}" data-audience-id="{{audienceId}}" id="btn-view-screener-stats">
+				<translatable>View Screener Stats</translatable>
+			</button>
+		</div>
+	</div>
+	<div class="mo_alert_wrapper mo_alert_info waiting_feasibility_check_msg" data-question-id="{{questionId}}" data-audience-id="{{audienceId}}" 
+		style="{{# isFeasibilityRunning}}{{^ isWaitingForFeasibiltyCheck}}display:none{{/ isWaitingForFeasibiltyCheck }}{{/ isFeasibilityRunning}}">
+		<div class="d-flex align-items-center justify-content-between">
+			<p>
+				<span>
+					<i class="fa-solid fa-triangle-exclamation"></i>
+				</span>
+				<span class="mo_alert_text">
+					<span>
+						<b>{{customScreenerId}}</b>
+						<translatable>has been completed</translatable>. <translatable>Please review the incidence and run a feasibility check update</translatable>.
+					</span>
+				</span>
+			</p>
+			<button type="button" class="mo_glow_btn mo_glow_secondary_strong btn-run-calc-audience"
+				data-question-id="{{questionId}}" data-audience-id="{{audienceId}}">
+				<translatable>Run Feasibility Check</translatable>
+			</button>
+		</div>
+	</div>
+</div>
+{{/custom_screener_msg_objs}}

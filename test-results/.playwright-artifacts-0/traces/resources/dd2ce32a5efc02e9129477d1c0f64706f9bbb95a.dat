@@ -1,0 +1,14 @@
+<li class="mb-0 mo_audience_list_item eliminationAudienceItem {{^is_editable}} mo_audience_list_item_selected mo_bg_1 {{/is_editable}}" role="button">
+    <div class="addElimination_accordion_check_blk custom_check_components">
+        {{#is_editable}}
+        <input type="checkbox" id="elimination-{{id}}" name="elimination-{{id}}" class="d-none" />
+        <label for="elimination-{{id}}">
+            <p> <span class="mo_audience_id mo_border_right pe-2">{{ id }}</span> <span class="mo_audience_name_text ms-1">{{ name }}<span></p>
+        </label>
+        {{/is_editable}}
+        {{^is_editable}}
+            <p> <span class="mo-fw-400 mo_audience_id mo_border_right pe-2">{{ id }}</span> <span class="mo-fw-400 mo_audience_name_text ms-1">{{ name }}<span></p>
+        {{/is_editable}}
+    </div>
+    <span class=""> {{ count_completes }} </span>
+</li>

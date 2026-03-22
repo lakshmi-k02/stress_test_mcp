@@ -1,0 +1,5 @@
+<div class="d-flex justify-content-center align-items-center">
+	<dotlottie-player class="has-lottie-player" autoplay loop mode="normal" 
+        src="assets-v3/lotties/loading-box.lottie" style="width:400px">
+	</dotlottie-player>
+</div>

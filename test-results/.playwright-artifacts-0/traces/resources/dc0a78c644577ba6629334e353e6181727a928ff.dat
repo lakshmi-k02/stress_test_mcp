@@ -1,0 +1,36 @@
+<div class="addElimination_accordion_single_wrapper mo_bg_1 rounded-0">
+    <div class="addElimiation_accordion_header mo_pl_12 mo_pt_12">
+        <div class="accordion_click_blk d-none">
+            <span class="survey_tooltip survey_tooltip--plus accordion_open" style="display: none;">
+                <i class="fa-solid fa-square-plus"></i>
+            </span>
+            <span class="survey_tooltip survey_tooltip--plus accordion_close" >
+                <i class="fa-solid fa-square-minus"></i>
+            </span>
+        </div>
+
+        <h4 class="mo_question_text mo-fw-400">{{project_name}}</h4>
+    </div>
+
+    <div class="addElimiation_accordion_body">
+        <div class="addElimiation_accordion_body_header">
+            <div class="select_unselect_btn_blk d-none">
+                {{#show_select_unselect_all}}
+                <button class="select_all mo_nav_btn_1">
+                    Select All
+                </button>
+                <button class="unselect_all mo_nav_btn_1">
+                    Unselect All
+                </button>
+                {{/show_select_unselect_all}}
+            </div>
+            <p class="recontacts_header_text">Audience</p>
+            <p class="recontacts_header_text">Completes</p>
+        </div>
+        <ul>
+            {{#audiences}}
+            {{> elimination-audience}}
+            {{/audiences}}
+        </ul>
+    </div>
+</div>

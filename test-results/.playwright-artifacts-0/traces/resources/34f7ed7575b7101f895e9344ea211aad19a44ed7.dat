@@ -1,0 +1,38 @@
+{{^showHideButtonType}}
+<div id="div-show-or-hide-inactive-audiences" class="mo-fw-600" role="button">
+	<span id="show-audiences-message" style="{{#showInActiveElements}}display:none{{/showInActiveElements}}">
+		<translatable>and</translatable> <span class="mo-text-blue">{{hidden_as_inactive_audience_count}}</span>
+		<translatable>Inactive audiences</translatable>...
+	</span>
+	<span id="hide-audiences-message" style="{{^showInActiveElements}}display:none{{/showInActiveElements}}">
+		<translatable>Hide inactive audiences</translatable>...
+	</span>
+</div>
+{{/showHideButtonType}}
+{{#showHideButtonType}}
+<div class="external_check_area flex-row">
+	<div class="d-flex align-items-center w-100 mb-2 px-4 mo_mt_24">
+		<p class="fw-bold" style="
+    font-weight: 400!important;!importan;!importa;!import;!impor;!impo;!imp;!im;!i;!;
+    color: #72727E;
+    font-size: 14px;
+">
+			<span>
+				<i class="fa-light fa-snooze"></i>
+			</span>{{hidden_as_inactive_audience_count}} <translatable>Inactive Audiences</translatable> (<translatable>no activity in the past 30 days</translatable>)
+		</p>
+		<span class="nav__line ms-2 me-2"></span>
+		<div id="div-show-or-hide-inactive-audiences" class="me-auto"  role="button">
+			<button class="hide-redirect-links mo_glow_btn mo_glow_cancel" id="hide-audiences-message" type="button" style="{{^showInActiveElements}}display:none{{/showInActiveElements}}">
+				<i class="fa-light fa-eye-slash"></i>
+				<span><translatable>Hide inactive audiences</translatable></span>
+			</button>
+			<button class="show-redirect-links mo_glow_btn mo_glow_cancel" id="show-audiences-message" type="button" style="{{#showInActiveElements}}display:none{{/showInActiveElements}}
+">
+				<i class="fa-light fa-eye"></i>
+				<span><translatable>Show Inactive Audiences</translatable></span>
+			</button>
+		</div>
+	</div>
+</div>
+{{/showHideButtonType}}

@@ -1,0 +1,78 @@
+<div>
+	<div class="audiences_survey_top_blk_left_area">
+		<i class="audiences_survey_flag" style="position:relative;">
+			<img src="{{page.base_folder}}/{{page.assets_folder}}/img/flags/{{flag}}.svg" alt="{{country_name}}" class="rounded-3" />
+				<div class="audience_hover_pill_area" style="display: none; text-wrap: nowrap">
+					<p class="pill_body_text" style="display:block !important">
+						Audience ID: 
+						<span class="ms-1"> 
+							{{id}}
+						</span> 
+						<br />
+					</p>
+				</div>
+		</i>
+		<div class="audience_name_id_wrapper">
+			<span class="mo_slider_sub_title_description m-0 p-0"> {{id}}</span>
+			<p class="audience_name_label"> 
+				{{name}}
+			</p>
+		</div>
+	</div>
+<!--
+	<div class="d-flex align-items-center">
+		<h5 class="mo_slider_sub_title me-2"><translatable>Audience Summary</translatable></h5>
+		<span class="nav__line"></span>
+	</div>
+	<div class="mb-2">
+		<span class="mo_slider_sub_title_description"><translatable>Overview of your target audience, including country / language, eliminations, recall etc.</translatable></span>
+	</div>
+-->
+	<div class="progressAudience_recommended_lists mo_left_border_section" id="audience_recommended_list">
+		<div class="d-flex mt-3 mb-3">
+			<div class="d-flex" style="gap:32px; margin-left:12px">
+				<div>
+					<span class="mo_text_sm_muted"><translatable>Country</translatable></span>
+					<p class="mo_text_md">{{country_name}}</p>
+				</div>
+				<span class="mo_vertical_divider"></span>
+				<div>
+					<span class="mo_text_sm_muted"><translatable>Language</translatable></span>
+					<p class="mo_text_md">{{language_name}}</p>
+				</div>
+				<!--
+				<span class="mo_vertical_divider"></span>
+				<div>
+					<span class="mo_text_sm_muted"><translatable>Eliminations</translatable></span>
+					<p class="mo_text_md">{{eliminations}}</p>
+				</div>
+				<span class="mo_vertical_divider"></span>
+				<div>
+					<span class="mo_text_sm_muted"><translatable>Recall</translatable></span>
+					<p class="mo_text_md">{{recall_status}}</p>
+				</div>
+				-->
+			</div>
+		</div>
+		{{# tracker_feasibility}}
+			<div class="d-flex tracker_feasibility pt-3">
+				<div>
+					<span class="mo_text_sm_muted"><translatable>Number of Waves</translatable></span>
+					<p class="mo_text_md">
+						{{number_of_waves}}
+					</p>
+				</div>
+				<span class="mo_vertical_divider" style="height:45px;"></span>
+				<div>
+					<span class="mo_text_sm_muted"><translatable>Wave Duration</translatable></span>
+					<p class="mo_text_md">{{wave_duration}}</p>
+				</div>
+				<span class="mo_vertical_divider" style="height:45px;"></span>
+				<div>
+					<span class="mo_text_sm_muted"><translatable>Elimination Period</translatable></span>
+					<p class="mo_text_md">{{elimination_period}}</p>
+				</div>
+			</div>
+		{{/ tracker_feasibility}}
+	</div>
+</div>

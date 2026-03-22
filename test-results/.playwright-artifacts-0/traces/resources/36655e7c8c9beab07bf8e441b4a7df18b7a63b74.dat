@@ -1,0 +1,14 @@
+<div class="single_catv_content">
+    <p class="mo_question_type_icon_wrapper">
+        {{question_name}}
+    </p>
+    <div class="catv_list">
+        {{#answers}}
+            <span class="catv_item catv_age_limit">{{answer_text}}</span>
+            {{#quota}}
+                <span class="mo_slider_sub_title_description mo-fw-300">({{quota_percent}}%)</span>
+            {{/quota}}
+            <span class="catv_divider"></span>
+        {{/answers}}
+    </div>
+</div>

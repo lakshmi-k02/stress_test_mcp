@@ -1,0 +1,94 @@
+<li class="survey_parent_li" data-question-category="{{question_category}}" data-question-key="{{question_key}}" data-question-id="{{#question_id}}{{question_id}}{{/question_id}}{{#id}}{{id}}{{/id}}"> 
+    <div class="survey__question_area mo_border_bottom pb-1">
+        <div class="survey_question__blk col-md-12">
+            {{#with_checkbox}}
+            <input class="questions-view-select-chk-box d-none" type="checkbox"{{^has_answers}} data-no-answers{{/has_answers}} />
+            {{/with_checkbox}}
+            {{#has_answers}}
+            <div class="accordion_click_blk">
+                <span class="survey_tooltip survey_tooltip--plus accordion_open"{{#show_answers}} style="display:none"{{/show_answers}}>
+                    <i class="fa-light fa-square-plus"></i>
+                </span>
+                <span class="survey_tooltip survey_tooltip--plus accordion_close"{{^show_answers}} style="display:none"{{/show_answers}}>
+                    <i class="fa-light fa-square-minus"></i>
+                </span>
+            </div>
+            {{/has_answers}}
+            {{^has_answers}}
+            <div class="accordion_click_blk" style="width:39px;height:32px"></div>
+            {{/has_answers}}
+            <div class="survey_pill_area mo_question_type_icon_wrapper align-items-center d-flex">
+                {{{question_icon}}}
+                <span class="mo_vertical_divider_2" style="height: 14px;"></span>
+                <div class="custom_pill__blk">
+                    <div class="pill_audience_event">
+                        <p class="question_type_pill {{^is_custom}}{{/is_custom}}{{#is_custom}}{{/is_custom}}">
+                            {{question_key}}
+                        </p>
+                        <div class="audience_hover_pill_area">
+                            <div class="pill_head">
+                                <h5>Standard Question</h5>
+                                <span class="nav__line"></span>
+                            </div>
+                            <p class="pill_body_text">
+                                Question Type:
+                                <span>{{question_type}}</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            {{#show_select_all}}
+                <div class="show_hide_btn_wrapper gap-1" {{#show_answers}} style="gap:4px; display:flex"{{/show_answers}}{{^show_answers}} style="display:none"{{/show_answers}}>
+                    {{# show_search}}
+                    <button class="selectFilteredBtn mo_nav_btn_1" data-question-id="{{#question_id}}{{question_id}}{{/question_id}}{{#id}}{{id}}{{/id}}" data-type="selectFiltered" type="button">
+                        <span><translatable>Select Filtered</translatable></span>
+                    </button>
+                    <div class="mo_vertical_divider"></div>
+                    {{/ show_search}}
+                    <button class="selectUnselectAllBtn mo_nav_btn_1" data-question-id="{{#question_id}}{{question_id}}{{/question_id}}{{#id}}{{id}}{{/id}}" data-type="selectAll" type="button">
+                        <span><translatable>Select All</translatable></span>
+                    </button>
+                    <div class="mo_vertical_divider"></div>
+                    <button class="selectUnselectAllBtn mo_nav_btn_1" data-question-id="{{#question_id}}{{question_id}}{{/question_id}}{{#id}}{{id}}{{/id}}" data-type="unselectall" type="button">
+                        <span><translatable>Unselect All</translatable></span>
+                    </button>
+                </div>
+                
+            {{/show_select_all}}
+        </div>
+    </div>
+    <h5 class="survey_question_text col" style="padding-right:42px; margin-left:32px;">{{question_text}}</h5>
+    {{#has_answers}}
+    <div class="survey__answer_area"{{#show_answers}} style="display:block"{{/show_answers}}{{^show_answers}} style="display:none"{{/show_answers}}>
+        <ul class="all_answer_blk">
+            {{#answers}}
+            <li class="answer_single_child" data-question-id="{{question_id}}" data-question-key="{{question_key}}" data-answer-key="{{answer_key}}" data-answer-id="{{id}}">
+                <div class="given_answer checking_answer_audience mo_new_answer_block px-3 py-1">
+                    <div class="answer_click_blk invisible mo_width_0"{{#hide_checkbox}} style="display:none"{{/hide_checkbox}}>
+                        <span class="ban_answer">
+                            <i class="fa-light fa-ban"></i>
+                        </span>
+                        <span class="check_answer" style="display: none;">
+                            <i class="fa-solid fa-square-check"></i>
+                        </span>
+                    </div>
+                    {{#answer_text}}
+                        <span class="optional_answer mo_fs_14">{{answer_text}}</span>
+                    {{/answer_text}}
+                    {{^answer_text}}
+                      {{# answer_text_locale}}
+                        <span class="optional_answer mo_fs_14">{{answer_text_locale}}</span>
+                      {{/ answer_text_locale}}
+                      {{^ answer_text_locale}}
+                        <span class="optional_answer mo_fs_14">{{answer_text_en}}</span>
+                      {{/ answer_text_locale}}
+                    {{/answer_text}}
+                </div>
+            </li>
+            {{/answers}}
+        </ul>
+    </div>
+    {{/has_answers}}
+</li>

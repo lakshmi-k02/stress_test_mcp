@@ -1,0 +1,118 @@
+<div id="massUpdateFieldsWrapper" class="mo_box_shadow_border_7 mo_border_radius_12 mo_p_24 mo_mt_24">
+    <div class="">
+        <div class="audiences_survey_top_blk mo_border_bottom_blue justify-content-between mo_mb_48">
+            <h5 class="mo_fs_18 mo-fw-400 mo_title_letter_spacing"><translatable>Update Audiences</translatable></h5>
+            <div class="select_unselect_btn_blk" style="height:0px;">
+                <button class="select_all mo_nav_btn_1" id="audiences-select-all">
+                    Select All
+                </button>
+                <span class="mo_vertical_divider" style="height: 32px;"></span>
+                <button class="unselect_all mo_nav_btn_1" id="audiences-un-select-all">
+                    Unselect All
+                </button>
+            </div>
+        </div>
+        <div class="mb-1 d-none">
+            <span class="mo_slider_sub_title_description"><translatable>Select one or multiple audiences to update.</translatable></span>
+        </div>
+        <div class="d-flex w-100">
+            <div class="ms-auto">
+                <div class="audience_setting_wrapper mo_bg_transperant p-0" style="margin-right:-12px;">
+                    <div class="single_audience_setting border-0" style="width:77px;">
+                        <h6 class="mo_settings_description mb-3">
+                            <translatable>Completes</translatable>
+                        </h6>
+                    </div>
+                    <div class="single_audience_setting border-0" style="width:107px;">
+                        <h6 class="mo_settings_description mb-3">
+                            <translatable>Field(days)</translatable>
+                        </h6>
+                    </div>
+                    <div class="single_audience_setting border-0" style="width:100px;">
+                        <h6 class="mo_settings_description mb-3">
+                            <translatable>LOI(min)</translatable>
+                        </h6>
+                    </div>
+                    <div class="single_audience_setting border-0" style="width:97px;">
+                        <h6 class="mo_settings_description mb-3">
+                            <translatable>IR(%)</translatable>
+                        </h6>
+                    </div>
+                    {{# admin_session}}
+                    <div class="single_audience_setting border-0 pe-0" style="width:97px;">
+                        <h6 class="mo_settings_description mb-3">
+                            <translatable>CPI</translatable>({{{currency_symbol}}})
+                        </h6>
+                    </div>
+                    {{/ admin_session}}
+                </div>
+            </div>
+        </div>
+        <div class="audienceBalance_lists_content mo_launch_audiences_margin">
+            {{#audiences}}
+                <div class="audienceBalance_single_list flex-column massUpdateAudienceItemWrapper mo_border_radius_0 mb-0 mo_border_bottom_0" role="button"
+                data-audience-id="{{id}}">
+                    <div class="d-flex justify-content-between w-100 ">
+                        <div>
+                            <label class="custom_check_container d-none">
+                                <input type="checkbox" id="audience-{{id}}" value="{{id}}" data-audience-id="{{id}}" class="custom_check_input">
+                                <span class="custom_check_checkmark"></span>
+                            </label>
+                            <img src="{{page.base_folder}}/{{page.assets_folder}}/img/flags/{{country_code_lower}}.svg"
+                                alt="{{flag}}"
+                                class="rounded-3" />
+                            <span class="d-flex"><label>{{name}}</label></span>
+                        </div>
+                        <div class="ms-auto massUpdateAudienceFieldWrapper">
+                            {{> edit-project-mass-audience-update-input-values}}
+                        </div>
+                    </div>
+                </div>
+            {{/audiences}}
+        </div>
+        <div>
+            <div class="mo_alert_wrapper mo_alert_danger mt-2" id="edit-mass-audience-error" style="display:none">
+                <div class="d-flex align-items-center justify-content-between">
+                    <p>
+                        <span>
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </span>
+                        <span class="mo_alert_text" id="edit-mass-audience-error-content"></span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="mo_mt_24 mo_launch_audiences_margin" style="margin-left: -24px;">
+        <div>
+            <label for="chk-update-feasibility"
+                style="padding: 18px; cursor: pointer; margin: 0;"
+                class="d-flex align-items-center justify-content-between mo_setting_item mo_border_top mo_border_bottom mo_px_24 mo_bulk_setting_item">
+                <div class="d-flex align-items-center gap-1">
+                    <i class="fa-solid mo_text_blue fa-arrow-rotate-right" style="width: 30px;"></i>
+                    <p class="mo_fs_14">Update Feasibility</p>
+                </div>
+                <span class="custom_check_container">
+                    <input type="checkbox" id="chk-update-feasibility" class="custom_check_input">
+                    <span class="custom_check_checkmark"></span>
+                </span>
+            </label>
+        </div>
+        <div class="d-flex d-none">
+            <span class="mo_settings_description"><translatable>Update the available number of respondents and price for the new audience specs.</translatable></span>
+        </div>
+        <label for="chk-override-cpi-with-system-val" id="update-feasibility-content" class="d-none d-flex align-items-center justify-content-between mo_px_24 mo_setting_item mo_border_bottom mo_bulk_setting_item" style="padding: 18px;">
+            <div class="d-flex align-items-center gap-1">
+                <i class="fa-solid mo_text_blue fa-badge-dollar" style="width: 30px;"></i>
+                <p class="mo_fs_14">Override the current CPI with the system-recommended value</p>
+            </div>
+            <span class="custom_check_container">
+                <input type="checkbox" id="chk-override-cpi-with-system-val" class="custom_check_input">
+                <span class="custom_check_checkmark"></span>
+            </span>
+        </label>
+    </div>
+</div>
+
+<div id="update-status-table-container">
+</div>

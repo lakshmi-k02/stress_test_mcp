@@ -1,0 +1,17 @@
+<div class="single_catv_content">
+    <p class="catv_pill">Interlocked Quotas</p>
+    <div class="catv_list">
+        {{#quotaAnswersArray}}
+            <span class="catv_item catv_age_limit">
+            {{#answers}}
+                    {{#isNotFirst}}
+                        <span class="mo_slider_sub_title_description mo-fw-300">x</span>
+                    {{/isNotFirst}}
+                {{answerName}}
+            {{/answers}}
+               <span class="mo_slider_sub_title_description mo-fw-300">({{amountPercent}}%)</span>
+            </span>
+            <span class="catv_divider"></span>
+        {{/quotaAnswersArray}}
+    </div>
+</div>

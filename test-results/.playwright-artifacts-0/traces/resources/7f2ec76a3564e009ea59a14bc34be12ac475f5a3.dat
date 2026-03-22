@@ -1,0 +1,29 @@
+<div class="audience_setting_wrapper mo_bg_2 edit_mass_audience_item">
+    <div class="single_audience_setting border-0">
+        <div class="audience_input_blk">
+            <input id="field-need-completes-{{id}}" type="number" min="1" class="ai_2 mo_dark_input_bg" placeholder="0" value="{{need_completes}}" />
+        </div>
+    </div>
+    <div class="single_audience_setting border-0">
+        <div class="audience_input_blk">
+            <input id="field-duration-{{id}}" type="number" min="1" class="ai_2 mo_dark_input_bg" placeholder="0" value="{{BidTimeCompletion}}" />
+        </div>
+    </div>
+    <div class="single_audience_setting border-0">
+        <div class="audience_input_blk">
+            <input id="loi-{{id}}" type="number" min="1" class="ai_2 mo_dark_input_bg" placeholder="0" value="{{BidLengthOfInterview}}"/>
+        </div>
+    </div>
+    <div class="single_audience_setting border-0 {{^ admin_session}} pe-0 {{/ admin_session}}">
+        <div class="audience_input_blk">
+            <input id="incidence-{{id}}" type="number" min="1" class="ai_2 mo_dark_input_bg" placeholder="0" value="{{BidIncidence}}"/>
+        </div>
+    </div>
+    {{# admin_session}}
+    <div class="single_audience_setting border-0 pe-0">
+        <div class="audience_input_blk">
+            <input id="cpi-{{id}}" type="text" min="1" class="ai_2 mo_dark_input_bg" placeholder="0" style="width:75px;" value="{{cpi}}" />
+        </div>
+    </div>
+    {{/ admin_session}}
+</div>

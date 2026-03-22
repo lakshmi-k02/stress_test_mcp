@@ -1,0 +1,12 @@
+<table class="table mo_table mo_bg_9">
+    <tr>
+        <th>User Hash</th>
+        <th>Link</th>
+    </tr>
+    {{#recontactsValues}}
+    <tr>
+        <td>{{userHash}}</td>
+        <td>{{link}}</td>
+    </tr>
+    {{/recontactsValues}}
+</table>

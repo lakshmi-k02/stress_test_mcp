@@ -1,0 +1,8 @@
+<div>
+    <div class="ai_query_text mo_right_border_grey d-flex py-2">
+        <span id="" class="ms-auto">{{chat_question_text}}</span>
+    </div>
+    <div class="ai_query_result_wrapper mo_left_border_blue py-2">
+        {{{ai_chat_response}}}
+    </div>
+</div>

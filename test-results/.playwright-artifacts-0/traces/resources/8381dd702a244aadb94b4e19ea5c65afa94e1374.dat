@@ -1,0 +1,37 @@
+<div class="updateTable_wrapper">
+    <div class="table-responsive">
+        <table class="table tab" id="import-video-tutorials-csv-table">
+            <thead>
+                <tr>
+                    <th class="medium_th"><translatable>Feature Title</translatable></th>
+                    <th class="medium_th"><translatable>Feature Category</translatable></th>
+                    <th class="medium_th"><translatable>Feature Description</translatable></th>
+                    <th class="medium_th"><translatable>Media URL</translatable></th>
+                </tr>
+            </thead>
+            <tbody>
+                {{#video_tutorials}}
+                    <tr>
+                        <td class="medium_th">
+                            <p>{{feature_title}}</p>
+                        </td>
+                        <td class="medium_th">
+                            <p>{{feature_category}}</p>
+                        </td>
+                        <td class="medium_th">
+                            <p>{{feature_description}}</p>
+                        </td>
+                        <td class="medium_th">
+                            <p>{{media_url}}</p>
+                        </td>
+                    </tr>
+                {{/video_tutorials}}
+                {{^video_tutorials}}
+                    <tr>
+                        <td colspan="4" class="medium_th"><translatable>No video tutorials selected</translatable></td>
+                    </tr>
+                {{/video_tutorials}}
+            </tbody>
+        </table>
+    </div>
+</div>

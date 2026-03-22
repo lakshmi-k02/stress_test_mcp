@@ -1,0 +1,7 @@
+<li class="answer_single_child" data-question-id="{{question_id}}" data-answer-key="{{answer_key}}" data-answer-id="{{id}}">
+	<div class="given_answer mo_new_answer_block px-3 py-1">
+		<div class="answer_click_blk">
+		</div>
+		<span class="optional_answer mo_fs_14">{{answerName}}</span>
+	</div>
+</li>

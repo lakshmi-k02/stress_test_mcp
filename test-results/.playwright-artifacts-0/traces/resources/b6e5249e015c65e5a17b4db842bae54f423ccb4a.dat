@@ -1,0 +1,55 @@
+<div class="createAudience_html_file editAudience_html_file default_bg_1">
+    <div class="container">
+        <div class="d-flex mo_slider_title_section justify-content-between align-items-end">
+            <span class="mo_slider_sub_title">
+                <i class="fa-solid fa-rocket-launch"></i>
+                <translatable>Customize Template</translatable>
+            </span>
+            <div class="d-flex">
+                <span class="survey_tooltip survey_tooltip--x">
+                    <i class="fa-light fa-x"></i>
+                </span>
+            </div>
+        </div>
+        <span class="nav__line d-flex" style="margin-top:8px;"></span>
+    </div>
+    <div class="cards-wrapper mt-3">
+        <div class="container">
+            <div style="margin-top: -32px;" class="cards-wrap-links d-flex justify-content-end"></div>
+            <div class="row align-items-center">
+                <div class="col-md-12">
+                    <div class="project-form" style="margin-top: 30px;">
+                        <div class="form-item">
+                            <label>Name your project add {live} to the name thats visible for clients</label>
+                            <input type="text" name="audience_name" id="audience_name" class="form-control" value="{{name}}" placeholder="Audience Name">
+                        </div>
+                        <div class="form-item">
+                            <label>Describe (visible for client in english !!!)</label>
+                            <textarea name="template_description" id="template_description" class="form-control"  cols="30" rows="4">{{template_description}}</textarea>
+                        </div>   
+                        <div class="form-item">
+                            <label>Describe Qouta(visible for client in english !!!)</label>
+                            <textarea name="template_quota_description" id="template_quota_description" class="form-control" cols="30" rows="4">{{template_quota_description}}</textarea>
+                        </div>  
+                        <div class="form-item">
+                            <label>Category (visible for client in english !!! example: Basic or GEO or whatever)</label>
+                            <textarea name="template_category" id="template_category" class="form-control" placeholder="" cols="30" rows="4">{{template_category}}</textarea>
+                        </div> 
+                        <div class="form-item">
+                            <label>Template ICON - If empty we set a default</label>
+                            <textarea name="template_icon_url" id="template_icon_url" class="form-control" placeholder="" cols="30" rows="4">{{template_icon_url}}</textarea>
+                        </div>                                                                 
+                        <div class="form-item">
+                            <label>Recommend completes</label>
+                            <input type="text" name="template_recommend_completes" id="template_recommend_completes" class="form-control" value="{{template_recommend_completes}}" value="250" placeholder="Recommend completes">
+                        </div>   
+                        <br><br>
+                        <div class="form-submit text-end">
+                            <button id="template-info-save-btn" type="submit" type="button" class="mo_action_btn_4">Save</button>
+                        </div>  
+                    </div>
+                </div>   
+            </div>
+        </div>
+    </div>
+</div>

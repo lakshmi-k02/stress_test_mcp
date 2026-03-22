@@ -1,0 +1,190 @@
+<li class="survey_parent_li p-0 mo_overview_question_li questionClickableArea" role="button" question-id="{{ question_id }}" data-audience-id="{{audience.id}}" data-question-id="{{question_id}}" data-question-is-custom="{{is_custom}}">
+    <div class="survey__question_area">
+        <div class="element_menu_pre_wrapper" style="margin-left: -65px;">
+            <div class="survey_Dots_event">
+                <span class="survey_tooltip survey_tooltip--Dots questionLeftMenubtn tooltip-dropdown-trigger">
+                    <i class="fa-solid fa-circle-plus mo_text_blue"></i>
+                </span>
+                <ul data-tooltip-dropdown class="audience_menu_items mo_mui_menu" style="display: none; width:auto; left:0; right:auto;">
+                    <li role="button" class="" id="addStandardScreenerLeftMenuBtn">
+                        <a>
+                            <span>
+                                <i class="fa-light fa-plus-circle"></i>
+                            </span>
+                            <span class="link_text"><translatable>Add Standard Screener</translatable></span>
+                        </a>
+                    </li>
+                    <li role="button" class="addCustomScreenerLeftMenuBtn">
+                        <a>
+                            <span>
+                                <i class="fa-light fa-plus-square"></i>
+                            </span>
+                            <span class="link_text"><translatable>Add Custom Screener</translatable></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="survey_question__blk col">
+            <div class="mo_question_type_icon_wrapper align-items-center d-flex">
+                {{{question_icon}}}
+                <span class="mo_vertical_divider_2" style="height: 14px;"></span>
+                <div class="custom_pill__blk">
+                    <div class="">
+                        <p class="question_type_pill {{^is_custom}}{{/is_custom}}{{#is_custom}} {{/is_custom}}">
+                            {{question_key}}
+                        </p>
+                        <div class="audience_hover_pill_area" style="display: none;">
+                            <div class="pill_head">
+                                <h5><translatable>Standard Question</translatable></h5>
+                                <span class="nav__line"></span>
+                            </div>
+                            <p class="pill_body_text">
+                                <translatable>Question Type:</translatable>
+                                <span>{{ question_type }}</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <h5 
+                is-pre="{{is_pre_screener}}"
+                class="survey_question_text offcanvas_open col"
+                role="button"
+                data-question-id="{{ question_id }}"
+                data-url="{{page.base_folder}}/templates/tpls/{{template_name}}.mustache"
+                data-spinner-id="question-spinner-id"
+                data-arguments="{'questionId': '{{ question_id }}', 'audienceId': '{{audience.id}}'}">
+                <span class="question_text_oneline mo_question_text">
+                    {{{ question_text }}}
+                </span>
+            </h5>
+        </div>
+        <div class="survey_tooltip_blk" style="padding-right:5px;">
+            {{# is_custom }}
+                {{#is_pre_screener}}
+                    <div class="survey_pill_area me-2">
+                        <div class="check_feasibility_icon feasibility_qualified">
+                            <i class="fas fa-filter"></i>
+                            <div class="audience_hover_pill_area" style="display: none;">
+                                <p class="pill_body_text">
+                                    <b>Prescreener</b> <br>
+                                    Used during fieldwork to filter respondents in real time. Doesnâ€™t affect feasibility estimates, relies on your client survey for final incidence.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                {{/is_pre_screener}}
+                {{^is_pre_screener}}
+                    <div class="survey_pill_area me-2">
+                        <div class="check_feasibility_icon feasibility_qualified">
+                            <i class="fas fa-bullseye"></i>
+                            <div class="audience_hover_pill_area" style="display: none;">
+                                <p class="pill_body_text">
+                                    <b>Feasibility Screener</b> <br>
+                                    Used before launch to estimate sample size and pricing. Automatically sent to 200 respondents for an initial incidence check.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                {{/is_pre_screener}}
+                {{# is_check_feasibility}}
+                <div class="survey_pill_area me-2">
+                    <div class="check_feasibility_icon feasibility_qualified">
+                        {{^ is_check_feasibility_only_qualified }}
+                            <i class="fa-regular fa-person-circle-exclamation"></i>
+                        {{/ is_check_feasibility_only_qualified }}
+                        {{# is_check_feasibility_only_qualified }}
+                            <i class="fa-regular fa-person-circle-check"></i>
+                        {{/ is_check_feasibility_only_qualified }}
+                        <div class="audience_hover_pill_area" style="display: none;">
+                            <p class="pill_body_text">
+                                {{^ is_check_feasibility_only_qualified }}
+                                <translatable>Feasibility was run with Gen Pop.</translatable>
+                                {{/ is_check_feasibility_only_qualified }}
+                                {{# is_check_feasibility_only_qualified }}
+                                <translatable>Feasibility was run within this audience definition.</translatable>
+                                {{/ is_check_feasibility_only_qualified }}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                {{/ is_check_feasibility}}
+            {{/ is_custom }}
+            {{^ is_feasible }}
+                <div class="survey_pill_area me-2">
+                    <div class="custom_tooltip_item">
+                        <div class="danger_wrapper">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <div class="audience_hover_pill_area" style="display: none;">
+                            <p class="pill_body_text">
+                                <strong>{{not_feasible_answers}} <translatable>targeting answers have feasibility issue.</translatable></strong>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            {{/ is_feasible }}
+            {{# quotas_enabled }}
+            <div class="pie_hover_blk">
+                <span class="survey_tooltip survey_tooltip--pie">
+                    <i class="fa-light fa-chart-pie"></i>
+                </span>
+                <p class="pie_hover_text" style="display: none;">
+                    <translatable>Quotas are enabled for this question.</translatable>
+                </p>
+            </div>
+            {{/ quotas_enabled }}
+            <div class="designerDetails_click_numbre">
+                <span class="ddcn_text hover_text_number">{{answers_selected_count}}</span>
+                <div class="ddcn_hover_blk" style="display: none; right: 0;">
+                    <p class="ddcn_main_text"><span class="me-1">{{answers_selected_count}}</span><translatable>Targeting Variables:</translatable></p>
+                    <div class="ddcn_numbers">
+                        {{# targeting_selected_answers }}
+                        <span class="ddcn_num_text">
+                            {{#answer_text}}
+                            {{answer_text}}
+                            {{/answer_text}}
+                            {{^answer_text}}
+                            {{answer_text_en}}
+                            {{/answer_text}}
+                            {{^answer_text_en}}
+                            {{answer_text_locale}}
+                            {{/answer_text_en}}
+                        </span>
+                        <span class="bamboo"></span>
+                        {{/ targeting_selected_answers }}
+                        {{# targeting_selected_answers_has_more}}
+                        <span>...</span>
+                        {{/ targeting_selected_answers_has_more}}
+                    </div>
+                </div>
+            </div>
+            <div class="mo_question_expand_collapse_btn questionExpandCollapseBtn">
+                <span class="survey_tooltip survey_tooltip--plus accordion_open">
+                    <i class="fa-light fa-angle-down"></i>
+                </span>
+                <span class="survey_tooltip survey_tooltip--plus accordion_close" style="display: none;">
+                    <i class="fa-light fa-angle-up"></i>
+                </span>
+            </div>
+            {{#is_age_gender}}
+                {{> menu-question-no-delete }}
+            {{/is_age_gender}}
+            {{^is_age_gender}}
+                {{> menu-question }}
+            {{/is_age_gender}}
+            
+        </div>
+    </div>
+    <div class="survey__answer_area survey_answer_padding w-100 questionClickableArea" role="button" question-id="{{ question_id }}">
+        <ul class="all_answer_blk">
+            {{# answers }}
+            {{> answers }}
+            {{/ answers }}
+            <li class="survey_answer_more_items" style="display:none">
+                <p class="mo_text_load_more_btn" role="button">and <span>0</span> <translatable>more...</translatable></p>
+            </li>
+        </ul>
+    </div>
+</li>

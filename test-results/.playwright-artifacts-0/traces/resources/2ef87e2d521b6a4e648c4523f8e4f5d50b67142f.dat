@@ -1,0 +1,46 @@
+<div class="duplicate_audience_table mo_box_shadow_border_7 mo_border_radius_12 mo_p_12 mx-0 mo_mt_24 mo_mb_12">
+	<table class="table table-borderless mb-0">
+		<thead>
+            <th class="mo_text_2 mo-fw-400">
+                Audience Name
+            </th>
+            <th style="width:15%;" class="mo_text_2 mo-fw-400 text-center">
+                Country
+            </th>
+            <th class="mo_text_2 mo-fw-400 text-center" style="width:14%;">
+                Creation
+            </th>
+            <th class="mo_text_2 mo-fw-400 text-center" style="width:14%;">
+                Feasibility
+            </th>
+            <th class="mo_text_2 mo-fw-400 text-center" style="width:15%;">
+                Notes
+            </th>
+        </thead>
+        <tbody>
+            {{# duplicateAudienceStatuses}}
+            <tr data-audience-name="{{audienceName}}">
+                <td data-column="audienceName">
+                    {{audienceName}}
+                </td>
+                <td data-column="countryName" class="text-center">
+                    {{countryName}}
+                </td>
+                <td data-column="creationStatus" class="text-center">
+                    <span class="status-label-container mo_status_label" style="margin-left:6px;">
+                        <translatable>{{creationStatus}}</translatable>
+                    </span>
+                </td>
+                <td data-column="calculateAudienceStatus" class="text-center">
+                    <span class="status-label-container mo_status_label" style="margin-left:6px;">
+                        <translatable>{{calculateAudienceStatus}}</translatable>
+                    </span>
+                </td>
+                <td data-column="remark" class="text-center">
+                    {{remark}}
+                </td>
+            </tr>
+            {{/ duplicateAudienceStatuses}}
+        </tbody>
+    </table>
+</div>

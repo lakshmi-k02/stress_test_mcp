@@ -1,0 +1,14 @@
+<div>
+	<div id="add-screener-confirmation-question-answers">
+	</div>
+	<div id="add-screener-confirmation-feasibility">
+	</div>	
+	<div class="bottom_left_part_of_the_body mt-4 translation_confirmation_footer">
+		<button class="primary_btn btn_default mo_glow_btn mo_glow_primary" id="btn-add-screener-save-question">
+			<i class="fa-solid fa-floppy-disk"></i> Save Question to audience
+		</button>
+		<button class="primary_btn cancel_btn mo_glow_btn mo_glow_cancel" id="btn-add-screener-back-to-edit">
+			<i class="fa-solid fa-pen-to-square"></i>  Back to Edit
+		</button>
+	</div>
+</div>

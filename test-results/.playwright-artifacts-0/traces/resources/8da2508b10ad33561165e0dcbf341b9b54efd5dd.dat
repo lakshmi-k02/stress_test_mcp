@@ -1,0 +1,40 @@
+<div class="media_wrapper_blk">
+    <div class="Common_header_wrapper d-none" style="margin-bottom:16px;">
+        <a href="#" class="mo_text_blue">
+            {{disp_release_date}}
+        </a>
+        <span class="nav__line"></span>
+    </div>
+    <input type="hidden" id="show_release_notes_by_default-val" value="{{show_release_notes_by_default}}"/>
+    <input type="hidden" id="current-release-date-val" value="{{release_date}}"/>
+    <div style="max-height:600px; overflow:auto;" class="mo_scroll_bar">
+        {{#release_notes}}
+            <div class="single_whatsNew_item mo_border_radius_0">
+                <div class="single_whatsNew_item_thumb">
+                    <img class="mo_border_radius_6" src="{{page.base_folder}}/{{page.assets_folder}}/img/dashboard/{{category}}.png" alt="" width="128" height="128">
+                </div>
+                <div class="single_whatsNew_item_content">
+                    <!--<span>Released on {{release_date}}</span>-->
+                    <span class="mo_fs_18 mo-fw-400 mo_title_letter_spacing">{{title}}</span>
+                    <p>
+                        {{description}}
+                    </p>
+                </div>
+            </div>
+        {{/release_notes}}
+    </div>
+    <div class="d-flex justify-content-between pt-4" style="border-top: 1px solid var(--border-color);">
+        <button class="mo_glow_btn mo_glow_secondary mo_glow_btn" id="btn-close-view-release-notes-modal">
+            <i class="fa-solid fa-check"></i>
+            <span class="mo-fw-600">Close</span>
+        </button>
+        <div>
+             <button id="btn-previous-view-release-notes-modal" class="mo_btn_5 {{^has_previous}}mo_disabled{{/has_previous}}" data-enabled={{has_previous}}>
+                <i class="fa-light fa-arrow-circle-left"></i>
+            </button>
+            <button id="btn-next-view-release-notes-modal" class="mo_btn_5 {{^has_next}}mo_disabled mo_border_x_0 mo_border_y_0{{/has_next}}" data-enabled={{has_next}}>
+                <i class="fa-light fa-arrow-circle-right"></i>
+            </button>
+        </div>
+    </div>
+</div>

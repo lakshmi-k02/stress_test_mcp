@@ -1,0 +1,10 @@
+<div class="mo_alert_wrapper mo_alert_warning mt-2">
+    <div class="d-flex align-items-center justify-content-between">
+        <p>
+            <span>
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </span>
+            <span class="mo_alert_text">At least one audience you are trying to launch has feasibility issues. You might not get all complets requrested.</span>
+        </p>
+    </div>
+</div>

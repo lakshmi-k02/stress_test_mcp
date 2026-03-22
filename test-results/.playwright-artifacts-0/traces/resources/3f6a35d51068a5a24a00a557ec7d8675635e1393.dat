@@ -1,0 +1,90 @@
+<div class="mo_answer_module_list mb-0 answer_module_list" data-answer-id="{{id}}" data-answer-key="{{answer_key}}">
+    <div class="answer_module_list_blk age_answer_module_list_blk">
+        <div class="ban_qualify_wrapepr">
+            <div class="ban_wrapepr" style="display: {{#selected}}none{{/selected}}{{^selected}}block{{/selected}};">
+                <div class="ban_blk">
+                    <span class="ban_icon">
+                        <i class="fa-light fa-ban"></i>
+                    </span>
+                    <span class="ban_text" style="display: none;">Disqualify</span>
+                </div>
+                <p class="disqualify_text" style="display: none;">
+                    Respondents that select this answer will be 
+                    <span >
+                        <i class="fa-light fa-ban"></i> Disqualified
+                    </span>
+                    <mo-no-style  class="single-punch-ban-text">
+                        <translatable>and kicked out of your survey.</translatable>
+                    </mo-no-style >
+                    <mo-no-style  style="display:none" class="multi-punch-ban-text">
+                        <translatable>if they do not select a qualifying answer.</translatable>
+                    </mo-no-style >
+                </p>
+            </div>
+            <div class="qualify_wrapper" style="display: {{#selected}}block{{/selected}}{{^selected}}none{{/selected}};">
+                <div style="{{^is_quota_disabled}}display: none; {{/is_quota_disabled}} padding:11px;" data-answer-key="{{answer_key}}" name="target-disabled-icon" class="target_disabled_icon">
+                    <i class="fa-solid fa-eye-slash mo_text_danger status_survey_group_exists position-relative mo_text_sm">
+                    <div class="audience_hover_pill_area" style="display: none;">
+                            <p class="pill_body_text">
+                                <translatable>Quota is Disabled!</translatable>
+                            </p>
+                        </div>
+                    </i>
+                </div>
+                <div class="qualify_blk">
+                    <span class="qualify_icon">
+                        <i name="chk-sel-answer" data-answer-key="{{answer_key}}"
+                             class="fa-solid fa-square-check {{#is_quota_disabled}}disabled-check-icon{{/is_quota_disabled}}"></i>
+                    </span>
+                    <span class="qualified_text" style="display: none;">Qualify</span>
+                </div>
+                <p class="qualify_text" style="display: none;">
+                    Respondents that select this answer will be 
+                    <span>
+                        <i name="chk-sel-answer" data-answer-key="{{answer_key}}"
+                            class="fa-solid fa-square-check {{#is_quota_disabled}}disabled-check-icon{{/is_quota_disabled}}"></i> Qualified
+                    </span>
+                    and allowed to continue in your survey.
+                </p>
+            </div>
+        </div>
+        <div class="quotas_answer_blk w-100">
+            <div class="list_inputs_blk">
+                <span class="gender_list_text">
+                    {{#answer_text_en}}
+                    {{answer_text_en}}
+                    {{/answer_text_en}}
+                    {{^answer_text_en}}
+                    {{answer_text_locale}}
+                    {{/answer_text_en}}
+                </span>
+            </div>
+            <div class="d-flex align-items-center answerInputArea">
+                <div class="feasibility_wrapper">
+                    <div class="netRap_single pe-2">
+                        <i class="fa-solid fa-user{{^is_feasible}} fa-user-error{{/is_feasible}}"></i>
+                        <span style="min-width:50px">{{feasible_max}}</span>
+                    </div>
+                    <div class="feasibility_text{{#is_feasible}} feasibility_text_feasible{{/is_feasible}}" style="display: none;">
+                        {{> feasibility-message }}
+                    </div>
+                </div>
+                <div class="quotas_percentage_blk" style="{{^quota}} display: none; {{/quota}}">
+                    <div class="quotas_single_percentage_blk">
+                        <input type="text" value="{{quota_percent}}" name="quota_percent" data-quota-percent="1"{{^selected}} disabled {{/selected}} />
+                        <span>%</span>
+                    </div>
+                    <div class="quotas_single_percentage_blk">
+                        <input type="number" min="0" value="{{quota_completes}}" name="quota_completes" data-quota-number="1"{{^selected}} disabled {{/selected}} />
+                        <span>#</span>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="survey_tooltip_blk">
+		{{> menu-answers-zipcode-question }}
+    </div>
+</div>

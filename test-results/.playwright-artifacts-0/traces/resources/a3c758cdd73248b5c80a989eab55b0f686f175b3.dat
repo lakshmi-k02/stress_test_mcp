@@ -1,0 +1,31 @@
+<div class="goTo_wrapper">
+	<button class="goTo_btn tooltip-dropdown-trigger mo_nav_btn_1" type="button">
+		<translatable>Select Countries</translatable>
+		<i class="fa-light fa-chevron-down"></i>
+	</button>
+	<div class="goTo_hover_event" data-tooltip-dropdown="">
+		<ul class="goTo_item h-100">
+		    <div class="goTo_search" style="padding-bottom: 4px;">
+                <span class="fa fa-search"></span>
+                <input translatable-attribute="placeholder" placeholder="Search for country" id="txt-dashboard-country-search"/>
+            </div>
+			<div id="select-countries">
+				{{# countries}}
+				<div class="settings_item select-country-option {{# is_selected}}checked{{/ is_selected}}" data-country-code="{{country_code}}" role="button">
+					<div class="d-flex justify-content-between settings_top_area">
+						<div class="settings_title {{# is_selected}}checked{{/ is_selected}}">
+							<img style="height:24px;" src={{flag}} alt="{{name}}" class="rounded-3 me-1">
+							<span>{{name}}</span>
+						</div>
+						<div class="checkEvent_area ">
+							<div class="aud_custom_check {{# is_selected}}active{{/ is_selected}}" role="button">
+								<i class="fa-light fa-check"></i>
+							</div>
+						</div>
+					</div>
+				</div>
+				{{/ countries}}
+			</div>
+		</ul>	
+	</div>
+</div>

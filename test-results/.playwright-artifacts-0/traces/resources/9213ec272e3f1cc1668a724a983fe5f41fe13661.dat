@@ -1,0 +1,35 @@
+<div class="settings_item " data-status="{{status}}" role="button">
+    <div class="d-flex justify-content-between settings_top_area">
+        <div class="settings_title ">
+            {{# show_setup }}
+                <i class="fa-light fa-gear"></i>
+                <span>Pending Launch</span>
+            {{/ show_setup }}
+            {{# show_active }}
+                <i class="fa-light fa-circle"></i>
+                <span>Active</span>
+            {{/ show_active }}
+            {{# show_paused }}
+                <i class="fa-light fa-circle-pause"></i>
+                <span>Paused</span>
+            {{/ show_paused }}
+            {{# show_suspended }}
+                <i class="fa-light fa-warning"></i>
+                <span>Suspended</span>
+            {{/ show_suspended }}
+            {{# show_stopped }}
+                <i class="fa-light fa-square"></i>
+                <span>Stopped</span>
+            {{/ show_stopped }}
+            {{# show_completed }}
+                <i class="fa-light fa-badge-check"></i>
+                <span>Completed</span>
+            {{/ show_completed }}
+        </div>
+        <div class="checkEvent_area ">
+            <div class="aud_custom_check " role="button">
+                <i class="fa-light fa-check"></i>
+            </div>
+        </div>
+    </div>
+</div>

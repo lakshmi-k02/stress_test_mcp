@@ -1,0 +1,421 @@
+<div class="mo_bread_crump_wrapper pb-1 mo_mx_24 px-0">
+    <div class="d-flex mo_slider_title_section justify-content-between align-items-center w-100">
+        <span class="mo_fs_22 mo-fw-400 mo_title_letter_spacing">
+            <translatable>Audience Details</translatable>
+        </span>
+        <div class="d-flex">
+            <div id="select-audience-menu-div">
+                {{ >select-audience-menu}}				
+            </div>
+            <span class="survey_tooltip survey_tooltip--x">
+                <i class="fa-light fa-x"></i>
+            </span>
+        </div>
+    </div>
+</div>
+<div class="createAudience_html_file editAudience_html_file default_bg_1 mo_side_nav_padding h-100 overflow-auto">
+    <div class="navigation_area_blk" id="navigation-area-container">
+        <div class="">
+            <div class="nav_flex_wrapper mo_createQuestion_nav mb-0 pb-0 mo_pl_12">
+                <ul>
+                    <li>
+                        <a role="button" class="active" data-show-item="general-settings"><translatable>General Settings</translatable></a>
+                    </li>
+                    <li>
+                        <a role="button" class="" data-show-item="scheduling"><translatable>Scheduling</translatable></a>
+                    </li>
+                    <li>
+                        <a role="button" class="" data-show-item="eliminations"><translatable>Eliminations</translatable></a>
+                    </li>
+                    <li>
+                        <a role="button" class="" data-show-item="recontacts"><translatable>Recontacts</translatable></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="" id="overall-container">
+        <div id="general-settings" class="edit_tab mb-3 mo_box_shadow_border_7 mo_border_radius_12 p-4">
+            <div class="audience_name_wrapper content_section mo_section_wrapper mo_bg_2 border-0 p-0">
+                <div class="audiences_survey_top_blk mo_border_bottom_blue countrySelectWrapper">
+                    <div class="audience_details w-100">
+                        <img src="#" alt="flag" class="rounded-3" style="display:none" />
+                        <input type="text" translatable-attribute="placeholder" placeholder="Audience name..." id="edit-audience-name" class="mo_border_transperant_non_important w-100"/>
+                        <span id="selectedCountryDefault" class="mo_fs_14 mo_text_2"></span>
+                    </div>
+                </div>
+            </div>
+
+            {{! <div class="createAudience_select_wrapper content_section mo_section_wrapper mo_bg_2 mo_mt_48 mb-0 border-0 p-0">
+                <div class="createAudience_select_wrapper_single">
+                    <div class="audiences_survey_top_blk mo_border_bottom_blue">
+                        <div class="audiences_survey_top_blk_left_area align-items-end">
+                            <h5 class="mo_fs_18 mo-fw-400 mo_title_letter_spacing">Country</h5>
+                        </div>
+                    </div>
+                    <div class="mb-2">
+                        <span class="mo_slider_sub_title_description"><translatable>Select the country where your audience is located.</translatable></span>
+                    </div>
+                    <select class="chosen-select select_country" data-placeholder="Please select a country...">
+                        <option value=""></option>
+                    </select>
+                </div>
+                <div class="createAudience_select_wrapper_single d-none" id="select-language-container" sylte="display:none">
+                    <h5 class="mo_slider_sub_title"><translatable>Survey Language</translatable></h5>
+                    <select class="chosen-select select_language" id="edit-audience-select-language" data-placeholder="Please select a language...">
+                        <option value=""></option>
+                    </select>
+                </div>
+            </div> }}
+
+            <div class="count_complete_survey content_section mo_section_wrapper mo_bg_2 mo_mt_48 mb-0 border-0 p-0">
+                <div class="audiences_survey_top_blk mo_border_bottom_blue">
+                    <div class="audiences_survey_top_blk_left_area align-items-end">
+                        <h5 class="mo_fs_18 mo-fw-400 mo_title_letter_spacing"><translatable>How many completes?</translatable></h5>
+                    </div>
+                </div>
+                <div class="mb-2">
+                    <span class="mo_slider_sub_title_description"><translatable>Set how many completed responses you need.</translatable></span>
+                </div>
+                <div class="ccs_wrapper" style="flex-wrap:nowrap;">
+                    <button class="ccs_count" data-count="200">200</button>
+                    <button class="ccs_count" data-count="300">300</button>
+                    <button class="ccs_count" data-count="400">400</button>
+                    <button class="ccs_count" data-count="500">500</button>
+                    <button class="ccs_count" data-count="1000">1000</button>
+                    <input id="custom-number-completes" type="number" min="1" max="9999" class="ccs_input with_content mo_dark_input_bg" placeholder="custom..." />
+                </div>
+                <div class="createAudience_available_values pb-0">
+                    <p>
+                        <translatable>You have achieved</translatable> <span id="achieved-completes" class="cav_count">0</span> <translatable>completes in this audience.</translatable>
+                        <translatable>Please select the number of additional completes needed.</translatable>
+                    </p>
+                </div>
+                <div>
+                    <p class="alert_message" role="alert" id="change-completes-validation-message" style="display:none"></p>
+                </div>
+            </div>
+
+            <div class="additional_audience_setting content_section mo_section_wrapper mo_bg_2 mo_mt_48 border-0 p-0">
+                <div class="audiences_survey_top_blk mo_border_bottom_blue">
+                    <div class="audiences_survey_top_blk_left_area align-items-end">
+                        <h5 class="mo_fs_18 mo-fw-400 mo_title_letter_spacing"><translatable>Additional Audience Settings</translatable></h5>
+                    </div>
+                </div>
+                <div class="mb-2">
+                    <span class="mo_slider_sub_title_description"><translatable>Refine your audience with details like incidence rate, survey length, and field duration.</translatable></span>
+                </div>
+                <div class="d-flex mo_gap_48 mo_mt_24">
+                    <div class="d-flex flex-column gap-1">
+                        <label class="mo_fs_12 mo_text_2" for="incidence"><translatable>Incidence</translatable></label>
+                        <div class="mo_input_unit_wrapper">
+                            <input id="incidence" type="number" min="1" placeholder="0" data-disabled="{{^admin_session}}{{^audience_external_survey}}true{{/audience_external_survey}}{{/admin_session}}" />
+                            <span class="mo_input_unit_label">%</span>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column gap-1">
+                        <label class="mo_fs_12 mo_text_2" for="loi"><translatable>LOI</translatable></label>
+                        <div class="mo_input_unit_wrapper">
+                            <input id="loi" type="number" min="1" placeholder="0" data-disabled="{{^admin_session}}{{^audience_external_survey}}true{{/audience_external_survey}}{{/admin_session}}" />
+                            <span class="mo_input_unit_label"><translatable>min</translatable></span>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column gap-1">
+                        <label class="mo_fs_12 mo_text_2" for="field-duration"><translatable>Field Duration</translatable></label>
+                        <div class="mo_input_unit_wrapper">
+                            <input id="field-duration" type="number" min="1" placeholder="0" />
+                            <span class="mo_input_unit_label"><translatable>Day</translatable></span>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column gap-1 cpiSettingWrapper">
+                        <label class="mo_fs_12 mo_text_2 position-relative" for="cpi" id="edit-audience-cpi-warning">{{>cpi-warning}}</label>
+                        <div class="mo_input_unit_wrapper">
+                            <input id="cpi" type="text" min="1" placeholder="0"{{^admin_session}} disabled{{/admin_session}} style="width:75px;" />
+                            <span class="mo_input_unit_label" id="additional-settings-currency"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="audience_setting_wrapper default_bg_default mo_bg_transperant">
+ 
+                </div>
+                {{# is_active}}
+                <div class="mo_alert_wrapper mo_alert_warning">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <p>
+                            <span>
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+                            </span>
+                            <span class="mo_alert_text"><translatable>This audience is currently active. To save changes, you need to pause audience.</translatable></span>
+                        </p>
+                        <button class="mo_glow_btn mo_glow_secondary_strong" id="edit-warning-pause-audience"><translatable>Pause Audience</translatable></button>
+                    </div>
+                </div>
+                {{/ is_active}}
+            </div>
+        </div>
+
+        <div id="recontacts" style="display:none" class="edit_tab mb-3">
+            <div class="recontacts_main_wrapper">
+                <div class="recontacts_header_wrapper" id="recontacts_header_wrapper">
+                    <div class=" recontacts_main_header">
+                        <p class="topic_title">
+                            <span><i class="fa-light fa-user-clock"></i></span>
+                            <translatable>Recontacts</translatable>
+                        </p>
+
+                        <div class="recontacts_pill_area" role="button" data-type="recontacts">
+                            <p class="pill_components" id="pill_components_recontacts" style="display: none;">
+                                <translatable>ENABLED</translatable>
+                            </p>
+                            <span>
+                                <i class="fa-light fa-square" id="recontacts-un-checked"></i>
+                                <i class="fa-solid fa-square-check" id="recontacts-checked" style="display:none;"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <p class="recontacts_header_text mo_mb_24">
+                        <translatable>Include the same users in future surveys or invite them back from past surveys.</translatable>
+                    </p>
+
+                    <ul style="display:none">
+                        <li>
+                            <input type="radio" id="recontact-false" name="later-recontact" value="1" />
+                            <label for="recontact-false"><translatable>Flag this audience for future follow-up surveys.</translatable></label>
+                            <div class="check"></div>
+                        </li>
+                        
+                        <li style="height:40px;">
+                            <input type="radio" id="recontact-true" name="later-recontact" value="0" />
+                            <label for="recontact-true"><translatable>Reinvite respondents from previous surveys</translatable></label>
+                            <div class="check"><div class="inside"></div></div>
+                        </li>
+                    </ul>
+
+                    <div class="recontacts_tab mt-1" style="display:none" id="recontactsItemsTabItems">
+                        <div class="nav_flex_wrapper mo_ml_32 mo_createQuestion_nav" style="padding-top:0px;">
+                            <ul class="">
+                                <li style="width:auto;" class="mb-0 reConnectTab" data-show-item="source">
+                                    <a href="#" class="active">From Previous Audience(s)</a>
+                                </li>
+                                <li style="width:auto;" class="reConnectTab" data-show-item="upload">
+                                    <a href="#">Specific Users</a>
+                                </li>
+                                <li style="width:auto;" class="reConnectTab" data-show-item="links">
+                                    <a href="#">Specific Users with Unique links</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="tabContainer mo_ml_32" id="sourceSelectTab">
+                            <div class="tab_pannels" style="display:block">
+                                <div class="recontacts_tab_1_contents" id="recontacts-no-items" style="display:none">
+                                    <span>
+                                        <translatable>No Recontact Sources added yet...</translatable>
+                                    </span>
+                                </div>
+                                <div class="recontacts_tab_2_contents" id="recontacts-items" style="display:none">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tabContainer mo_ml_32" style="display:none" id="uploadUserTabContent">
+                            <div class="tab_pannels" style="display:block">
+                                <div class="recontacts_tab_1_contents" id="recontacts-no-items-users" style="display:none">
+                                    <span>
+                                        <translatable>No Recontact Sources added yet...</translatable>
+                                    </span>
+                                </div>
+                                <div class="recontacts_tab_2_contents" id="recontacts-items-users">
+                                    <div class="answer_module_list">
+                                        <div class="answer_module_list_blk">
+                                            <span style="font-weight:600"><i class="fa-light fa-memo-pad"></i> <translatable>User List</translatable></span>
+                                        </div>
+                                        <div class="">
+                                            <div class="survey_tooltip_blk">
+                                                <span class="survey_tooltip survey_tooltip--grip">
+                                                    <i class="fa-light fa-users"></i>
+                                                </span>
+                                                <span id="uploaded-users-count">0</span>
+                                                <span class="survey_tooltip survey_tooltip--grip">
+                                                    <i class="fa-light fa-eye"></i>
+                                                </span>
+                                                {{! <span class="survey_tooltip survey_tooltip--grip">
+                                                    <i class="fa-regular fa-trash-can"></i>
+                                                </span> }}
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tabContainer mo_ml_32" style="display:none" id="uploadRecontactLinksTab">
+                            <div class="tab_pannels" style="display:block">
+                                <div class="recontacts_tab_1_contents" id="recontacts-with-links-no-items" style="display:none">
+                                    <span>
+                                        <translatable>No Recontact Sources added yet...</translatable>
+                                    </span> </div>
+                                <div class="recontacts_tab_2_contents" id="recontacts-with-links-items" style="max-height: 300px;overflow: auto;display:none"> </div>
+                            </div>
+                        </div>
+                        <div class="recontacts_tab_btn">
+                            <button class="primary_btn mo_action_btn_1 mo_action_btn_bg_1" id="manage-recontacts"><translatable>Select Previous Audiences</translatable></button>
+                            <button class="primary_btn mo_action_btn_1 mo_action_btn_bg_1" id="upload-recontacts" style="display:none"><translatable>Upload Recontact List</translatable></button>
+                            <button class="mo_action_btn_1 mo_action_btn_bg_1" id="btn-upload-recontacts-with-links" style="display:none"><translatable>Upload Recontact List</translatable></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+       </div>
+
+        <div id="eliminations" style="display:none" class="edit_tab mb-3">
+            <div class="recontacts_main_wrapper">
+                <div class="recontacts_header_wrapper" id="eliminations_header_wrapper">
+                    <div class="recontacts_main_header">
+                        <p class="topic_title">
+                            <span><i class="fa-light fa-users-slash"></i></span>
+                            <translatable>Eliminations</translatable>
+                        </p>
+                        <div class="recontacts_pill_area" role="button" data-type="elimination">
+                            <p class="pill_components" id="pill_components_eliminations" style="display: none;">
+                                ENABLED
+                            </p>
+                            <span>
+                                <i class="fa-light fa-square" id="elimination-un-checked"></i>
+                                <i class="fa-solid fa-square-check" id="elimination-checked" style="display: none;"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <p class="recontacts_header_text pb-2">
+                        <translatable>Remove users who already took part in previous surveys.</translatable>
+                    </p>
+                    <div id="eliminationsItemsTab" class="recontacts_tab mt-1" style="display:none;">
+                        <div class="nav_flex_wrapper mo_ml_32 mo_createQuestion_nav" style="padding-top:0px;">
+                            <ul class="">
+                                <li style="width:auto;" class="mb-0 eliminationsInnerTab" data-show-item="selectAudienceEliminationsTab">
+                                    <a href="#" class="active">Previous Audiences(s)</a>
+                                </li>
+                                <li style="width:auto;" class="eliminationsInnerTab" data-show-item="uploadUserEliminationsTab">
+                                    <a href="#" class="">Upload Users</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="tabContainer mo_ml_32" id="selectAudienceEliminationsTab" style="">
+                            <div class="tab_pannels" style="display:block">
+                                <div class="recontacts_tab_1_contents" id="eliminations-no-items" style="display:none">
+                                    <span>
+                                        <translatable>No audience eliminations added yet...</translatable>
+                                    </span>
+                                </div>
+                                <div class="recontacts_tab_2_contents" id="eliminations-items" style="display:none;">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tabContainer mo_ml_32" style="display: none;" id="uploadUserEliminationsTab">
+                            <div class="tab_pannels" style="display:block">
+                                <div class="recontacts_tab_2_contents" id="eliminations-items-users">
+                                    <div class="answer_module_list">
+                                        <div class="answer_module_list_blk">
+                                            <span style="font-weight:600"><i class="fa-light fa-memo-pad"></i> User List</span>
+                                        </div>
+                                        <div class="">
+                                            <div class="survey_tooltip_blk">
+                                                <span class="survey_tooltip survey_tooltip--grip">
+                                                    <i class="fa-light fa-users"></i>
+                                                </span>
+                                                <span id="uploaded-eliminations-users-count">0</span>
+                                                <span class="survey_tooltip survey_tooltip--grip">
+                                                    <i class="fa-light fa-eye"></i>
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recontacts_tab_btn">
+                            <button class="primary_btn btn_default mo_glow_btn mo_glow_primary" id="manage-eliminations"><translatable>Select Previous Audiences</translatable></button>
+                            <button class="mo_action_btn_1 mo_action_btn_bg_1" id="upload-eliminations" style="display: none;"><translatable>Upload Users List</translatable></button>
+                        </div>
+                    </div>
+                </div>
+                <div id="block_cpx_prjects" class="blockCpxProjectWrapper">
+                    <div class="recontacts_main_header">
+                        <p class="topic_title">
+                            <span><i class="fa-light fa-address-book"></i></span>
+                            <translatable>Block</translatable> CPX <translatable>Projects</translatable>
+                        </p>
+
+                        <div class="recontacts_pill_area" role="button" data-type="block-cpx">
+                            <p class="pill_components" id="pill_components_block_cpx" style="display: none;">
+                                <translatable>ENABLED</translatable>
+                            </p>
+                            <span>
+                                <i class="fa-light fa-square" id="block-cpx-un-checked"></i>
+                                <i class="fa-solid fa-square-check" id="block-cpx-checked" style="display: none;"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <p class="recontacts_header_text pb-2">
+                        <translatable>Participants active in the projects listed below from CPX platform will be blocked form accesing this survey.</translatable>
+                    </p>
+
+                    <div id="block-cpx-projects-div" class="recontacts_tab p-0 w-100 mt-0" style="display:none;">
+                        <input type="text" id="txt-block-cpx-projects" class="w-100 mo_dark_input_bg" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="scheduling" style="display:none" class="edit_tab mb-3">
+            {{>project-audience-edit-scheduling-tab}}
+        </div>
+
+        <div class="container">
+            <p class="alert_message" role="alert" id="add-new-audience-error" style="display:none"></p>
+        </div>
+
+        <div class="container" id="button-container">
+            <div class="mo_alert_wrapper mo_alert_danger mb-2" id="edit-audience-validation-error-container" style="display:none">
+                <div class="d-flex align-items-center justify-content-between">
+                    <p>
+                        <span>
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </span>
+                        <span class="mo_alert_text" id="edit-audience-validation-error-text"></span>
+                    </p>
+                    <!--
+                    <i class="fa-solid fa-xmark info-msg-close" style="font-size: 10px"></i>
+                    -->
+                </div>
+            </div>
+            <div class="mo_alert_wrapper mo_alert_info mb-2" id="save-confirmation-msg" style="display:none">
+                <div class="d-flex align-items-center justify-content-between">
+                    <p>
+                        <span>
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </span>
+                        <span class="mo_alert_text"><translatable>Your settings have been saved...</translatable></span>
+                    </p>
+                    <i class="fa-solid fa-xmark info-msg-close" style="font-size: 10px"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container" id="spinner-container" style="display:none; height:83vh;">
+    </div>
+</div>
+<div class="mt-auto">
+    <div class="mo_bottom_part_of_the_body mo_gap_10">
+        <button class="primary_btn btn_default mo_glow_btn mo_glow_primary" id="btn-edit-save-changes">
+            <i class="fa-solid fa-floppy-disk"></i> <translatable>Save Changes</translatable>
+        </button>
+        <button class="primary_btn mo_glow_btn mo_glow_secondary" id="btn-edit-audience-apply-changes">
+            <i class="fa-solid fa-floppy-disk-circle-arrow-right"></i> <translatable>Apply Changes</translatable>
+        </button>
+        <button class="primary_btn cancel_btn mo_glow_btn mo_glow_cancel">
+            <i class="fa-solid fa-ban"></i> <translatable>Cancel</translatable>
+        </button>
+    </div>
+</div>

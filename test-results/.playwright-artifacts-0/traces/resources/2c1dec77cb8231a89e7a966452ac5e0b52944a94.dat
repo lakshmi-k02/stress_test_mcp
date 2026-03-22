@@ -1,0 +1,14 @@
+<div>
+	<div class="header_input_area mb-3">
+		<div class="createQuestion_header_text">
+			<div class="ai_area_blk">
+				<input class="createQuestion_text" translatable-attribute="placeholder" placeholder="Question text ...?" type="text" id="screener-text-translated" {{#readonly_question}}readonly{{/readonly_question}} />
+			</div>
+		</div>
+	</div>
+	<div id="translated-answers-container">
+		{{#answers}}
+			{{> translation-settings-answers}}
+		{{/answers}}
+	</div>
+</div>

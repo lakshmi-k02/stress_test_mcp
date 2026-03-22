@@ -1,0 +1,6 @@
+<div>
+    {{# audiences_redirect_links }}
+        <input type="hidden" class="internal-link" data-audience-id="{{id}}" value="{{internal}}" />
+        <input type="hidden" class="internal-link-test" data-audience-id="{{id}}" value="{{internal_test}}" />
+    {{/ audiences_redirect_links }}
+</div>

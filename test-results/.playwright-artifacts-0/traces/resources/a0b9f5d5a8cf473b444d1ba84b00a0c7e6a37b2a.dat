@@ -1,0 +1,39 @@
+<div class="progressAudience_tab_elements">
+    <p class="mo_pacing_regular_text">
+        {{display_schedule_start_time}}
+    </p>
+    <div class="pate_time_blk">
+        <div class="pate_single_time_blk d-flex align-items-center">
+            <p>{{request_completes_count}}</p>
+            <p>  Completes</p>
+        </div>
+        <div class="pate_divider"></div>
+        <div class="mo_pacing_status_text_wrapper" style="width:260px;">
+            {{# show_request_button}}
+                <p class="mo_pacing_scheduled_in btn_request_completes"  data-schedule-id={{id}} data-need-completes={{request_completes_count}} type="button">
+                    {{^ show_timer}} 
+                        <i class="fa-light fa-arrow-right"></i>
+                        Schedule at Launch
+                    {{/ show_timer}}
+                    {{# show_timer}}
+                        <span id="timer-label-{{id}}"></span>
+                    {{/ show_timer}}
+                </p>
+            {{/ show_request_button}}
+            {{# show_schedule_later_button}}
+                <p class="mo_pacing_regular_text">
+                    <i class="fa-light fa-calendar"></i>
+                    Scheduled later
+                </p>
+            {{/ show_schedule_later_button}}
+            {{# show_requested_button}}
+            <p class="mo_pacing_requested">
+                <i class="fa-light fa-check"></i>
+                Requested
+            </p>
+            {{/ show_requested_button}}
+        </div>
+        
+    </div>
+    
+</div>

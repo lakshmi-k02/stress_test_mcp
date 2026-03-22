@@ -1,0 +1,95 @@
+{
+    "uniqueCountryList": [
+        {
+            "country_code": "au",
+            "name": "Australia"
+        },
+        {
+            "country_code": "ar",
+            "name": "Argentina"
+        },
+        {
+            "country_code": "at",
+            "name": "Austria"
+        },
+        {
+            "country_code": "dz",
+            "name": "Algeria"
+        },
+        {
+            "country_code": "bd",
+            "name": "Bangladesh"
+        },
+        {
+            "country_code": "bh",
+            "name": "Bahrain"
+        },
+        {
+            "country_code": "bs",
+            "name": "Bahamas"
+        },
+        {
+            "country_code": "ao",
+            "name": "Angola"
+        },
+        {
+            "country_code": "ad",
+            "name": "Andorra"
+        },
+        {
+            "country_code": "af",
+            "name": "Afghanistan"
+        },
+        {
+            "country_code": "ag",
+            "name": "Antigua and Barbuda"
+        },
+        {
+            "country_code": "ai",
+            "name": "Anguilla"
+        },
+        {
+            "country_code": "al",
+            "name": "Albania"
+        },
+        {
+            "country_code": "am",
+            "name": "Armenia"
+        },
+        {
+            "country_code": "aq",
+            "name": "Antarctica"
+        },
+        {
+            "country_code": "as",
+            "name": "American Samoa"
+        },
+        {
+            "country_code": "aw",
+            "name": "Aruba"
+        },
+        {
+            "country_code": "ax",
+            "name": "Aland Islands"
+        },
+        {
+            "country_code": "az",
+            "name": "Azerbaijan"
+        },
+        {
+            "country_code": "bb",
+            "name": "Barbados"
+        }
+    ],
+    "uniqueStatusList": [
+        {
+            "status": 0,
+            "show_setup": true,
+            "show_active": false,
+            "show_stopped": false,
+            "show_suspended": false,
+            "show_completed": false,
+            "show_paused": false
+        }
+    ]
+}

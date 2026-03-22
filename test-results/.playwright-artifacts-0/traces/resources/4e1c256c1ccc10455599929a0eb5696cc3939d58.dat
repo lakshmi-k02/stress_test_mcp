@@ -1,0 +1,79 @@
+<div class="mb-3 mo_box_shadow_border_7 mo_border_radius_12 mo_p_24 mo_mt_24">
+    <div class="d-flex justify-content-between mo_pb_12 mo_border_bottom_blue mo_mb_12">
+        <h5 class="mo_fs_18 mo-fw-400 mo_title_letter_spacing"><translatable>Update Audiences</translatable></h5>
+    </div>
+    <div style="margin-left: -24px;margin-right: -24px;">
+        <table class="table align-middle gs-0 gy-5 mo_table_hover mo_fs_14">
+            <tbody>
+                <tr class="mo_last_td_padding_right">
+                    <td style="min-width: 250px;" class="mo_pl_24 mo_text_2">
+                        Audience
+                    </td>
+                    <td style="width:15%;" class="mo_text_2">
+                        Completes
+                    </td>
+                    <td style="width:15%;" class="mo_text_2">
+                        Field (days)
+                    </td>
+                    <td style="width:14%;" class="mo_text_2">
+                        LOI (min)
+                    </td>
+                    <td style="width:14%;" class="mo_text_2">
+                        IR (%)
+                    </td>
+                    {{# showCPIUpdate}}
+                    <td style="width:15%;" class="mo_text_2">
+                        CPI ({{{currency_symbol}}})
+                    </td>
+                    {{/ showCPIUpdate}}
+                    {{# showCPIOverrideUpdate}}
+                    <td style="width:15%;" class="mo_text_2">
+                        CPI ({{{currency_symbol}}})
+                    </td>
+                    {{/ showCPIOverrideUpdate}}
+                    {{# showFeasibilityStatus}}
+                    <td class="mo_text_2">
+                        <translatable>Feasibility</translatable>
+                    </td>
+                    {{/ showFeasibilityStatus}}
+                </tr>
+                {{# massAudienceUpdateProcesses}}
+                <tr data-audience-name="{{audienceName}}" data-audience-id="{{audienceId}}" class="mo_last_td_padding_right">
+                    <td data-column="audienceName" class="mo_pl_24 py-3">
+                        {{audienceName}}
+                    </td>
+                    <td data-column="needCompletesUpdateStatus">
+                        {{needCompletesUpdateStatus}}
+                    </td>
+                    <td data-column="fieldDurationUpdateStatus">
+                        {{fieldDurationUpdateStatus}}
+                    </td>
+                    <td data-column="loiUpdateStatus">
+                        {{loiUpdateStatus}}
+                    </td>
+                    <td data-column="incidenceUpdateStatus">
+                        {{incidenceUpdateStatus}}
+                    </td>
+                    {{# showCPIUpdate}}
+                    <td data-column="cpiUpdateStatus">
+                        {{cpiUpdateStatus}}
+                    </td>
+                    {{/ showCPIUpdate}}
+                    {{# showCPIOverrideUpdate}}
+                    <td data-column="cpiOptionUpdateStatus">
+                        {{cpiOptionUpdateStatus}}
+                    </td>
+                    {{/ showCPIOverrideUpdate}}
+                    {{# showFeasibilityStatus}}
+                    <td>
+                        <span class="mo_status_label {{feasibilityUpdateStatusClass}}" data-column="feasibilityUpdateStatus">
+                            {{feasibilityUpdateStatus}}
+                        </span>
+                    </td>
+                    {{/ showFeasibilityStatus}}
+                </tr>
+                {{/ massAudienceUpdateProcesses}}
+            </tbody>
+        </table>
+    </div>
+</div>

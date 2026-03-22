@@ -1,0 +1,2255 @@
+{
+    "selected": "CH",
+    "countries": {
+        "142": {
+            "id": "142",
+            "name": "Afghanistan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AF",
+            "languages": "en,fa",
+            "lang_code_standard": "fa"
+        },
+        "151": {
+            "id": "151",
+            "name": "Aland Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AX",
+            "languages": "en,sv",
+            "lang_code_standard": "sv"
+        },
+        "145": {
+            "id": "145",
+            "name": "Albania",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AL",
+            "languages": "en,sq",
+            "lang_code_standard": "sq"
+        },
+        "74": {
+            "id": "74",
+            "name": "Algeria",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "DZ",
+            "languages": "ar,en,fr",
+            "lang_code_standard": ""
+        },
+        "149": {
+            "id": "149",
+            "name": "American Samoa",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AS",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "141": {
+            "id": "141",
+            "name": "Andorra",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AD",
+            "languages": "ca,en",
+            "lang_code_standard": "ca"
+        },
+        "103": {
+            "id": "103",
+            "name": "Angola",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AO",
+            "languages": "en,pt",
+            "lang_code_standard": ""
+        },
+        "144": {
+            "id": "144",
+            "name": "Anguilla",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AI",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "148": {
+            "id": "148",
+            "name": "Antarctica",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AQ",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "143": {
+            "id": "143",
+            "name": "Antigua and Barbuda",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AG",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "19": {
+            "id": "19",
+            "name": "Argentina",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AR",
+            "languages": "en,es",
+            "lang_code_standard": "es"
+        },
+        "146": {
+            "id": "146",
+            "name": "Armenia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AM",
+            "languages": "en,hy",
+            "lang_code_standard": "hy"
+        },
+        "150": {
+            "id": "150",
+            "name": "Aruba",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AW",
+            "languages": "en,nl",
+            "lang_code_standard": "nl"
+        },
+        "5": {
+            "id": "5",
+            "name": "Australia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AU",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "31": {
+            "id": "31",
+            "name": "Austria",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AT",
+            "languages": "de,en",
+            "lang_code_standard": ""
+        },
+        "152": {
+            "id": "152",
+            "name": "Azerbaijan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AZ",
+            "languages": "az,en",
+            "lang_code_standard": "az"
+        },
+        "92": {
+            "id": "92",
+            "name": "Bahamas",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BS",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "89": {
+            "id": "89",
+            "name": "Bahrain",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BH",
+            "languages": "ar",
+            "lang_code_standard": ""
+        },
+        "80": {
+            "id": "80",
+            "name": "Bangladesh",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BD",
+            "languages": "bn",
+            "lang_code_standard": ""
+        },
+        "154": {
+            "id": "154",
+            "name": "Barbados",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BB",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "162": {
+            "id": "162",
+            "name": "Belarus",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BY",
+            "languages": "be,en",
+            "lang_code_standard": "be"
+        },
+        "25": {
+            "id": "25",
+            "name": "Belgium",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BE",
+            "languages": "de,en,fr,nl",
+            "lang_code_standard": "nl"
+        },
+        "93": {
+            "id": "93",
+            "name": "Belize",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BZ",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "104": {
+            "id": "104",
+            "name": "Benin",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BJ",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "157": {
+            "id": "157",
+            "name": "Bermuda",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BM",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "160": {
+            "id": "160",
+            "name": "Bhutan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BT",
+            "languages": "dz,en",
+            "lang_code_standard": "dz"
+        },
+        "94": {
+            "id": "94",
+            "name": "Bolivia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BO",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "159": {
+            "id": "159",
+            "name": "Bonaire, Sint Eustatius and Saba",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BQ",
+            "languages": "en,nl",
+            "lang_code_standard": "nl"
+        },
+        "153": {
+            "id": "153",
+            "name": "Bosnia and Herzegovina",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BA",
+            "languages": "bs,en",
+            "lang_code_standard": "bs"
+        },
+        "105": {
+            "id": "105",
+            "name": "Botswana",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BW",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "161": {
+            "id": "161",
+            "name": "Bouvet Island",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BV",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "16": {
+            "id": "16",
+            "name": "Brazil",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BR",
+            "languages": "en,pt",
+            "lang_code_standard": "pt"
+        },
+        "188": {
+            "id": "188",
+            "name": "British Indian Ocean Territory",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "IO",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "248": {
+            "id": "248",
+            "name": "British Virgin Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "VG",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "158": {
+            "id": "158",
+            "name": "Brunei",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BN",
+            "languages": "en,ms",
+            "lang_code_standard": "ms"
+        },
+        "38": {
+            "id": "38",
+            "name": "Bulgaria",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BG",
+            "languages": "bg",
+            "lang_code_standard": ""
+        },
+        "106": {
+            "id": "106",
+            "name": "Burkina Faso",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BF",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "155": {
+            "id": "155",
+            "name": "Burundi",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BI",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "191": {
+            "id": "191",
+            "name": "Cambodia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KH",
+            "languages": "en,km",
+            "lang_code_standard": "km"
+        },
+        "107": {
+            "id": "107",
+            "name": "Cameroon",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CM",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "6": {
+            "id": "6",
+            "name": "Canada",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CA",
+            "languages": "en,fr",
+            "lang_code_standard": "en"
+        },
+        "108": {
+            "id": "108",
+            "name": "Cape Verde",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CV",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "197": {
+            "id": "197",
+            "name": "Cayman Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KY",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "165": {
+            "id": "165",
+            "name": "Central African Republic",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CF",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "100": {
+            "id": "100",
+            "name": "Chad",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TD",
+            "languages": "ar,en,fr",
+            "lang_code_standard": ""
+        },
+        "39": {
+            "id": "39",
+            "name": "Chile",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CL",
+            "languages": "en,es",
+            "lang_code_standard": ""
+        },
+        "1": {
+            "id": "1",
+            "name": "China",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CN",
+            "languages": "cn,en",
+            "lang_code_standard": "cn"
+        },
+        "169": {
+            "id": "169",
+            "name": "Christmas Island",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CX",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "163": {
+            "id": "163",
+            "name": "Cocos (Keeling) Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CC",
+            "languages": "en,ms",
+            "lang_code_standard": "ms"
+        },
+        "20": {
+            "id": "20",
+            "name": "Colombia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CO",
+            "languages": "en,es",
+            "lang_code_standard": "es"
+        },
+        "101": {
+            "id": "101",
+            "name": "Comoros",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KM",
+            "languages": "ar,en,fr",
+            "lang_code_standard": ""
+        },
+        "109": {
+            "id": "109",
+            "name": "Congo",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CG",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "164": {
+            "id": "164",
+            "name": "Congo (Kinshasa)",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CD",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "166": {
+            "id": "166",
+            "name": "Cook Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CK",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "256": {
+            "id": "256",
+            "name": "Cosovo",
+            "name_local": "Cosovo",
+            "search_tags": "",
+            "country_code": "XK",
+            "languages": "",
+            "lang_code_standard": ""
+        },
+        "51": {
+            "id": "51",
+            "name": "Costa Rica",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CR",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "68": {
+            "id": "68",
+            "name": "Croatia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "HR",
+            "languages": "hr",
+            "lang_code_standard": ""
+        },
+        "167": {
+            "id": "167",
+            "name": "Cuba",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CU",
+            "languages": "en,es",
+            "lang_code_standard": "es"
+        },
+        "168": {
+            "id": "168",
+            "name": "Curacao !Cura\u00e7ao",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CW",
+            "languages": "en,nl",
+            "lang_code_standard": "nl"
+        },
+        "170": {
+            "id": "170",
+            "name": "Cyprus",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CY",
+            "languages": "el,en",
+            "lang_code_standard": "el"
+        },
+        "32": {
+            "id": "32",
+            "name": "Czech Republic",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CZ",
+            "languages": "cs",
+            "lang_code_standard": ""
+        },
+        "28": {
+            "id": "28",
+            "name": "Denmark",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "DK",
+            "languages": "da,en",
+            "lang_code_standard": ""
+        },
+        "102": {
+            "id": "102",
+            "name": "Djibouti",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "DJ",
+            "languages": "ar,en,fr",
+            "lang_code_standard": ""
+        },
+        "171": {
+            "id": "171",
+            "name": "Dominica",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "DM",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "78": {
+            "id": "78",
+            "name": "Dominican Republic",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "DO",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "239": {
+            "id": "239",
+            "name": "East Timor",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TL",
+            "languages": "en,te",
+            "lang_code_standard": "te"
+        },
+        "71": {
+            "id": "71",
+            "name": "Ecuador",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "EC",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "60": {
+            "id": "60",
+            "name": "Egypt",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "EG",
+            "languages": "ar,en",
+            "lang_code_standard": ""
+        },
+        "52": {
+            "id": "52",
+            "name": "El Salvador",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SV",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "110": {
+            "id": "110",
+            "name": "Equatorial Guinea",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GQ",
+            "languages": "en,es,fr",
+            "lang_code_standard": ""
+        },
+        "111": {
+            "id": "111",
+            "name": "Eritrea",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "ER",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "57": {
+            "id": "57",
+            "name": "Estonia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "EE",
+            "languages": "et",
+            "lang_code_standard": ""
+        },
+        "99": {
+            "id": "99",
+            "name": "Ethiopia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "ET",
+            "languages": "am,en",
+            "lang_code_standard": ""
+        },
+        "174": {
+            "id": "174",
+            "name": "Falkland Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "FK",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "176": {
+            "id": "176",
+            "name": "Faroe Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "FO",
+            "languages": "en,fo",
+            "lang_code_standard": "fo"
+        },
+        "173": {
+            "id": "173",
+            "name": "Fiji",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "FJ",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "29": {
+            "id": "29",
+            "name": "Finland",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "FI",
+            "languages": "en,fi",
+            "lang_code_standard": ""
+        },
+        "10": {
+            "id": "10",
+            "name": "France",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "FR",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "179": {
+            "id": "179",
+            "name": "French Guiana",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GF",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "219": {
+            "id": "219",
+            "name": "French Polynesia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PF",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "236": {
+            "id": "236",
+            "name": "French Southern Territories",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TF",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "112": {
+            "id": "112",
+            "name": "Gabon",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GA",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "113": {
+            "id": "113",
+            "name": "Gambia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GM",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "178": {
+            "id": "178",
+            "name": "Georgia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GE",
+            "languages": "en,ka",
+            "lang_code_standard": "ka"
+        },
+        "11": {
+            "id": "11",
+            "name": "Germany",
+            "name_local": "Deutschland",
+            "search_tags": "",
+            "country_code": "DE",
+            "languages": "de,en",
+            "lang_code_standard": "de"
+        },
+        "114": {
+            "id": "114",
+            "name": "Ghana",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GH",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "181": {
+            "id": "181",
+            "name": "Gibraltar",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GI",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "33": {
+            "id": "33",
+            "name": "Greece",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GR",
+            "languages": "en,gr",
+            "lang_code_standard": ""
+        },
+        "182": {
+            "id": "182",
+            "name": "Greenland",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GL",
+            "languages": "en,kl",
+            "lang_code_standard": "kl"
+        },
+        "177": {
+            "id": "177",
+            "name": "Grenada",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GD",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "183": {
+            "id": "183",
+            "name": "Guadeloupe",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GP",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "185": {
+            "id": "185",
+            "name": "Guam",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GU",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "53": {
+            "id": "53",
+            "name": "Guatemala",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GT",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "180": {
+            "id": "180",
+            "name": "Guernsey",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GG",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "115": {
+            "id": "115",
+            "name": "Guinea",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GN",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "116": {
+            "id": "116",
+            "name": "Guinea-Bissau",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GW",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "138": {
+            "id": "138",
+            "name": "Guyana",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GY",
+            "languages": "en,es",
+            "lang_code_standard": ""
+        },
+        "95": {
+            "id": "95",
+            "name": "Haiti",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "HT",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "186": {
+            "id": "186",
+            "name": "Heard Island and McDonald Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "HM",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "54": {
+            "id": "54",
+            "name": "Honduras",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "HN",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "2": {
+            "id": "2",
+            "name": "Hong Kong",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "HK",
+            "languages": "cn,en",
+            "lang_code_standard": "zh"
+        },
+        "49": {
+            "id": "49",
+            "name": "Hungary",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "HU",
+            "languages": "en,hu",
+            "lang_code_standard": ""
+        },
+        "35": {
+            "id": "35",
+            "name": "Iceland",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "IS",
+            "languages": "is",
+            "lang_code_standard": ""
+        },
+        "7": {
+            "id": "7",
+            "name": "India",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "IN",
+            "languages": "as,bn,en,gu,hi,kn,ks,ne,or,pa,sa,sd,ta,te,ur",
+            "lang_code_standard": "hi"
+        },
+        "43": {
+            "id": "43",
+            "name": "Indonesia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "ID",
+            "languages": "en,id",
+            "lang_code_standard": ""
+        },
+        "90": {
+            "id": "90",
+            "name": "Iran",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "IR",
+            "languages": "ms",
+            "lang_code_standard": ""
+        },
+        "84": {
+            "id": "84",
+            "name": "Iraq",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "IQ",
+            "languages": "ar,ku",
+            "lang_code_standard": ""
+        },
+        "36": {
+            "id": "36",
+            "name": "Ireland",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "IE",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "187": {
+            "id": "187",
+            "name": "Isle of Man",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "IM",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "59": {
+            "id": "59",
+            "name": "Israel",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "IL",
+            "languages": "en,he",
+            "lang_code_standard": ""
+        },
+        "13": {
+            "id": "13",
+            "name": "Italy",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "IT",
+            "languages": "en,it",
+            "lang_code_standard": "it"
+        },
+        "126": {
+            "id": "126",
+            "name": "Ivory Coast",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CI",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "96": {
+            "id": "96",
+            "name": "Jamaica",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "JM",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "14": {
+            "id": "14",
+            "name": "Japan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "JP",
+            "languages": "en,ja",
+            "lang_code_standard": "jp"
+        },
+        "189": {
+            "id": "189",
+            "name": "Jersey",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "JE",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "70": {
+            "id": "70",
+            "name": "Jordan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "JO",
+            "languages": "ar",
+            "lang_code_standard": ""
+        },
+        "69": {
+            "id": "69",
+            "name": "Kazakhstan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KZ",
+            "languages": "ru",
+            "lang_code_standard": ""
+        },
+        "73": {
+            "id": "73",
+            "name": "Kenya",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KE",
+            "languages": "en,sw",
+            "lang_code_standard": ""
+        },
+        "192": {
+            "id": "192",
+            "name": "Kiribati",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KI",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "24": {
+            "id": "24",
+            "name": "Korea ",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KR",
+            "languages": "en,ko",
+            "lang_code_standard": "ko"
+        },
+        "85": {
+            "id": "85",
+            "name": "Kuwait",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KW",
+            "languages": "ar,en",
+            "lang_code_standard": ""
+        },
+        "190": {
+            "id": "190",
+            "name": "Kyrgyzstan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KG",
+            "languages": "en,ky",
+            "lang_code_standard": "ky"
+        },
+        "198": {
+            "id": "198",
+            "name": "Laos",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LA",
+            "languages": "en,lo",
+            "lang_code_standard": "lo"
+        },
+        "50": {
+            "id": "50",
+            "name": "Latvia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LV",
+            "languages": "la",
+            "lang_code_standard": ""
+        },
+        "75": {
+            "id": "75",
+            "name": "Lebanon",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LB",
+            "languages": "ar,en",
+            "lang_code_standard": ""
+        },
+        "117": {
+            "id": "117",
+            "name": "Lesotho",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LS",
+            "languages": "en,st",
+            "lang_code_standard": ""
+        },
+        "118": {
+            "id": "118",
+            "name": "Liberia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LR",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "83": {
+            "id": "83",
+            "name": "Libya",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LY",
+            "languages": "ar",
+            "lang_code_standard": ""
+        },
+        "200": {
+            "id": "200",
+            "name": "Liechtenstein",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LI",
+            "languages": "de,en",
+            "lang_code_standard": "de"
+        },
+        "58": {
+            "id": "58",
+            "name": "Lithuania",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LT",
+            "languages": "lt",
+            "lang_code_standard": ""
+        },
+        "42": {
+            "id": "42",
+            "name": "Luxembourg",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LU",
+            "languages": "de,en,fr,lb",
+            "lang_code_standard": ""
+        },
+        "209": {
+            "id": "209",
+            "name": "Macao S.A.R., China",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MO",
+            "languages": "en,zh",
+            "lang_code_standard": "zh"
+        },
+        "207": {
+            "id": "207",
+            "name": "Macedonia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MK",
+            "languages": "en,mk",
+            "lang_code_standard": "mk"
+        },
+        "119": {
+            "id": "119",
+            "name": "Madagascar",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MG",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "120": {
+            "id": "120",
+            "name": "Malawi",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MW",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "44": {
+            "id": "44",
+            "name": "Malaysia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MY",
+            "languages": "cn,en,id,ms",
+            "lang_code_standard": ""
+        },
+        "213": {
+            "id": "213",
+            "name": "Maldives",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MV",
+            "languages": "dv,en",
+            "lang_code_standard": "dv"
+        },
+        "121": {
+            "id": "121",
+            "name": "Mali",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "ML",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "91": {
+            "id": "91",
+            "name": "Malta",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MT",
+            "languages": "en,mt",
+            "lang_code_standard": ""
+        },
+        "206": {
+            "id": "206",
+            "name": "Marshall Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MH",
+            "languages": "en,mh",
+            "lang_code_standard": "mh"
+        },
+        "211": {
+            "id": "211",
+            "name": "Martinique",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MQ",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "81": {
+            "id": "81",
+            "name": "Mauritania",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MR",
+            "languages": "ar,en",
+            "lang_code_standard": ""
+        },
+        "122": {
+            "id": "122",
+            "name": "Mauritius",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MU",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "253": {
+            "id": "253",
+            "name": "Mayotte",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "YT",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "21": {
+            "id": "21",
+            "name": "Mexico",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MX",
+            "languages": "en,es",
+            "lang_code_standard": "es"
+        },
+        "175": {
+            "id": "175",
+            "name": "Micronesia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "FM",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "203": {
+            "id": "203",
+            "name": "Moldova",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MD",
+            "languages": "en,ro",
+            "lang_code_standard": "ro"
+        },
+        "202": {
+            "id": "202",
+            "name": "Monaco",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MC",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "208": {
+            "id": "208",
+            "name": "Mongolia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MN",
+            "languages": "en,mn",
+            "lang_code_standard": "mn"
+        },
+        "204": {
+            "id": "204",
+            "name": "Montenegro",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "ME",
+            "languages": "en,sr",
+            "lang_code_standard": "sr"
+        },
+        "212": {
+            "id": "212",
+            "name": "Montserrat",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MS",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "76": {
+            "id": "76",
+            "name": "Morocco",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MA",
+            "languages": "ar,en,fr",
+            "lang_code_standard": ""
+        },
+        "123": {
+            "id": "123",
+            "name": "Mozambique",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MZ",
+            "languages": "en,pt",
+            "lang_code_standard": ""
+        },
+        "137": {
+            "id": "137",
+            "name": "Myanmar",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MM",
+            "languages": "en,my",
+            "lang_code_standard": ""
+        },
+        "124": {
+            "id": "124",
+            "name": "Namibia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NA",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "217": {
+            "id": "217",
+            "name": "Nauru",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NR",
+            "languages": "en,na",
+            "lang_code_standard": "na"
+        },
+        "216": {
+            "id": "216",
+            "name": "Nepal",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NP",
+            "languages": "en,ne",
+            "lang_code_standard": "ne"
+        },
+        "4": {
+            "id": "4",
+            "name": "Netherlands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NL",
+            "languages": "en,nl",
+            "lang_code_standard": "nl"
+        },
+        "214": {
+            "id": "214",
+            "name": "New Caledonia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NC",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "48": {
+            "id": "48",
+            "name": "New Zealand",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NZ",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "55": {
+            "id": "55",
+            "name": "Nicaragua",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NI",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "125": {
+            "id": "125",
+            "name": "Niger",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NE",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "67": {
+            "id": "67",
+            "name": "Nigeria",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NG",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "218": {
+            "id": "218",
+            "name": "Niue",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NU",
+            "languages": "en,ni",
+            "lang_code_standard": "ni"
+        },
+        "215": {
+            "id": "215",
+            "name": "Norfolk Island",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NF",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "195": {
+            "id": "195",
+            "name": "North Korea",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KP",
+            "languages": "en,ko",
+            "lang_code_standard": "ko"
+        },
+        "210": {
+            "id": "210",
+            "name": "Northern Mariana Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MP",
+            "languages": "en,fi",
+            "lang_code_standard": "fi"
+        },
+        "27": {
+            "id": "27",
+            "name": "Norway",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "NO",
+            "languages": "en,no",
+            "lang_code_standard": ""
+        },
+        "87": {
+            "id": "87",
+            "name": "Oman",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "OM",
+            "languages": "ar",
+            "lang_code_standard": ""
+        },
+        "77": {
+            "id": "77",
+            "name": "Pakistan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PK",
+            "languages": "en,ur",
+            "lang_code_standard": ""
+        },
+        "223": {
+            "id": "223",
+            "name": "Palau",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PW",
+            "languages": "en,pa",
+            "lang_code_standard": "pa"
+        },
+        "88": {
+            "id": "88",
+            "name": "Palestine",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PS",
+            "languages": "ar",
+            "lang_code_standard": ""
+        },
+        "56": {
+            "id": "56",
+            "name": "Panama",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PA",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "220": {
+            "id": "220",
+            "name": "Papua New Guinea",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PG",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "97": {
+            "id": "97",
+            "name": "Paraguay",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PY",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "63": {
+            "id": "63",
+            "name": "Peru",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PE",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "46": {
+            "id": "46",
+            "name": "Philippines",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PH",
+            "languages": "en,id,ms,tl",
+            "lang_code_standard": ""
+        },
+        "222": {
+            "id": "222",
+            "name": "Pitcairn",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PN",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "15": {
+            "id": "15",
+            "name": "Poland",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PL",
+            "languages": "en,pl",
+            "lang_code_standard": "pl"
+        },
+        "17": {
+            "id": "17",
+            "name": "Portugal",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PT",
+            "languages": "en,pt",
+            "lang_code_standard": "pt"
+        },
+        "79": {
+            "id": "79",
+            "name": "Puerto Rico",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PR",
+            "languages": "en,es",
+            "lang_code_standard": ""
+        },
+        "66": {
+            "id": "66",
+            "name": "Qatar",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "QA",
+            "languages": "ar,en",
+            "lang_code_standard": ""
+        },
+        "224": {
+            "id": "224",
+            "name": "Reunion",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "RE",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "37": {
+            "id": "37",
+            "name": "Romania",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "RO",
+            "languages": "en,ro",
+            "lang_code_standard": "ro"
+        },
+        "18": {
+            "id": "18",
+            "name": "Russia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "RU",
+            "languages": "en,ru",
+            "lang_code_standard": "ru"
+        },
+        "127": {
+            "id": "127",
+            "name": "Rwanda",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "RW",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "156": {
+            "id": "156",
+            "name": "Saint Barthelemy !Saint Barth\u00e9lemy",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "BL",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "227": {
+            "id": "227",
+            "name": "Saint Helena",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SH",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "194": {
+            "id": "194",
+            "name": "Saint Kitts and Nevis",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "KN",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "199": {
+            "id": "199",
+            "name": "Saint Lucia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LC",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "205": {
+            "id": "205",
+            "name": "Saint Martin (French part)",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "MF",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "221": {
+            "id": "221",
+            "name": "Saint Pierre and Miquelon",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "PM",
+            "languages": "en,fr",
+            "lang_code_standard": "fr"
+        },
+        "247": {
+            "id": "247",
+            "name": "Saint Vincent and the Grenadines",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "VC",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "252": {
+            "id": "252",
+            "name": "Samoa",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "WS",
+            "languages": "en,sm",
+            "lang_code_standard": "sm"
+        },
+        "229": {
+            "id": "229",
+            "name": "San Marino",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SM",
+            "languages": "en,it",
+            "lang_code_standard": "it"
+        },
+        "128": {
+            "id": "128",
+            "name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "ST",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "26": {
+            "id": "26",
+            "name": "Saudi Arabia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SA",
+            "languages": "ar,en",
+            "lang_code_standard": ""
+        },
+        "129": {
+            "id": "129",
+            "name": "Senegal",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SN",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "72": {
+            "id": "72",
+            "name": "Serbia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "RS",
+            "languages": "sr",
+            "lang_code_standard": ""
+        },
+        "130": {
+            "id": "130",
+            "name": "Seychelles",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SC",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "131": {
+            "id": "131",
+            "name": "Sierra Leone",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SL",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "41": {
+            "id": "41",
+            "name": "Singapore",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SG",
+            "languages": "cn,en,id,ms",
+            "lang_code_standard": ""
+        },
+        "233": {
+            "id": "233",
+            "name": "Sint Maarten (Dutch part)",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SX",
+            "languages": "en,nl",
+            "lang_code_standard": "nl"
+        },
+        "61": {
+            "id": "61",
+            "name": "Slovakia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SK",
+            "languages": "sk",
+            "lang_code_standard": ""
+        },
+        "62": {
+            "id": "62",
+            "name": "Slovenia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SI",
+            "languages": "sl",
+            "lang_code_standard": ""
+        },
+        "225": {
+            "id": "225",
+            "name": "Solomon Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SB",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "230": {
+            "id": "230",
+            "name": "Somalia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SO",
+            "languages": "en,so",
+            "lang_code_standard": "so"
+        },
+        "40": {
+            "id": "40",
+            "name": "South Africa",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "ZA",
+            "languages": "af,en,zu",
+            "lang_code_standard": ""
+        },
+        "184": {
+            "id": "184",
+            "name": "South Georgia and the South Sandwich Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "GS",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "232": {
+            "id": "232",
+            "name": "South Sudan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SS",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "22": {
+            "id": "22",
+            "name": "Spain",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "ES",
+            "languages": "en,es",
+            "lang_code_standard": "es"
+        },
+        "201": {
+            "id": "201",
+            "name": "Sri Lanka",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "LK",
+            "languages": "en,si",
+            "lang_code_standard": "si"
+        },
+        "226": {
+            "id": "226",
+            "name": "Sudan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SD",
+            "languages": "ar,en",
+            "lang_code_standard": "ar"
+        },
+        "231": {
+            "id": "231",
+            "name": "Suriname",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SR",
+            "languages": "en,nl",
+            "lang_code_standard": "nl"
+        },
+        "228": {
+            "id": "228",
+            "name": "Svalbard and Jan Mayen",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SJ",
+            "languages": "en,no",
+            "lang_code_standard": "no"
+        },
+        "132": {
+            "id": "132",
+            "name": "Swaziland",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SZ",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "23": {
+            "id": "23",
+            "name": "Sweden",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SE",
+            "languages": "en,sv",
+            "lang_code_standard": "sw"
+        },
+        "12": {
+            "id": "12",
+            "name": "Switzerland",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "CH",
+            "languages": "de,en,fr,it",
+            "lang_code_standard": "de"
+        },
+        "234": {
+            "id": "234",
+            "name": "Syria",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "SY",
+            "languages": "ar,en",
+            "lang_code_standard": "ar"
+        },
+        "3": {
+            "id": "3",
+            "name": "Taiwan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TW",
+            "languages": "cn",
+            "lang_code_standard": "zh"
+        },
+        "237": {
+            "id": "237",
+            "name": "Tajikistan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TJ",
+            "languages": "en,tg",
+            "lang_code_standard": "tg"
+        },
+        "133": {
+            "id": "133",
+            "name": "Tanzania",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TZ",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "45": {
+            "id": "45",
+            "name": "Thailand",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TH",
+            "languages": "en,th",
+            "lang_code_standard": ""
+        },
+        "134": {
+            "id": "134",
+            "name": "Togo",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TG",
+            "languages": "en,fr",
+            "lang_code_standard": ""
+        },
+        "238": {
+            "id": "238",
+            "name": "Tokelau",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TK",
+            "languages": "en,tk",
+            "lang_code_standard": "tk"
+        },
+        "241": {
+            "id": "241",
+            "name": "Tonga",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TO",
+            "languages": "en,to",
+            "lang_code_standard": "to"
+        },
+        "242": {
+            "id": "242",
+            "name": "Trinidad and Tobago",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TT",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "82": {
+            "id": "82",
+            "name": "Tunisia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TN",
+            "languages": "ar,en,fr",
+            "lang_code_standard": ""
+        },
+        "30": {
+            "id": "30",
+            "name": "Turkey",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TR",
+            "languages": "en,tr",
+            "lang_code_standard": ""
+        },
+        "240": {
+            "id": "240",
+            "name": "Turkmenistan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TM",
+            "languages": "en,tk",
+            "lang_code_standard": "tk"
+        },
+        "235": {
+            "id": "235",
+            "name": "Turks and Caicos Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TC",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "243": {
+            "id": "243",
+            "name": "Tuvalu",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "TV",
+            "languages": "en,tv",
+            "lang_code_standard": "tv"
+        },
+        "249": {
+            "id": "249",
+            "name": "U.S. Virgin Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "VI",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "135": {
+            "id": "135",
+            "name": "Uganda",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "UG",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "47": {
+            "id": "47",
+            "name": "Ukraine",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "UA",
+            "languages": "uk",
+            "lang_code_standard": ""
+        },
+        "65": {
+            "id": "65",
+            "name": "United Arab Emirates",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "AE",
+            "languages": "ar,en",
+            "lang_code_standard": ""
+        },
+        "8": {
+            "id": "8",
+            "name": "United Kingdom",
+            "name_local": "",
+            "search_tags": "UK,",
+            "country_code": "GB",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "9": {
+            "id": "9",
+            "name": "United States",
+            "name_local": "",
+            "search_tags": "USA",
+            "country_code": "US",
+            "languages": "ar,cn,en,es,ja,ko,vi",
+            "lang_code_standard": "en"
+        },
+        "244": {
+            "id": "244",
+            "name": "United States Minor Outlying Islands",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "UM",
+            "languages": "en",
+            "lang_code_standard": "en"
+        },
+        "98": {
+            "id": "98",
+            "name": "Uruguay",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "UY",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "245": {
+            "id": "245",
+            "name": "Uzbekistan",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "UZ",
+            "languages": "en,uz",
+            "lang_code_standard": "uz"
+        },
+        "250": {
+            "id": "250",
+            "name": "Vanuatu",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "VU",
+            "languages": "bi,en",
+            "lang_code_standard": "bi"
+        },
+        "246": {
+            "id": "246",
+            "name": "Vatican",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "VA",
+            "languages": "en,la",
+            "lang_code_standard": "la"
+        },
+        "34": {
+            "id": "34",
+            "name": "Venezuela",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "VE",
+            "languages": "es",
+            "lang_code_standard": ""
+        },
+        "64": {
+            "id": "64",
+            "name": "Vietnam",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "VN",
+            "languages": "en,vi",
+            "lang_code_standard": ""
+        },
+        "251": {
+            "id": "251",
+            "name": "Wallis and Futuna",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "WF",
+            "languages": "en,wl",
+            "lang_code_standard": "wl"
+        },
+        "172": {
+            "id": "172",
+            "name": "Western Sahara",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "EH",
+            "languages": "ar,en",
+            "lang_code_standard": "ar"
+        },
+        "86": {
+            "id": "86",
+            "name": "Yemen",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "YE",
+            "languages": "ar",
+            "lang_code_standard": ""
+        },
+        "136": {
+            "id": "136",
+            "name": "Zambia",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "ZM",
+            "languages": "en",
+            "lang_code_standard": ""
+        },
+        "254": {
+            "id": "254",
+            "name": "Zimbabwe",
+            "name_local": "",
+            "search_tags": "",
+            "country_code": "ZW",
+            "languages": "en",
+            "lang_code_standard": "en"
+        }
+    }
+}

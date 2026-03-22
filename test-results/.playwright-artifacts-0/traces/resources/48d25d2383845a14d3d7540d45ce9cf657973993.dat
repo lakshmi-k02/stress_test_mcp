@@ -1,0 +1,159 @@
+<div class="{{^shouldHideListWrapper}}audiences_survey_list_wrapper content_section audience_header_item mo_audience_survey_header p-0 mo_border_bottom m-0 border-0 mo_audience_summary_border_radius{{/shouldHideListWrapper}}">
+    {{# audience }}
+    <div class="audiences_survey_single_list survey_detail_wrapper mo_audience_summary_border_radius mo_border_bottom mo_bg_2">
+        
+        {{> audience-survey-header }}
+        <div id="audience-progress">
+            {{> audience-progress-area }}
+        </div>
+    </div>
+    {{/ audience }}
+</div>
+<div class="designerDetails_wrapper hidableBytoggleButton content_section border-0 mo_border_bottom_0_radius_0 mo_bg_2">
+    {{# audience }}
+    <div id="custom-screener-msg-container">
+        {{# is_scheduled_audience_active}}
+            {{# scheduled_activation_date}}
+                {{# menu.show_setup}}
+                    <div class="mo_alert_wrapper mo_alert_warning" style="margin-bottom:6px;">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <p>
+                                <span>
+                                    <i class="fa-solid fa-triangle-exclamation"></i>
+                                </span>
+                                <span class="mo_alert_text">
+                                    <translatable>Scheduled to start automatically on </translatable> {{scheduled_activation_date}},
+                                        <translatable>but please launch manually now to confirm pricing. We’ll pause it after and resume as scheduled</translatable></span>
+                            </p>
+                            <button type="button" class="mo_glow_btn mo_glow_secondary_strong launch_audience_from_warning" data-url="{{page.base_folder}}/templates/tpls/project-audiences-costs.mustache" data-arguments="{'projectId': '{{project_id}}', 'audienceId': '{{ id }}'}">
+                                <i class="fa-solid fa-rocket-launch"></i>
+                                <span><translatable>Launch Audience<translatable></span>
+                            </button>
+                        </div>
+                    </div>
+                {{/ menu.show_setup}}
+            {{/ scheduled_activation_date}}
+        {{/ is_scheduled_audience_active}}
+        {{# is_created_with_api}}
+            <div class="mo_alert_wrapper mo_alert_info is_created_with_api_msg" style="margin-bottom:0px;">
+                <div class="d-flex align-items-center justify-content-between">
+                    <p>
+                        <span>
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </span>
+                        <span class="mo_alert_text"><translatable>Editing is disabled because this project is manged through API</translatable></span>
+                    </p>
+                    <button type="button" class="mo_glow_btn mo_glow_secondary_strong btn-exclude-from-api-mgmt" data-audience-id="{{id}}">
+                        <i class="fa-solid fa-virus-slash"></i>
+                        <translatable>Exclude from API management</translatable>
+                    </button>
+                </div>
+            </div>
+        {{/ is_created_with_api}}
+        {{# is_feasibility_run_pending}}
+            <div class="mo_alert_wrapper mo_alert_danger" style="margin-bottom:0px;">
+                <div class="d-flex align-items-center justify-content-between">
+                    <p>
+                        <span>
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </span>
+                        <span class="mo_alert_text"><translatable>Changes made to your audience. Time for a fresh feasibility check!</translatable></span>
+                    </p>
+                    <button type="button" class="mo_glow_btn mo_glow_secondary_strong btn-run-calc-audience" data-audience-id="{{id}}">
+                        <i class="fa-solid fa-person-circle-question"></i>
+                        <translatable>Check Feasibility</translatable>
+                    </button>
+                </div>
+            </div>
+        {{/ is_feasibility_run_pending}}
+        {{# is_tracker_feasibility_difference_exists}}
+            <div class="mo_alert_wrapper mo_alert_danger" style="margin-bottom:0px;">
+                <div class="d-flex align-items-center justify-content-between">
+                    <p>
+                        <span>
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </span>
+                        <span class="mo_alert_text"><translatable>Current Feasibility is not computed using the tracker algorithm!</translatable></span>
+                    </p>
+                    <button type="button" class="mo_glow_btn mo_glow_secondary_strong btn-run-tracker-feasibility" data-project-id="{{project_id}}" data-audience-id="{{id}}">
+                        <i class="fa-solid fa-person-circle-question"></i>
+                        <translatable>Tracker Feasibility</translatable>
+                    </button>
+                </div>
+            </div>
+        {{/ is_tracker_feasibility_difference_exists}}
+
+        {{# is_tracker_feasibility}}
+            {{^ is_feasibility_run_pending}}
+                <div class="mo_alert_wrapper mo_alert_info" style="margin-bottom:0px;">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <p>
+                            <span class="mo_alert_text">
+                                {{# last_tracker_feasibility_response}}
+                                    <translatable>Current feasibility uses the tracker methodology:</translatable> ({{calculatedMaxFeasibility}} <translatable>respondents</translatable>) / {{eliminationPeriodVsWaveDurationRatio}}, <translatable>elimination period</translatable> {{eliminationPeriod}} <translatable>days</translatable>.
+                                {{/ last_tracker_feasibility_response}}
+                            </span>
+                        </p>
+                        <button type="button" class="mo_glow_btn mo_glow_secondary_strong btn-run-tracker-feasibility" data-project-id="{{project_id}}" data-audience-id="{{id}}">
+                            <i class="fa-solid fa-person-circle-question"></i>
+                            <translatable>Tracker Feasibility</translatable>
+                        </button>
+                    </div>
+                </div>
+            {{/ is_feasibility_run_pending}}
+        {{/ is_tracker_feasibility}}
+
+        {{# is_edit_template_allowed}}
+        <div class="mo_alert_wrapper mo_alert_info is_created_with_api_msg" style="margin-bottom:0px;" style="display:none">
+            <div class="d-flex align-items-center justify-content-between">
+                <p>
+                    <span>
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                    </span>
+                    <span class="mo_alert_text"><translatable>This Account has access to define audience templates</translatable></span>
+                </p>
+                <button type="button" class="mo_glow_btn mo_glow_secondary_strong btn-customize-templates-name_description"
+                    data-url="{{page.base_folder}}/templates/tpls/customize-template-name-and-description.mustache" 
+                    data-arguments="{'audienceId': '{{ id }}'}"  data-audience-id="{{id}}">
+                    <i class="fa-solid fa-rocket-launch"></i>
+                    <translatable>Customize Template Name and Description</translatable>
+                </button>
+            </div>
+        </div>
+        {{/ is_edit_template_allowed}}
+        {{# showSystemStopped}}
+            <div class="mo_alert_wrapper mo_alert_danger" style="margin-bottom:0px;">
+                <div class="d-flex align-items-center justify-content-between">
+                    <p>
+                        <span>
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </span>
+                        <span class="mo_alert_text"><translatable>This audience has been automatically stopped for the following reason:</translatable> {{{system_stop_reason}}}</span>
+                    </p>
+                    <a 
+                        class="mo_glow_btn mo_glow_secondary_strong"
+                        id="reviewPerformanceBtn"
+                        href="{{page.base_folder}}/?page=project-new&step=results-new&project_id={{project_id}}&project={{surveyId}}#{{id}}"
+                    ><i class="fa-solid fa-square-poll-horizontal"></i> Review Performance</a>
+                </div>
+            </div>
+        {{/ showSystemStopped}}
+        {{# showStatusTemporarypausedMsg}}
+        <div class="mo_alert_wrapper mo_alert_danger" style="margin-bottom:0px;">
+            <div class="d-flex align-items-center justify-content-between">
+                <p>
+                    <span>
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                    </span>
+                    <span class="mo_alert_text"><translatable>Traffic is currently suspended to evaluate sample performance. It will resume at</translatable> {{statusTemporarypaused_reason_end_date}}</span>
+                </p>
+            </div>
+        </div>
+        {{/ showStatusTemporarypausedMsg}}
+        {{> project-audience-details-custom-screener-msg}}
+    </div>
+    {{/ audience }}
+    {{# audience_questions }}
+    {{> audience-questions }}
+    {{/ audience_questions }}
+</div>

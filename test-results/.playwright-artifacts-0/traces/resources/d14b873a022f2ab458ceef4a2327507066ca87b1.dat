@@ -1,0 +1,19 @@
+<div class="dashboard_single_item dashboard_single_item3">
+    <div class="dashboard_single_item_header">
+        <span class="survey_tooltip survey_tooltip--minus expand_item" style="display: none;">
+            <i class="fa fa-square-minus"></i>
+        </span>
+        <span class="survey_tooltip survey_tooltip--plus collapse_item">
+            <i class="fa fa-square-plus"></i>
+        </span>
+
+        <p class="dsi_count" id="{{id_count}}">0</p>
+        <div class="text_link">
+            <i class="category_icon {{icon}} text_link"></i>
+            <h6 class="text_link d-inline" style="margin-left:5px">{{{text}}}</h6>
+        </div>
+    </div>
+
+    <div class="dashboard_single_item_content_wrapper" id="{{id_wrapper}}" style="display: none;">
+    </div>
+</div>

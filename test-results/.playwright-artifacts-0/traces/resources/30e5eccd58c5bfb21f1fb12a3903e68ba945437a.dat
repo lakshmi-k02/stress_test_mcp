@@ -1,0 +1,24 @@
+<div>
+    {{#is_editable}}
+    <div class="addElimination_header">
+        <div class="addElimination_header_left">
+            <div class="search_component">
+                <span class="fa fa-search"></span>
+                <input translatable-attribute="placeholder" placeholder="Search" id="eliminations-search"/>
+            </div>
+        </div>
+
+        <div class="addElimination_header_right d-none">
+            <p class="pill_components">
+                <span id="selected-eliminations">0</span> <translatable>Audience(s) Selected</translatable>
+            </p>
+        </div>
+    </div>
+    {{/is_editable}}
+
+    <div class="addElimination_accordion_wrapper" style="max-height: 500px; overflow-y: auto;">
+    {{#projects}}
+    {{> elimination-project }}
+    {{/projects}}
+    </div>
+</div>

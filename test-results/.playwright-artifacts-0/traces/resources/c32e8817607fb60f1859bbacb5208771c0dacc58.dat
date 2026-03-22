@@ -1,0 +1,252 @@
+<div class="recontacts_main_wrapper">
+    <div class="" id="scheduling_header_wrapper">
+        <div class="scheduling_item_container">
+            <div class="recontacts_main_header">
+                <p class="topic_title">
+                    <span><i class="fa-light fa-calendar-days"></i></span>
+                    <translatable>Project Deadline</translatable>
+                </p>
+                <div class="recontacts_pill_area" role="button" data-type="deliverydate">
+                    <p class="pill_components" id="pill_components_deliverydate" style="display: none;">
+                        <translatable>ENABLED</translatable>
+                    </p>
+                    <span>
+                        <i class="fa-light fa-square" id="deliverydate-un-checked"></i>
+                        <i class="fa-solid fa-square-check" id="deliverydate-checked" style="display: none;"></i>
+                    </span>
+                </div>
+            </div>
+            <p class="recontacts_header_text pb-2">
+                <translatable>Set your own deadline to track if the project will finish on time.</translatable>
+            </p>
+            <div class="recontacts_tab deliverydate_input_container mt-2 mb-3" id="deliverydate-input-container" style="display:none"> 
+                <div class="audience_input_blk">
+                    <translatable>Delivery Date</translatable>
+                    <input type="datetime-local" id="deliverydate-input"/>
+                </div>
+            </div>
+        </div>
+        <div class="scheduling_item_container mt-2">
+            <div class="recontacts_main_header">
+                <p class="topic_title">
+                    <span><i class="fa-light fa-circle-quarter-stroke"></i></span>
+                    <translatable>Soft Launch</translatable>
+                </p>
+                <div class="recontacts_pill_area" role="button" data-type="softlaunch">
+                    <p class="pill_components" id="pill_components_softlaunch" style="display: none;">
+                        <translatable>ENABLED</translatable>
+                    </p>
+                    <span>
+                        <i class="fa-light fa-square" id="softlaunch-un-checked"></i>
+                        <i class="fa-solid fa-square-check" id="softlaunch-checked" style="display: none;"></i>
+                    </span>
+                </div>
+            </div>
+            <p class="recontacts_header_text pb-2">
+                <translatable>Limit how many people can enter your survey at the start, based on clicks or completes.</translatable>
+            </p>
+            <div class="recontacts_tab softlaunch_input_container mt-2 mb-3" id="softlaunch-input-container" style="display:none"> 
+                <div class="d-flex justify-content-between">
+
+                    <div class="col-auto">
+                        <h6 class="mo_fs_12 mo_text_2 mo-fw-400 mb-1"><translatable>Number of Responses</translatable></h6>
+
+                        <div class="audience_input_blk">
+                            <input id="soft-launch-number" type="number" min="1" class="ai_2" placeholder="0" />
+
+                        </div>
+                    </div>
+                    <div class="pate_divider"></div>
+                    <div class="col-auto">
+                        <h6 class="mo_fs_12 mo_text_2 mo-fw-400 mb-1"><translatable>Based on</translatable></h6>
+                        <div class="audience_input_blk">
+                            <div class="select_area select_area_2" style="width: auto;">
+                                <select id="soft-launch-type" data-placeholder="Select..." style="height: 42px;">
+                                    <!--<option value="not_active" translatable-option>Not Active</option>-->
+                                    <option value="completes" translatable-option>Completes</option>
+                                    <option value="click" translatable-option>Click</option>
+                                </select>
+                                <span>
+                                    <i class="fa-light fa-chevron-down"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                {{! <div class="audience_input_blk">
+                    <translatable>Number of Responses</translatable>
+                    <input id="soft-launch-number" type="number" min="1" class="ai_2" placeholder="0" />
+                    <translatable>Based on</translatable>
+                    <select id="soft-launch-type" class="chosen-select select_active" data-placeholder="Select...">
+                        <option value="not_active" translatable-option>Not Active</option>
+                        <option value="completes" translatable-option>Completes></option>
+                        <option value="click" translatable-option>Click</option>
+                    </select>
+                </div> }}
+            </div>
+        </div>
+        <div class="scheduling_item_container mt-2">
+            <div class="recontacts_main_header">
+                <p class="topic_title">
+                    <span><i class="fa-light fa-calendar-lines-pen"></i></span>
+                    <translatable>Start/Stop Time</translatable>
+                </p>
+                <div class="recontacts_pill_area" role="button" data-type="activationdate">
+                    <p class="pill_components" id="pill_components_activationdate" style="display: none;">
+                        <translatable>ENABLED</translatable>
+                    </p>
+                    <span>
+                        <i class="fa-light fa-square" id="activationdate-un-checked"></i>
+                        <i class="fa-solid fa-square-check" id="activationdate-checked" style="display: none;"></i>
+                    </span>
+                </div>
+            </div>
+            <p class="recontacts_header_text pb-2" id="startStopScheduleDescription">
+                <translatable>Choose when this audience should start or stop. You’ll still need to launch it manually.</translatable>
+            </p>
+            <div id="activationdate-input-container" class="activationdate_input_container" style="display:none">
+                <div class="recontacts_tab mt-2 mb-3"> 
+                    <div class="audience_input_blk custom_check_enable_style">
+                        <span>
+                            <i class="fa-light fa-square" id="activationdate-input-un-checked"></i>
+                            <i class="fa-solid fa-square-check" id="activationdate-input-checked" style="display: none;"></i>
+                        </span>
+                        <translatable>Auto Start</translatable>
+                        <input type="datetime-local" id="activationdate-input"/>
+                    </div>
+                    <div class="mo_alert_wrapper mo_alert_warning mt-2" id="startStopScheduleWarning" style="display:none;">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <p>
+                                <span>
+                                    <i class="fa-solid fa-triangle-exclamation"></i>
+                                </span>
+                                <span class="mo_alert_text"><translatable>Please launch the audience manually to confirm pricing. We'll pause it after and resume as scheduled.</translatable></span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="recontacts_tab mt-2 mb-3"> 
+                    <div class="audience_input_blk custom_check_enable_style mt-2">
+                        <span>
+                            <i class="fa-light fa-square" id="autostop-input-un-checked"></i>
+                            <i class="fa-solid fa-square-check" id="autostop-input-checked" style="display: none;"></i>
+                        </span>
+                        <translatable>Auto Stop</translatable>
+                        <input type="datetime-local" id="autostop-input"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scheduling_item_container mt-2">
+            <div class="recontacts_main_header">
+                <p class="topic_title">
+                    <span><i class="fa-light fa-address-book"></i></span>
+                    <translatable>Response Limits</translatable>
+                </p>
+                <div class="recontacts_pill_area" role="button" data-type="scheduling">
+                    <p class="pill_components" id="pill_components_scheduling" style="display: none;">
+                        <translatable>ENABLED</translatable>
+                    </p>
+                    <span>
+                        <i class="fa-light fa-square" id="scheduling-un-checked"></i>
+                        <i class="fa-solid fa-square-check" id="scheduling-checked" style="display: none;"></i>
+                    </span>
+                </div>
+            </div>
+            <p class="recontacts_header_text pb-2">
+                <translatable>Control how many responses you collect per hour, day, week, or custom timeframe.</translatable>
+            </p>
+            <div class="recontacts_tab pacing_schedule_input_container mt-0" id="pacing-schedule-input-container" style="display:none">
+                <div id="time-interval-settings">
+                    <div class="d-flex align-items-center audience_section_title mb-0">
+                        <h5 class="mo_slider_sub_title me-2"><translatable>Interval Setup</translatable></h5>
+                        <span class="nav__line"></span>
+                    </div>
+                    <div class="mb-2">
+                        <span class="mo_slider_sub_title_description"><translatable>Define the interval duration, and number of completes for each interval. The first interval will activate when the audience is launched.</translatable></span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <!--
+                        <div class="col-auto" style="display:none">
+                            <h6 class="audience_setting_title">
+                                <translatable>Start Date</translatable>
+                            </h6>
+                            <div class="audience_input_blk">
+                                <input type="datetime-local" id="schedule-start-time"/>
+                            </div>
+                        </div>
+                        <div class="pate_divider"></div>
+                        -->    
+                        <div class="col-auto">
+                            <h6 class="mo_fs_12 mo_text_2 mo-fw-400 mb-1">
+                                <translatable>Interval</translatable>
+                            </h6>
+                            <div class="audience_input_blk">
+                                <input id="duration" type="number" placeholder="0" class="ai_2 placeholder_hide"/>
+                                <div class="select_area select_area_2" style="width:95px;">
+                                    <select id="duration-type" style="height:36px;">
+                                        <option value="hour" translatable-option>Hours</option>
+                                        <option value="day" translatable-option>Days</option>
+                                    </select>
+                                    <span>
+                                        <i class="fa-light fa-chevron-down"></i>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pate_divider"></div>
+                        <div class="col-auto">
+                            <h6 class="mo_fs_12 mo_text_2 mo-fw-400 mb-1">
+                                <translatable>Request</translatable>
+                            </h6>
+
+                            <div class="audience_input_blk">
+                                <input id="request-completes-count" type="number" placeholder="0" class="ai_2 placeholder_hide" />
+                                <span class="mo_fs_12 mo_text_2 mo-fw-400"><translatable>completes</translatable></span>
+                            </div>
+                        </div>
+                        <!--Note: “Stop At” has been removed from ui, and that number will always be the requested completes-->
+                        <div class="col-auto" style="display:none">
+                            <h6 class="mo_fs_12 mo_text_2 mo-fw-400">
+                                4. <translatable>Stop At</translatable>
+                            </h6>
+
+                            <div class="audience_input_blk">
+                                <input id="stop-completes-count" type="number" placeholder="0" class="ai_2 placeholder_hide" />
+                                <span class="auib_text"><translatable>completes</translatable></span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="mt-2 mo_glow_btn mo_glow_secondary" id="btn-edit-audience-build-pacing-schedule">
+                        <i class="fa-light fa-calendar-days"></i> <translatable>Build Schedule</translatable>
+                    </button>
+                </div>
+            </div>
+            <div class="container">
+                <p class="alert_message" role="alert" id="audience-edit-scheduling-error" style="display:none"></p>
+            </div>
+            <div id="generated-pacing-schedule-container" class="recontacts_tab" style="display:none;" >
+                <div class="d-flex align-items-center audience_section_title mb-0">
+                    <h5 class="mo_slider_sub_title me-2"><translatable>Interval Tracker</translatable></h5>
+                    <span class="nav__line"></span>
+                </div>
+                <div class="mb-2">
+                    <span class="mo_slider_sub_title_description"><translatable>Track scheduled intervals, their start times, completes, and statuses.</translatable></span>
+                </div>
+                <div id="pacing-schedule-table-container" class="progressAudience_tab_wrapper pt-1">
+                </div>
+                <button id="btn-delete-pacing-schedule" class="mt-2 mo_glow_btn mo_glow_danger">
+                    <i class="fa-light fa-ban"></i> <translatable>Delete Schedule</translatable>
+                </button>
+                <button id="btn-request-next-interval" style="display:none" class="mt-2 mo_glow_btn mo_glow_secondary">
+                    <i class="fa-light fa-arrow-right"></i> <translatable>Request next interval</translatable>
+                </button>
+            </div>
+        </div>
+
+        
+    </div>
+</div>

@@ -1,0 +1,67 @@
+<div class="mo_answer_module_list mb-0 answer_module_list interlock_item_wrapper"  role="button" data-interlock-id="{{id}}" id="interlockWrapper{{id}}">
+  <div style="{{#is_quota_disabled}} display:none {{/is_quota_disabled}}" data-quota-id="{{id}}" name="target-enabled-label">
+  <!--
+    <i class="fas fa-eye" style="color: green; font-weight: bold;">
+        <div class="audience_hover_pill_area" style="display: none;">
+            <p class="pill_body_text">
+                <translatable>Changes made to your audience. Time for a fresh feasibility check!</translatable>
+            </p>
+        </div>
+    </i>
+  -->
+  </div>
+  <div style="{{^is_quota_disabled}} display: none; {{/is_quota_disabled}}" data-quota-id="{{id}}" name="target-disabled-label">
+    <i class="fa-solid fa-eye-slash mo_text_danger status_survey_group_exists position-relative mo_text_sm">
+       <div class="audience_hover_pill_area" style="display: none;">
+            <p class="pill_body_text">
+                <translatable>Quota is Disabled!</translatable>
+            </p>
+        </div>
+    </i>
+  </div>
+  <div class="answer_module_list_blk age_answer_module_list_blk w-100">
+    <div class="quotas_answer_blk w-100">
+      <ul class="all_answer_blk me-2" id="interlocked-quotas-selected-answers">
+        {{^ answers}}
+          <a role="button" class="text_primary_blue fw_700 add_targetting_btn"><translatable>Add Targeting</translatable></a>
+        {{/ answers}}
+        {{# answers}}
+          {{> interlock-quota-fields-answer-item}}
+        {{/ answers}}
+      </ul>
+      <div class="quotas_percentage_blk">
+        <div class="feasibility_wrapper">
+          <div class="netRap_single pe-2">
+            <i class="fa-solid fa-user 
+                {{# is_feasible}}
+                    progress_success 
+                {{/ is_feasible}}
+                {{^ is_feasible}}
+                    fa-user-error 
+                {{/ is_feasible}}
+                feasibleIcon"></i>
+            <span style="min-width:50px" id="feasibleMax{{id}}">
+              {{# feasible_max}}
+                {{feasible_max}}
+                {{/ feasible_max}}
+                {{^ feasible_max}} 0 {{/ feasible_max}}
+            </span>
+          </div>
+        </div>
+        <input type="hidden" class=" quotaName" value="{{quota_name}}" style="width:55%;" />
+        <div class="inter_lock_quota_inputs">
+          <input type="number" name="amount_percent" value="{{amount_percent}}" class="quotaPercentage quotaValues mo_dark_input_bg" data-field="percentage" data-interlock-id="{{id}}" />
+          <span>%</span>
+        </div>
+        <div class="inter_lock_quota_inputs">
+          <input type="number" min="1" style="width:75px;" name="amount_completes" value="{{amount_completes}}" class="quotaCompletes quotaValues mo_dark_input_bg" data-field="completes" data-interlock-id="{{id}}" />
+          <span>#</span>
+        </div>
+        <div class="survey_tooltip_blk" name="quota-menu">
+            {{> menu-interlocked-quotas }}
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>

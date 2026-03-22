@@ -1,0 +1,181 @@
+{
+  "config": {
+    "configFile": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/playwright.config.ts",
+    "rootDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 600000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reporters/businessReporter.ts",
+        {
+          "outputFolder": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/business/2026-03-22T13-53-55-605Z"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/html/2026-03-22T13-53-55-605Z",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/results/2026-03-22T13-53-55-605Z.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "edit-existing-survey-question.spec.ts",
+      "file": "edit-existing-survey-question.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Edit existing survey question flow",
+          "file": "edit-existing-survey-question.spec.ts",
+          "line": 146,
+          "column": 6,
+          "specs": [
+            {
+              "title": "opens an existing survey and appends configured questions",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1800000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 90433,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[href*=\"project_id\"]').filter({ hasText: /March 22 custom_survey/i }).first()\nExpected: visible\nReceived: hidden\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[href*=\"project_id\"]').filter({ hasText: /March 22 custom_survey/i }).first()\u001b[22m\n\u001b[2m    42 × locator resolved to <a class=\"text-ellipsis\" href=\"?page=project-new&step=setup&project_id=468729\">March 22 custom_survey</a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\u001b[2m    - waiting for\" https://next.makeopinion.com/?page=project-new&step=setup&project_id=468729\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://next.makeopinion.com/?page=project-new&step=setup&project_id=468729\"\u001b[22m\n\u001b[2m    10 × locator resolved to <a class=\"text-ellipsis\" href=\"?page=project-new&step=setup&project_id=468729\">March 22 custom_survey</a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[href*=\"project_id\"]').filter({ hasText: /March 22 custom_survey/i }).first()\nExpected: visible\nReceived: hidden\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[href*=\"project_id\"]').filter({ hasText: /March 22 custom_survey/i }).first()\u001b[22m\n\u001b[2m    42 × locator resolved to <a class=\"text-ellipsis\" href=\"?page=project-new&step=setup&project_id=468729\">March 22 custom_survey</a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\u001b[2m    - waiting for\" https://next.makeopinion.com/?page=project-new&step=setup&project_id=468729\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://next.makeopinion.com/?page=project-new&step=setup&project_id=468729\"\u001b[22m\n\u001b[2m    10 × locator resolved to <a class=\"text-ellipsis\" href=\"?page=project-new&step=setup&project_id=468729\">March 22 custom_survey</a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at DashboardPage.clickWhenReady (/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/pages/dashboard.page.ts:62:27)\n    at DashboardPage.openExistingSurveyByName (/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/pages/dashboard.page.ts:136:16)\n    at /Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests/edit-existing-survey-question.spec.ts:161:5",
+                        "location": {
+                          "file": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/pages/dashboard.page.ts",
+                          "column": 27,
+                          "line": 62
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m../pages/dashboard.page.ts:62\n\n\u001b[0m \u001b[90m 60 |\u001b[39m\n \u001b[90m 61 |\u001b[39m   \u001b[36mprivate\u001b[39m \u001b[36masync\u001b[39m clickWhenReady(locator\u001b[33m:\u001b[39m \u001b[33mLocator\u001b[39m\u001b[33m,\u001b[39m timeout \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mreadyTimeoutMs)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 62 |\u001b[39m     \u001b[36mawait\u001b[39m expect(locator)\u001b[33m.\u001b[39mtoBeVisible({ timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 63 |\u001b[39m     \u001b[36mawait\u001b[39m expect(locator)\u001b[33m.\u001b[39mtoBeEnabled({ timeout })\u001b[33m;\u001b[39m\n \u001b[90m 64 |\u001b[39m     \u001b[36mawait\u001b[39m locator\u001b[33m.\u001b[39mscrollIntoViewIfNeeded()\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForTimeout(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mactionDelayMs)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/pages/dashboard.page.ts",
+                            "column": 27,
+                            "line": 62
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[href*=\"project_id\"]').filter({ hasText: /March 22 custom_survey/i }).first()\nExpected: visible\nReceived: hidden\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[href*=\"project_id\"]').filter({ hasText: /March 22 custom_survey/i }).first()\u001b[22m\n\u001b[2m    42 × locator resolved to <a class=\"text-ellipsis\" href=\"?page=project-new&step=setup&project_id=468729\">March 22 custom_survey</a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\u001b[2m    - waiting for\" https://next.makeopinion.com/?page=project-new&step=setup&project_id=468729\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://next.makeopinion.com/?page=project-new&step=setup&project_id=468729\"\u001b[22m\n\u001b[2m    10 × locator resolved to <a class=\"text-ellipsis\" href=\"?page=project-new&step=setup&project_id=468729\">March 22 custom_survey</a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/dashboard.page.ts:62\n\n\u001b[0m \u001b[90m 60 |\u001b[39m\n \u001b[90m 61 |\u001b[39m   \u001b[36mprivate\u001b[39m \u001b[36masync\u001b[39m clickWhenReady(locator\u001b[33m:\u001b[39m \u001b[33mLocator\u001b[39m\u001b[33m,\u001b[39m timeout \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mreadyTimeoutMs)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 62 |\u001b[39m     \u001b[36mawait\u001b[39m expect(locator)\u001b[33m.\u001b[39mtoBeVisible({ timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 63 |\u001b[39m     \u001b[36mawait\u001b[39m expect(locator)\u001b[33m.\u001b[39mtoBeEnabled({ timeout })\u001b[33m;\u001b[39m\n \u001b[90m 64 |\u001b[39m     \u001b[36mawait\u001b[39m locator\u001b[33m.\u001b[39mscrollIntoViewIfNeeded()\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForTimeout(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mactionDelayMs)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at DashboardPage.clickWhenReady (/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/pages/dashboard.page.ts:62:27)\u001b[22m\n\u001b[2m    at DashboardPage.openExistingSurveyByName (/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/pages/dashboard.page.ts:136:16)\u001b[22m\n\u001b[2m    at /Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests/edit-existing-survey-question.spec.ts:161:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-22T13:54:00.454Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/test-results/edit-existing-survey-quest-57880-ppends-configured-questions-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/test-results/edit-existing-survey-quest-57880-ppends-configured-questions-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/test-results/edit-existing-survey-quest-57880-ppends-configured-questions-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/test-results/edit-existing-survey-quest-57880-ppends-configured-questions-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/pages/dashboard.page.ts",
+                        "column": 27,
+                        "line": 62
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0397acd8f160cb089b67-9d2dbe42c569f14f2096",
+              "file": "edit-existing-survey-question.spec.ts",
+              "line": 152,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-03-22T13:53:55.640Z",
+    "duration": 106779.762,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

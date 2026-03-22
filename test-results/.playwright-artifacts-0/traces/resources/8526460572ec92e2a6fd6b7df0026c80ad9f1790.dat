@@ -1,0 +1,235 @@
+<div class="designerOverview_header_area">
+    <div class="">
+        <div class="designerOverview_header_wrapper d-flex">
+            <div class="designerOverview_header_left_blk col">
+                <p class="mo_fs_22 mo-fw-400 mo_title_letter_spacing" id="project-name" title="{{name}}">{{name}}</p>
+            </div>
+
+            <div class="designerOverview_header_right_blk align-items-center">
+                {{# is_audience_stopped}}
+                    <div class="warning_alert_wrapper blue" role="button" data-audience-id="{{first_audience_stopped.id}}" id="softLaunchStoppedAudienceNotification">
+                        <i class="fa-light fa-bell"></i>
+                        <span>{{is_audience_stopped}}</span>
+                        <div class="audience_hover_pill_area" style="display: none;">
+                            <p class="pill_body_text">
+                                {{# audiences_stopped_due_to_softlaunch}} 
+                                Audience [{{name}}] Soft Launch completed. Please pause, remove soft launch and set the Audience to active.<br />
+                                {{/ audiences_stopped_due_to_softlaunch}}
+                            </p>
+                        </div>
+                    </div>
+                {{/ is_audience_stopped}}
+                {{# not_feasible_audiences_count}}
+                    <div class="warning_alert_wrapper">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                        <span>{{not_feasible_audiences_count}}</span>
+                        <div class="audience_hover_pill_area" style="display: none;">
+                            <p class="pill_body_text">
+                                <b>{{not_feasible_audiences_count}}</b> audiences have feasibility issues.
+                            </p>
+                        </div>
+                    </div>
+                {{/ not_feasible_audiences_count}}
+                {{# external_error_exists}}
+                    <div class="error_alert_wrapper">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                        <span>{{missing_internal_links_count}}</span>
+                        <div class="audience_hover_pill_area" style="display: none;">
+                            <p class="pill_body_text">
+                                <b>{{missing_internal_links_count}}</b> audiences do not have an external survey redirect link set.
+                            </p>
+                        </div>
+                    </div>
+                {{/ external_error_exists}}
+                {{# internal_error_exists}}
+                    <div class="error_alert_wrapper">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                        {{# question_level_error_exists}}
+                            <span>{{error_questions_count}}</span>
+                            <div class="audience_hover_pill_area" style="display: none;">
+                                <p class="pill_body_text">
+                                    <b>{{error_questions_count}}</b> questions have errors, please review your survey.
+                                </p>
+                            </div>
+                        {{/ question_level_error_exists}}
+                        {{^ question_level_error_exists}}
+                            <div class="audience_hover_pill_area" style="display: none;">
+                                <p class="pill_body_text">
+                                    Survey has errors, please review your survey.
+                                </p>
+                            </div>
+                        {{/ question_level_error_exists}}
+                    </div>
+                {{/ internal_error_exists}}
+                {{# show_team_info}}
+                    <div class="team_info_wrapper" style="display:none;" id="teamInfoWrapper">
+                        <i class="fa-light fa-person-dots-from-line"></i>
+                        <div class="audience_hover_pill_area" style="display: none;">
+                            <p class="pill_body_text" id="teamInfoText">
+                                
+                            </p>
+                        </div>
+                    </div>
+                {{/ show_team_info}}
+                <p class="mo_nav_btn_1 mo_fs_16 mo_btn_text_2" role="button" id="menu-public-access-links"
+                                class="open_edit_project_offcanvas offcanvas_open" 
+                                data-url="{{page.base_folder}}/templates/tpls/project-public-access-links.mustache"
+                                data-arguments="{'projectId': '{{id}}'}">
+                                <i class="fa-solid fa-share-nodes"></i>
+                    <translatable>Share</translatable>
+                </p>
+                <div class="mo_vertical_divider" style="height: 30px;"></div>
+                <div class="createQuestion_nav mt-0 border-0" style="margin-left:12px;">
+                    <ul id="projectTab">
+                        <li class="project_header_nav">
+                            <a href="{{page.base_folder}}/?page=project-new&step=audience-new&project_id={{id}}" id="designerTab"
+                                class="{{# design_selected }}active{{/ design_selected}} designerResultNav" ><p><translatable>Design</translatable> </p>
+                            </a>
+                        </li>
+                        {{#show_advanced_feasibility_tab}}
+                        <li class="project_header_nav">
+                            <a href="{{page.base_folder}}/?page=project-new&step=feasibility-new&project_id={{id}}" id="feasibilityTab"
+                                class="{{# feasibility_selected }}active{{/ feasibility_selected}} designerResultNav" >
+                                    <p class="d-flex">
+                                        <translatable>Feasibility</translatable>
+                                    </p>
+                                </p>
+                            </a>
+                        </li>
+                        {{/show_advanced_feasibility_tab}}
+                        <li class="project_header_nav">
+                            <a href="{{page.base_folder}}/?page=project-new&step=results-new&project_id={{id}}&project={{survey_id}}" id="resultsTab" 
+                                class="{{# results_selected }}active{{/ results_selected}} designerResultNav"><p><translatable>Results</translatable></p>
+                            </a>
+                        </li>
+                        <li class="project_header_nav" style="display:none;">
+                            <a href="{{page.base_folder}}/?page=project-new&step=closing&project_id={{id}}" id="closingTab"
+                                class="{{# closing_selected }}active{{/ closing_selected}} designerResultNav" ><p><translatable>Closing</translatable> </p>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="survey_Dots_event project_menu">
+                    <p class="tooltip-dropdown-trigger" role="button">
+                        <span><i class="fa-light fa-ellipsis-vertical" style="width:10px;"></i></span>
+                    </p>
+                    <ul data-tooltip-dropdown style="display:none" class="audience_menu_items mo_mui_menu">
+                        <li class="toTriggerATagFromLi" role="button">
+                            <a role="button"
+                                id="edit-project"
+                                class="open_edit_project_offcanvas offcanvas_open" 
+                                data-url="{{page.base_folder}}/templates/tpls/project-create.mustache"
+                                data-arguments="{'projectId': '{{id}}'}">
+                                <span class="menu_icon_wrapper">
+                                    <i class="fa-solid fa-pen-to-square"></i>
+                                </span>
+                                <span class="link_text"><translatable>Project Details</translatable></span>
+                            </a>
+                        </li>
+                        <li role="button"
+                            id="mass-updates"
+                                class="open_edit_project_offcanvas offcanvas_open" 
+                                data-url="{{page.base_folder}}/templates/tpls/mass-updates.mustache"
+                                data-arguments="{'projectId': '{{id}}'}">
+                            <a role="button"
+                                >
+                                <span class="menu_icon_wrapper">
+                                    <i class="fa-solid fa-rectangle-history-circle-plus"></i>
+                                </span>
+                                <span class="link_text"><translatable>Bulk Updates</translatable></span>
+                            </a>
+                        </li>
+                        <!-- Previously, is_project_feasibility_allowed was used to control the hide/show condition. -->
+                        <li style="display:none" class="toTriggerATagFromLi" role="button">
+                            <a role="button"
+                                id="btn-show-project-feasibility"
+                                class="open_edit_project_offcanvas offcanvas_open" 
+                                data-url="{{page.base_folder}}/templates/tpls/project-feasibility.mustache"
+                                data-arguments="{'projectId': '{{id}}'}">
+                                <span class="menu_icon_wrapper">
+                                    <i class="fa-solid fa-pen-to-square"></i>
+                                </span>
+                                <span class="link_text"><translatable>Project Feasibility</translatable></span>
+                            </a>
+                        </li>
+                        {{# is_tracker_feasibility_project}}
+                        <li role="button"
+                            data-project-id="{{id}}"
+                            class="trackerFeasibilityBtn">
+                            <a>
+                                <span class="menu_icon_wrapper">
+                                    <i class="fa-light fa-list-check"></i>
+                                </span>
+                                <span class="link_text"><translatable>Tracker Feasibility</translatable></span>
+                            </a>
+                        </li>
+                        {{/ is_tracker_feasibility_project}}
+                        <div class="nav__line"></div>
+                        <li class="toTriggerATagFromLi" role="button">
+                            <a role="button"
+                                id="project-updates-comments"
+                                class="open_edit_project_offcanvas offcanvas_open" 
+                                data-url="{{page.base_folder}}/templates/tpls/project-updates-comments.mustache"
+                                data-arguments="{'projectId': '{{id}}'}">
+                                <span class="menu_icon_wrapper">
+                                    <i class="fa-solid fa-comments"></i>
+                                </span>
+                                <span class="link_text"><translatable>Updates / Comments</translatable></span> 
+                            </a>
+                        </li>
+                        <div class="nav__line"></div>
+                         <li class="btnDuplicateProject" data-project-id="{{id}}" role="button">
+                            <a role="button">
+                                <span class="menu_icon_wrapper">
+                                    <i class="fa-light fa-copy"></i>
+                                </span>
+                                <span class="link_text"><translatable>Duplicate Project</translatable></span>
+                            </a>
+                        </li>
+                        <div class="nav__line"></div>
+                        <li class="" role="button"
+                        id="archiveProject"
+                                data-is-archive="{{is_project_archived}}"
+                                data-project-id="{{id}}">
+                            <a role="button"
+                                >
+                                <span class="menu_icon_wrapper">
+                                    <i class="fa-solid fa-file-zipper" style="color: #d92653;"></i>
+                                </span>
+                                <span class="link_text">{{#is_project_archived}} Un-{{/is_project_archived}}<translatable>Archive project</translatable></span>
+                            </a>
+                        </li>
+                        {{^ external_project}}
+                        <li class="" role="button"
+                        id="enableSurveyTemplate"
+                                data-is-survey-template="{{is_internal_survey_template_enabled}}"
+                                data-project-id="{{id}}">
+                            <a role="button"
+                                >
+                                <span class="menu_icon_wrapper">
+                                    <i class="fa-solid fa-cards-blank"></i>
+                                </span>
+                                <span class="link_text">{{^ is_internal_survey_template_enabled}}Enable {{/is_internal_survey_template_enabled}}{{# is_internal_survey_template_enabled}}Disable {{/is_internal_survey_template_enabled}}<translatable>Survey Template</translatable></span>
+                            </a>
+                        </li>
+                        {{/ external_project}}
+                        {{#is_delete_project_allowed}}
+                        <li class="" role="button">
+                            <a role="button"
+                                id="menu-delete-project"
+                                class="open_edit_project_offcanvas offcanvas_open" 
+                                data-url="index.php"
+                                data-project-id="{{id}}">
+                                <span class="menu_icon_wrapper">
+                                    <i class="fa-solid fa-trash-can" style="color: #d92653;"></i>
+                                </span>
+                                <span class="link_text"><translatable>Delete project</translatable></span>
+                            </a>
+                        </li>
+                        {{/is_delete_project_allowed}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

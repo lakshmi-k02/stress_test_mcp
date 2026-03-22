@@ -1,0 +1,39 @@
+<div class="answerPopulation_statistic_wrapper mt-3">
+	<div class="answerPopulation_statistic_header">
+		<span class="apsh_1">
+			<p class="mo_question_type_icon_wrapper">{{question_key}}</p>
+		</span>
+		{{^ answer_filter_not_matching_all}}
+		<h4 class="apsh_2"><translatable>Requested</translatable></h4>
+		<h4 class="apsh_2"><translatable>Achieved</translatable></h4>
+		<h4 class="apsh_3"><translatable>Available</translatable></h4>
+		{{/ answer_filter_not_matching_all}}
+	</div>
+	<ul style="height:auto;">
+		{{#answers}}
+			{{#selected}}
+				{{^ answer_filter_not_matching}}
+					<li class="feasible_stats_li position-relative" style="margin-bottom:12px;">
+						<ul class="all_answer_blk apsh_title">
+							<li class="mo_survey_overview_answer_wrapper px-3 py-1 d-flex gap-2 answer_single_child">
+								<div class="mo_answer_blue_bg position-relative active {{#is_quota_achieved}} quota_achieved {{/is_quota_achieved}} gap-0">
+									<div class="answer_click_blk">
+										<span class="check_answer">
+										</span>
+									</div>
+									<span class="optional_answer">
+										{{answer_text}}
+									</span>
+								</div>
+							</li>
+						</ul>
+						<p class="apsh_summary">{{requested_completes}}</p>
+						<p class="apsh_summary">{{count_completes}}</p>
+						<p class="apsh_summary"><i class="fa-duotone fa-people-group {{#is_feasible}} progress_success {{/is_feasible}} {{^is_feasible}} progress_warning {{/is_feasible}}"></i>{{feasible_max_calc}}</p>
+						<div class="given_answer_progress" style="width:{{quota_progress_percentage}}%"></div>
+					</li>
+				{{/ answer_filter_not_matching}}
+			{{/selected}}
+		{{/answers}}
+	</ul>
+</div>

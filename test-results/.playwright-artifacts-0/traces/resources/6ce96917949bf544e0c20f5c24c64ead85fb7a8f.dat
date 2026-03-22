@@ -1,0 +1,109 @@
+<li class="survey_parent_li" {{^has_answers}} data-no-answers{{/has_answers}} data-question-category="{{question_category}}" data-question-key="{{question_key}}" data-question-id="{{#question_id}}{{question_id}}{{/question_id}}{{#id}}{{id}}{{/id}}"> 
+    <div class="survey__question_area">
+        <div class="survey_question__blk col-md-12">
+            {{#with_checkbox}}
+            <input class="questions-view-select-chk-box d-none" type="checkbox"{{^has_answers}} data-no-answers{{/has_answers}} />
+            {{/with_checkbox}}
+            {{#has_answers}}
+            <div class="accordion_click_blk">
+                <span class="survey_tooltip survey_tooltip--plus accordion_open"{{#show_answers}} style="display:none"{{/show_answers}}>
+                    <i class="fa-light fa-square-plus"></i>
+                </span>
+                <span class="survey_tooltip survey_tooltip--plus accordion_close"{{^show_answers}} style="display:none"{{/show_answers}}>
+                    <i class="fa-light fa-square-minus"></i>
+                </span>
+            </div>
+            {{/has_answers}}
+            {{^has_answers}}
+            <div class="accordion_click_blk" style="width:39px;height:32px"></div>
+            {{/has_answers}}
+            <div class="survey_pill_area mo_question_type_icon_wrapper align-items-center d-flex">
+                {{{question_icon}}}
+                <span class="mo_vertical_divider_2" style="height: 14px;"></span>
+                <div class="custom_pill__blk">
+                    <div class="pill_audience_event">
+                        <p class="question_type_pill {{^is_custom}}{{/is_custom}}{{#is_custom}}{{/is_custom}}">
+                            {{question_key}}
+                        </p>
+                        <div class="audience_hover_pill_area">
+                            <div class="pill_head">
+                                <h5>Standard Question</h5>
+                                <span class="nav__line"></span>
+                            </div>
+                            <p class="pill_body_text">
+                                Question Type:
+                                <span>{{question_type}}</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <h5 class="survey_question_text col mo_text_ellipsis px-2">{{question_text}}</h5>
+            <div class="d-flex justify-content-between manageScreenerQuestionToolbar">
+                <div class="d-flex w-100">
+                {{#show_search}}
+                    <input translatable-attribute="placeholder" 
+                    data-question-id="{{#question_id}}{{question_id}}{{/question_id}}{{#id}}{{id}}{{/id}}"
+                    placeholder="Search for..." class="answer-search-library show_hide_btn_wrapper w-100 mo_mr_12" {{#show_answers}} style="display:block"{{/show_answers}}{{^show_answers}} style="display:none"{{/show_answers}}>
+                {{/show_search}}
+                </div>
+                <div class="show_hide_btn_wrapper gap-1 d-flex mb-2 col-auto" {{#show_answers}} style="gap:4px; display:flex"{{/show_answers}}{{^show_answers}} style="display:none"{{/show_answers}}>
+                    {{# show_search}}
+                    <button class="selectFilteredBtn mo_nav_btn_1 editScreenerToolBtns position-relative" data-question-id="{{#question_id}}{{question_id}}{{/question_id}}{{#id}}{{id}}{{/id}}" data-type="selectFiltered" type="button">
+                        <i class="fa-light fa-filter-list"></i>
+                        <div class="audience_hover_pill_area text-nowrap mo_text_1 w-auto mo_right_0">
+                            Select Filtered
+                        </div>
+                    </button>
+                    <div class="mo_vertical_divider"></div>
+                    {{/ show_search}}
+                    <button class="selectUnselectAllBtn mo_nav_btn_1 editScreenerToolBtns position-relative" data-question-id="{{#question_id}}{{question_id}}{{/question_id}}{{#id}}{{id}}{{/id}}" data-type="selectAll" type="button">
+                        <i class="fa-light fa-square-check"></i>
+                        <div class="audience_hover_pill_area text-nowrap mo_text_1 w-auto mo_right_0" style="top: 41px">
+                            Select All
+                        </div>
+                    </button>
+                    <button class="selectUnselectAllBtn mo_nav_btn_1 editScreenerToolBtns position-relative" data-question-id="{{#question_id}}{{question_id}}{{/question_id}}{{#id}}{{id}}{{/id}}" data-type="unselectall" type="button">
+                        <i class="fa-light fa-square"></i>
+                        <div class="audience_hover_pill_area text-nowrap mo_text_1 w-auto mo_right_0" style="top: 41px">
+                            Unselect All
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    {{#has_answers}}
+    <div class="survey__answer_area survey_answer_padding w-100 mt-0"{{#show_answers}} style="display:block"{{/show_answers}}{{^show_answers}} style="display: none;"{{/show_answers}}>
+        <ul class="all_answer_blk">
+            {{#answers}}
+            <li class="mo_survey_overview_answer_wrapper px-3 py-1 d-flex gap-2 answer_single_child" data-question-id="{{question_id}}" data-question-key="{{question_key}}" data-answer-key="{{answer_key}}" data-answer-id="{{id}}">
+                <div class="{{#selected}} active{{/selected}} {{#is_quota_achieved}} active {{/is_quota_achieved}} checking_answer_audience">
+                    <div class="answer_click_blk invisible mo_height_0"{{#hide_checkbox}} style="display:none"{{/hide_checkbox}}>
+                        <span class="ban_answer">
+                            <i class="fa-light fa-ban"></i>
+                        </span>
+                        <span class="check_answer" style="display: none;">
+                            <i class="fa-solid fa-square-check"></i>
+                        </span>
+                    </div>
+                    {{#answer_text}}
+                        <span class="optional_answer">{{answer_text}}</span>
+                    {{/answer_text}}
+                    {{^answer_text}}
+                      {{# answer_text_locale}}
+                        <span class="optional_answer">{{answer_text_locale}}</span>
+                      {{/ answer_text_locale}}
+                      {{^ answer_text_locale}}
+                        <span class="optional_answer">{{answer_text_en}}</span>
+                      {{/ answer_text_locale}}
+                    {{/answer_text}}
+                </div>
+            </li>
+            {{/answers}}
+        </ul>
+    </div>
+    {{/has_answers}}
+</li>

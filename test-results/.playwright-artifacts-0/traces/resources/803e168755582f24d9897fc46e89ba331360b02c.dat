@@ -1,0 +1,13 @@
+<div class="paymentModal__info">
+	<div class="paymentModal__info_header">
+		<h5 class="topic_title">Billing Information</h5>
+		<button class="edit_bill_btn primary_btn paymentModal_edit_btn" id="btn-edit-billing-info">
+			<i class="fa-regular fa-pen-to-square"></i>
+			Edit
+		</button>
+	</div>
+	<div class="paymentModal__info_text">
+		<h5>{{company}}</h5>
+		<p>{{street_line1}} <br /> {{street_line2}}, {{country_code}} <br /> {{zip_code}}</p>
+	</div>
+</div>

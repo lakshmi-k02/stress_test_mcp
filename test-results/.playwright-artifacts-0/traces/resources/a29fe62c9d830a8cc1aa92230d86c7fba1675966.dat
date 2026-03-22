@@ -1,0 +1,10 @@
+<div class="d-flex justify-content-center align-items-center">
+    <dotlottie-player autoplay loop mode="normal" class="has-lottie-player"
+        src="{{page.base_folder}}/?page=api-get-loading-animation&id=client-selection"
+        style="width:400px">
+    </dotlottie-player>
+    <div class="surveyPrompt_loader_content">
+        <h4 id="loadingMainText" class="loadingMainText">{{loadingMainText}}</h4>
+        <p id="loadingSubText" class="mo_text_blue">{{loadingSubText}}</p>
+    </div>
+</div>

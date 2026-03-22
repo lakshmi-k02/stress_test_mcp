@@ -1,0 +1,53 @@
+<div class="audienceQuestion_html_file w-100">
+    <div class="container">
+        <div class="audienceQuestion_nav_area flex-row-reverse mb-4">
+            <div class="audienceQuestion_nav_right_blk">
+                <div class="aqh_buttons_area">
+                    <button class="aqh_expand_btn" type="button">
+                        <i class="fa-solid fa-square-plus"></i>
+                        <span>Expand All</span>
+                    </button>
+
+                    <button  class="aqh_collapse_btn" type="button">
+                        <i class="fa-solid fa-square-minus"></i>
+                        <span>Collapse All</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="audienceQuestion_main_area">
+        <div class="container">
+            <div class="audienceQuestion_main_wrapper">
+                <div class="audienceQuestion_filter_area d-flex flex-column" style="max-width:500px">
+                    <div class="d-flex flex-row justify-content-between align-items-center gap-2 mb-2">
+                        <div class="w-25">Quota Name</div>
+                        <input class="w-75" type="text" id="interlocked-quotas-quota-name" autocomplete="off" />
+                    </div>
+                    <div class="d-flex flex-row justify-content-between align-items-center gap-2 mb-2">
+                        <div class="w-25">Completes</div>
+                        <input class="w-75" type="number" min="0" placeholder="0" id="interlocked-quotas-completes" autocomplete="off" />
+                    </div>
+                    <div class="d-flex flex-row justify-content-between align-items-center gap-2 mb-2">
+                        <div class="w-25">Percent</div>
+                        <input class="w-75" type="number" min="0" placeholder="0.00" id="interlocked-quotas-percent" autocomplete="off" />
+                    </div>
+                    <div class="d-flex flex-column justify-content-between align-items-left gap-2 mb-2 py-3">
+                        <div>Target Answers</div>
+                        <div class="survey__answer_area" style="display:block">
+                            <ul class="all_answer_blk" id="interlocked-quotas-selected-answers">
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="audienceQuestion_list_area">
+                    <ul class="seurvey_list_parent_blk">
+                        {{#questions}}
+                        {{> questions-view }}
+                        {{/questions}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

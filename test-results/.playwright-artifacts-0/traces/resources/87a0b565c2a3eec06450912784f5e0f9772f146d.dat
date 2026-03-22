@@ -1,0 +1,202 @@
+<div class="audienceBalance_cost_area">
+    <div class="container">
+        <div class="Common_header_area m-0">
+            <div class="Common_header_wrapper">
+                <a href="#">
+                    <i class="fa-regular fa-rocket-launch"></i>
+                    <translatable>Costs Management</translatable>
+                </a>
+                <span class="nav__line"></span>
+                <span class="survey_tooltip survey_tooltip--x">
+                    <i class="fa-light fa-x"></i>
+                </span>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <div class="audienceBalance_wrapper">
+            <div class="audienceBalance__cost">
+                <div class="audienceBalance_lists">
+                    <div class="audienceBalance_lists_wrapper">
+                        <div class="audienceBalance_lists_header">
+                            <div class="d-flex align-items-center audience_section_title">
+                                <h5 class="mo_slider_sub_title me-2"><translatable>Launch Audiences</translatable></h5>
+                                <span class="nav__line"></span>
+                            </div>
+                            <span class="nav__line"></span>
+                        </div>
+                        <div class="mb-2">
+                            <span class="mo_slider_sub_title_description"><translatable>Select one or multiple audiences to launch.</translatable></span>
+                        </div>
+                        <div class="audienceBalance_lists_content" style="margin-bottom:24px;">
+                            <div class="audienceBalance_single_list">
+                                <div>
+                                    <img src="{{page.base_folder}}/{{page.assets_folder}}/img/flags/{{flag}}.svg" 
+                                        alt="{{flag}}" 
+                                        class="rounded-3" />
+                                    <span>{{name}}</span>
+                                </div>
+
+                                <p class="countMoney">
+                                    <span>{{total_cost}}</span>
+                                    {{currency}}
+                                </p>
+                            </div>
+                        </div>
+                        <div class="audienceBalance_launch_cost">
+                            <h4><translatable>Audience Cost</translatable></h4>
+                            <p class="countMoney audienceBalanceTotal_money">
+                                <span>{{total_cost}}</span>
+                                {{currency}}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="">
+                <div class="audienceBalance__Voucher_blk ms-3">
+                    <h4><translatable>Voucher Code</translatable></h4>
+                    <button class="primary_btn add_code_btn" id="add-voucher">
+                        <translatable>Add Code</translatable>
+                    </button>
+                    <div style="display:none; align-items: center;">
+                        <input 
+                            style="width:100px;"
+                            type="text" 
+                            id="voucher-code"
+                            translatable-attribute="placeholder" 
+                            placeholder="Code"/>
+                        <span id="couponCodeLabel" style="display:none;"></span>    
+                        <div class="col-auto me-5" id="addRemoveBtns">
+                            <span class="survey_tooltip input_ok ms-2" id="applyCouponBtn">
+                                <i class="fa-light fa-check"></i>
+                            </span>
+                            <span class="survey_tooltip input_cancel" id="removeCouponBtn">
+                                <i class="fa-light fa-xmark"></i>
+                            </span>
+                        </div>   
+                        <p>
+                            <span id="discountedAmount">0</span>
+                            {{currency}}
+                        </p> 
+                        <div class="invalid-tooltip">
+                            <translatable>Invalid code!</translatable>
+                        </div>
+                    </div>
+                </div>
+
+                {{#show_vat}}
+                <div class="audienceBalance__Voucher_blk ms-3">
+                    <h4>VAT</h4>
+                    <p>
+                        <span>{{vat}}</span>
+                        {{currency}}
+                    </p>
+                </div>
+                {{/show_vat}}
+
+                <div class="audienceBalance_lists_header">
+                    <div class="d-flex align-items-center audience_section_title mb-0">
+                        <h5 class="mo_slider_sub_title me-2"><translatable>Your Account Balance</translatable></h5>
+                        <span class="nav__line"></span>
+                    </div>
+                    <span class="nav__line"></span>
+                </div>
+                <div class="mb-2">
+                    <span class="mo_slider_sub_title_description"><translatable>your account balance details.</translatable></span>
+                </div>
+                <div class="audienceBalance__Voucher_blk ms-3">
+                    <h4><translatable>Current Account Balance</translatable></h4>
+                    <p> <span id="account-balance">{{account_balance}}</span> {{currency}}</p>
+                </div>
+                <div class="audienceBalance__Voucher_blk ms-3">
+                    <h4><translatable>Used Balance</translatable></h4>
+                    <p> <span id="usedBalance">0</span> {{currency}}</p>
+                </div>
+                <div class="audienceBalance__Voucher_blk ms-3">
+                    <h4><translatable>Remaining amount</translatable></h4>
+                    <p> <span id="remainingAcount">0</span> {{currency}}</p>
+                </div>
+            </div>
+
+            <div class="audienceBalance__total">
+                <div>
+                    <h4><translatable>Total to pay</translatable></h4>
+                    <p class="countMoney audienceBalanceTotal_money">
+                        <span id="final_cost">{{final_cost}}</span>
+                        {{currency}}
+                    </p>
+                </div>
+            </div>
+
+            <div class="audienceBalance__total" id="delivery-date-container" style="display:none">
+                <div>
+                    <h4><translatable>Delivery Date</translatable></h4>
+                    <input type="datetime-local" id="deliverydate-input"/>
+                </div>
+            </div>
+
+            {{^is_feasible}}
+            {{> feasibility-launch-warning}}
+            {{/is_feasible}}
+            {{# is_scheduling_exists}}
+            <div class="mo_alert_wrapper mo_alert_warning">
+                <div class="d-flex align-items-center justify-content-between">
+                    <p>
+                        <span>
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </span>
+                        <span class="mo_alert_text"><translatable>Responses Schedule is enabled for this audience.</translatable></span>
+                    </p>
+                    
+                    <button class="mo_glow_btn mo_glow_secondary_strong triggerAudienceSettingBtn"><translatable>View Response Schedule</translatable></button>
+                </div>
+            </div>
+            {{/ is_scheduling_exists}}
+            {{# has_soft_launch}}
+            <div class="mo_alert_wrapper mo_alert_warning">
+                <div class="d-flex align-items-center justify-content-between">
+                    <p>
+                        <span>
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </span>
+                        <span class="mo_alert_text"><translatable>Soft Launch is enabled for this audience.</translatable></span>
+                    </p>
+                    
+                    <button class="mo_glow_btn mo_glow_secondary_strong triggerAudienceSettingBtn"><translatable>View Soft Launch</translatable></button>
+                </div>
+            </div>
+            {{/ has_soft_launch}}
+            
+            <div class="audienceBalance__payment">
+                {{# show_error_on_loading}}
+                    <div class="mo_alert_wrapper mo_alert_danger">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <p>
+                                <span>
+                                    <i class="fa-solid fa-triangle-exclamation"></i>
+                                </span>
+                                {{# external_error_exists}}
+                                    <span class="mo_alert_text"><translatable>One of the audiences selected for launch do not have a redirect link set up. Please add the link(s) to proceed with project launch.</translatable></span>
+                                {{/ external_error_exists}}
+                                {{# internal_error_exists}}
+                                    <span class="mo_alert_text"><translatable>Your survey has</translatable> {{error_questions_count}} <translatable>questions with errors. Please fix the survey errors to proceed with project launch</translatable></span>
+                                {{/ internal_error_exists}}
+                            </p>
+                            <button class="payment_cancel_btn mo_glow_btn mo_glow_secondary_strong"><translatable>Fix Errors</translatable></button>
+                        </div>
+                    </div>
+                {{/ show_error_on_loading}}
+                {{^ show_error_on_loading}}
+                    <button class="primary_btn btn_default payment_confirm_btn">
+                        <i class="fa-regular fa-rocket-launch"></i> {{#is_payment_required}}<span id="pay-label"><translatable>Pay</translatable> &amp; </span>{{/is_payment_required}}<translatable>Launch</translatable>
+                    </button>
+                    <button class="primary_btn payment_cancel_btn cancel_btn">
+                        <i class="fa-light fa-ban"></i> <translatable>Cancel</translatable>
+                    </button>
+                {{/ show_error_on_loading}}
+            </div>
+        </div>
+    </div>
+</div>

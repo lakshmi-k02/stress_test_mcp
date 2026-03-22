@@ -1,0 +1,38 @@
+<translatable>We currently can deliver</translatable>
+{{#is_feasible}}
+<span class="is_feasible">
+    <i class="fa-light fa-check-circle"></i> <strong>{{feasible_max}}</strong>
+</span>
+{{/is_feasible}}
+{{^is_feasible}}
+<span class="is_not_feasible m-0">
+    <strong>{{feasible_max}}</strong>
+</span>
+{{/is_feasible}}
+<translatable>completes out of</translatable> <strong>{{#is_feasible}}{{quota_completes}}{{/is_feasible}}{{^is_feasible}}{{requested_completes}}{{/is_feasible}}</strong> <translatable>requested.</translatable>
+{{^is_feasible}}
+{{#show_feasible_missing}}
+<div class="mt-2">
+    <span class="is_not_feasible_missing mt-2">
+        <i class="fa-light fa-exclamation-circle"></i> <strong>{{feasible_missing}}</strong>
+    </span>
+    <span><translatable>are missing.</translatable></span>
+</div>
+{{/show_feasible_missing}}
+{{#questions_with_problems}}
+<div class="mt-2">
+    <span class="is_not_feasible_missing mt-2">
+        <i class="fa-light fa-exclamation-circle"></i>
+    </span>
+    <span><translatable>Question(s)</translatable> {{questions_with_problems}} <translatable>have quota feasiblity problems.</translatable></span>
+</div>
+{{/questions_with_problems}}
+{{#nested_quotas_with_problems}}
+<div class="mt-2">
+    <span class="is_not_feasible_missing mt-2">
+        <i class="fa-light fa-exclamation-circle"></i>
+    </span>
+    <span><translatable>Quota(s)</translatable> {{nested_quotas_with_problems}} <translatable>have feasiblity problems.</translatable></span>
+</div>
+{{/nested_quotas_with_problems}}
+{{/is_feasible}}

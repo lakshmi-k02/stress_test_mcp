@@ -1,0 +1,24 @@
+<div class="survey_Dots_event">
+    <span class="survey_tooltip survey_tooltip--Dots tooltip-dropdown-trigger">
+        <i class="fa-light fa-ellipsis-vertical"></i>
+    </span>
+
+    <ul data-tooltip-dropdown style="display: none;" class="audience_menu_items mo_mui_menu">
+        <li role="button" class="open_edit_question_offcanvas edit_question">
+            <a>
+                <span>
+                    <i class="fa-light fa-pen-to-square"></i>
+                </span>
+                <span class="link_text"><translatable>Edit Question</translatable></span>
+            </a>
+        </li>
+        <li role="button" class="view_statistics">
+            <a>
+                <span>
+                    <i class="fa-light fa-diagram-project"></i>
+                </span>
+                <span class="link_text"><translatable>View Statistics</translatable></span>
+            </a>
+        </li>
+    </ul>
+</div>

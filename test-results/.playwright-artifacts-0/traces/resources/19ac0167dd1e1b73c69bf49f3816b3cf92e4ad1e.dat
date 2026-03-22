@@ -1,0 +1,65 @@
+<div class="interlock_item_wrapper" role="button" data-interlock-id="{{id}}" id="interlockWrapper{{id}}">
+    <div class="g-3 d-flex align-items-center justify-content-between">
+        <input type="text" class=" quotaName" value="{{quota_name}}" style="width:55%;" />
+        
+        <input type="text" style="width:75px;" value="{{amount_percent}}" class="quotaPercentage quotaValues" data-field="percentage"/>
+        <span>%</span>
+        <input type="number" min="1" style="width:100px;" value="{{amount_completes}}" class="quotaCompletes quotaValues" data-field="completes"/>
+        <span>#</span>
+         <div class="survey_tooltip_blk" name="quota-menu">
+        {{> menu-interlocked-quotas }}
+        </div>
+    </div>
+    <div class="d-flex {{#is_quota_disabled}} quota-disabled-style {{/is_quota_disabled}} flex-column justify-content-between align-items-left gap-2 mb-2 py-3">
+        <div style="{{#is_quota_disabled}} display:none {{/is_quota_disabled}}" data-quota-id="{{id}}" name="target-enabled-label">Target:</div>
+        <div style="{{^is_quota_disabled}} display:none {{/is_quota_disabled}}" data-quota-id="{{id}}" name="target-disabled-label">Target Disabled:</div>
+        <div class="survey__answer_area d-flex align-items-center">
+            <ul class="all_answer_blk" id="interlocked-quotas-selected-answers">
+                {{# answers}}
+                    {{> interlock-quota-fields-answer-item}}
+                {{/ answers}}
+            </ul>
+            <span class="ms-2">
+                <i class="fa-solid fa-user 
+                {{# is_feasible}}
+                    progress_success 
+                {{/ is_feasible}}
+                {{^ is_feasible}}
+                    fa-user-error 
+                {{/ is_feasible}}
+                feasibleIcon" style="font-size:15px;"></i>
+                <span class="feas_count ms-1" id="feasibleMax{{id}}">
+                    {{# feasible_max}}
+                        {{feasible_max}}
+                    {{/ feasible_max}}
+                    {{^ feasible_max}}
+                        0
+                    {{/ feasible_max}}
+                </span>
+            </span>
+        </div>
+        <div>
+             {{^ answers.length}}
+                <div class="surveyPrompt_list_tips emptyAnswerWrapper">
+                    <p>
+                        <span>Tip:</span> Click on targeting answers from the right side to add them.
+                    </p>
+                </div>
+            {{/ answers.length}}
+            <div class="surveyPrompt_list_tips changeNotSaved" style="display:none;" id="changeNotSavedError{{id}}">
+                <p>
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    Changes not saved...
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="interlock_btn_group">
+        <button class="primary_btn btn_default save_quota_item" data-interlock-id="{{id}}" disabled="true">
+            Save
+        </button>
+        <button class="primary_btn btn_delete delete_quota_item" data-interlock-id="{{id}}">
+            Delete
+        </button>
+    </div>
+</div>

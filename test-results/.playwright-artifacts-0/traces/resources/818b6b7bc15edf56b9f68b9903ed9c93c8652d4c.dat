@@ -1,0 +1,5 @@
+<div class="answer_module_list default_bg_1 mo_bg_1" name="translation-answer-div">
+	<div class="answer_module_input_blk">
+		<input type="text" translatable-attribute="placeholder" placeholder="Answer Text..." name="translated-answer" {{#readonly_answer}}readonly{{/readonly_answer}} value="{{value}}" />
+	</div>
+</div>

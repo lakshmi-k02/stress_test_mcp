@@ -1,0 +1,126 @@
+<div class="audiences_overview_header default_bg_1 align-items-center" id="audienceDetailHeaderWrapper" style="display:none;">
+    <div class="audiences_overview_header_left d-flex align-items-end d-none">
+        <h3 class="topic_title topic_title_audience goTo_hover_event_header mo_text_with_underline mo_ml_12 mo_fs_16" role="button"><translatable>Audience List</translatable></h3>
+    </div>
+    <span class="nav__line mo_bg_transperant"></span>
+
+    {{# show_time_range_select_in_list_view}}
+        <div class="goTo_wrapper col-auto">
+            <button class="tooltip-dropdown-trigger mo_nav_btn_1" type="button">
+                <span id="time-range-select-in-list-view-selected-text"><translatable>Since Project Launch</translatable></span>
+                <i class="fa-light fa-chevron-down"></i>
+            </button>
+
+            <div class="goTo_hover_event" id="time-range-select-in-list-view" data-tooltip-dropdown style="display: none; width:250px; height:auto;"" >
+
+                <ul class="goTo_item audience-list-goto-menu">
+                    <li><a role="button" data-value="6"><translatable>Recent</translatable></a></li>
+                    <li><a role="button" data-value="3"><translatable>Last 6 hours</translatable></a></li>
+                    <li><a role="button" data-value="5"><translatable>Since Last Launch</translatable></a></li>
+                    <li><a role="button" data-value="4"><translatable>Last 50 clicks</translatable></a></li>
+                    <li><a role="button" data-value="2"><translatable>Last 24 hours</translatable></a></li>
+                    <li><a role="button" data-value="1"><translatable>Since Project Launch</translatable></a></li>
+                </ul>
+            </div>
+        </div>
+    {{/ show_time_range_select_in_list_view}}
+
+    <div class="audiences_overview_header_right mo_overview_floating_menu_wrapper" style="z-index: 1; gap: 64px;">
+        {{! <div class="goTo_search" style="padding-bottom: 4px;" id="audience-search-wrapper">
+            <span class="fa fa-search"></span>
+            <input placeholder="Search for..." id="audience-search-main" />
+        </div> }}
+        {{# show_external_survey }}
+        <a href="#" class="audiences_overview_external_btn">
+            <i class="fa-light fa-arrow-up-right-from-square"></i>
+            <translatable>External Survey</translatable>
+        </a>
+        {{/ show_external_survey }}
+
+        <div class="d-flex mo_gap_12">
+            <button class="mo_action_btn mo_action_btn_secondary prev__btn mo_glow_btn mo_glow_cancel" type="button">
+                <i class="fa-light fa-circle-arrow-left"></i>
+            </button>
+
+            <div class="goTo_wrapper col-auto d-flex align-items-center" id="audienceSelectGoTo">
+                <button class="tooltip-dropdown-trigger mo_action_btn mo_action_btn_secondary mo_glow_btn mo_glow_cancel" type="button">
+                    <i class="fa-solid fa-people-group"></i>
+                    <translatable>Select Audience</translatable>
+                    <i class="fa-light fa-chevron-down"></i>
+                </button>
+
+                <div class="goTo_hover_event position-absolute" id="audienceSelectGoToMenu" data-tooltip-dropdown style="display: none; top: 38px;">
+                    <div class="goTo_search" style="padding-bottom: 8px;">
+                        <span class="fa fa-search"></span>
+                        <input translatable-attribute="placeholder" placeholder="Search for audience…" id="audience-search" />
+                    </div>
+
+                    <ul class="goTo_item audience-list-goto-menu" id="audienceListGoToMenu">
+                        <li class="goTo_hover_event_header" style="border-top:none;">
+                            <a role="button" style="height:60px; font-size: 14px;">
+                                {{# title }}
+                                {{ title }}
+                                {{/ title }}
+                                {{^ title }}
+                                <translatable>Audience List</translatable>
+                                {{/ title }}
+                            </a>
+                        </li>
+                        {{# menu_links }}
+                        {{> menu-links }}
+                        {{/ menu_links }}
+                    </ul>
+                </div>
+            </div>
+
+             <button class="mo_action_btn mo_action_btn_secondary next__btn mo_glow_btn mo_glow_cancel" type="button">
+                <i class="fa-light fa-circle-arrow-right"></i>
+            </button>
+        </div>
+
+        
+
+        <div class="audience-specific-menu-container" style="display:none;">
+        </div>
+    
+        
+        <div class="goTo_wrapper" id="filterViewWrapper" style="display:none;">
+            <button class="goTo_btn tooltip-dropdown-trigger mo_action_btn mo_action_btn_secondary mo_glow_btn mo_glow_cancel" type="button">
+                <translatable>Filter View</translatable>
+                <i class="fa-light fa-chevron-down"></i>
+            </button>
+            <div class="goTo_hover_event" data-tooltip-dropdown style="display: none;">
+                <ul class="goTo_item h-100">
+                    <li class="goTo_hover_event_header d-flex align-items-center">
+                        <span class="me-2"><translatable>Countries</translatable></span>
+                        <span class="nav__line col-auto d-flex"></span>
+                    </li>
+                    <div class="goTo_search" style="padding-bottom: 8px;">
+                        <span class="fa fa-search"></span>
+                        <input translatable-attribute="placeholder" placeholder="Search for audience…" id="filter-country-search">
+                    </div>
+                    <div id="uniqueCountryList">
+                    </div>
+                    
+                    <li class="goTo_hover_event_header d-flex align-items-center" style="margin-top:16px;">
+                        <span class="me-2 mt-2"><translatable>Status</translatable></span>
+                        <span class="nav__line col-auto d-flex"></span>
+                    </li>
+                    <div id="uniqueStatusList">
+                    </div>
+                </ul>
+            </div>
+        </div>
+
+        {{# show_add_new_audience_button }}
+        <button class="primary_btn offcanvas_open col-auto add-new-audience-btn mo_action_btn mo_action_btn_secondary mo_glow_btn mo_glow_cancel" type="button" data-url="{{page.base_folder}}/templates/tpls/project-audience-create.mustache">
+            <i class="fa-light fa-circle-plus"></i>
+            <translatable>Add New Audience</translatable>
+        </button>
+        {{/ show_add_new_audience_button }}
+        
+        {{! <span class="survey_tooltip survey_tooltip--plus" id="audienceDetailExpander" style="display:none;">
+            <i class="fa-solid fa-square-minus"></i>
+        </span> }}
+    </div>
+</div>

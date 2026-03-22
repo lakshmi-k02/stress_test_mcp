@@ -1,0 +1,3 @@
+<div class="createProject_modal w-100">
+    {{> create-project }}
+</div>

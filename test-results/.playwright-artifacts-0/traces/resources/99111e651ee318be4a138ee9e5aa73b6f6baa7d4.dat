@@ -1,0 +1,41 @@
+<div class="feas_single_blk">
+    <div class="feas_single_btns_blk">
+        <div>
+            <button>
+                {{badge_title}}
+            </button>
+            {{#audience_id}}
+                <p class="feas_title"><translatable>Requested Completes:</translatable> 
+                    <span class="text_primary_blue">{{requested_completes}}</span> | <translatable>Available Completes:</translatable> 
+                    <span class="text_warning_orange">{{feasible_max}}</span>
+                </p>
+            {{/audience_id}}
+            {{#question_id}}
+                <p class="feas_title">
+                    <span class="text_primary_blue">{{question_key}}</span> <translatable>quotas</translatable> 
+                </p>
+            {{/question_id}}
+            <p class="feas_title">{{title}}</p>
+        </div>
+        <button class="feas_main_btn" audience-id="{{audience_id}}" question-id="{{question_id}}" quota-id="{{quota_id}}">
+            {{button_title}}
+        </button>
+    </div>
+    {{^audience_id}} {{#description}}
+        <div class="answerPopulation_statistic_wrapper mt-3">
+            <div class="answerPopulation_statistic_header">
+                <span class="apsh_1"><p class="mo_question_type_icon_wrapper">{{question_key}}</p></span>
+                <h4 class="apsh_2"><translatable>Requested</translatable></h4>
+                <h4 class="apsh_3"><translatable>Available</translatable></h4>
+            </div>
+            <ul style="height:auto;">
+                {{{description}}}
+            </ul>
+        </div>
+    {{/description}}{{/audience_id}}
+    {{#audience_id}}
+    <div class="feas_single_text">
+        {{{description}}}
+    </div>
+    {{/audience_id}}
+</div>

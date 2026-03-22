@@ -1,0 +1,31 @@
+{{#realTimefeasibilityEnabled}}
+<div class="mo_side_nav_section_wrapper mo_bg_2 mo_box_shadow_border_7 px-0  border-0 slideOpen py-0" style="margin-top:32px;">
+	<div class="d-flex align-items-center justify-content-between mo_px_24 mo_border_bottom" style="height: 58px;">
+		<div class="d-flex align-items-center gap-1">
+			<p class="mo_fs_14"><translatable>Run real time Feasibility</translatable></p>
+		</div>
+		<label class="custom_check_container xl">
+			<input type="checkbox" class="checkBox"
+				id="real-time-feasibility"
+				name="real-time-feasibility"
+				value="1"
+				checked="checked" />
+			<span class="custom_check_checkmark"></span>
+		</label>
+	</div>
+
+	<div class="d-flex align-items-center justify-content-between mo_px_24" id="real-time-feasibility-settings" style="height: 58px;">
+		<div class="d-flex align-items-center gap-1">
+			<p class="mo_fs_14"><translatable>Only users qualified to the current audience</translatable></p>
+		</div>
+		<label class="custom_check_container xl">
+			<input type="checkbox" class="checkBox"
+				id="real-time-feasibility-question" 
+				name="real-time-feasibility-question" 
+				value="1"
+				checked="checked" />
+			<span class="custom_check_checkmark"></span>
+		</label>
+	</div>
+</div>
+{{/realTimefeasibilityEnabled}}

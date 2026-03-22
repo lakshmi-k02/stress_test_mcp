@@ -1,0 +1,115 @@
+<div class="editBillModal__wrapper">
+	<!-- header  -->
+	<div class="paymentModal__header">
+		<h5 class="topic_title"><translatable>Billing Information</translatable></h5>
+		{{!--
+			<span class="survey_tooltip survey_tooltip--x editBillModal_x">
+				<i class="fa-light fa-x"></i>
+			</span>
+		--}}
+	</div>
+
+	<input type="hidden" id="address_id" value="{{id}}" />
+	<!-- not editable as of now-->
+	<input type="hidden" id="firstname" value="{{firstname}}" />
+
+	<!-- not editable as of now-->
+	<input type="hidden" id="lastname" value="{{lastname}}" />
+
+	<!-- not editable as of now-->
+	<input type="hidden" id="identifier" value="{{identifier}}" />
+
+	<!-- not editable as of now-->
+	<input type="hidden" id="email" value="{{email}}" />
+
+	<!-- not editable as of now-->
+	<input type="hidden" id="phone" value="{{phone}}" />
+
+	<!-- not editable as of now-->
+	<input type="hidden" id="tax_ust_id" value="{{tax_ust_id}}" />
+
+	<!-- not editable as of now-->
+	<input type="hidden" id="company" value="{{company}}" />
+
+	<!-- company name  -->
+	<div class="editBillModal_company">
+		<h6 class="modal_base_titie mb_8"><translatable>Company Name</translatable></h6>
+		<p>
+			{{company}}
+		</p>
+		<span class="editBillModal_attention_text"><translatable>Attention! Company name can only be modified from your profile.</translatable></span>
+	</div>
+
+	<!-- input area  -->
+	<div class="editBillModal_input_blk">
+		<div class="editBillModal_input_single">
+			<label for="street_line1" class="modal_base_titie"><translatable>Street Line</translatable> 1</label>
+			<input type="text" id="street_line1" value="{{street_line1}}" placeholder="328 Goldleaf Lane" />
+		</div>
+
+		<div class="editBillModal_input_single">
+			<label for="street_line2" class="modal_base_titie"><translatable>Street Line</translatable> 2</label>
+			<input type="text" id="street_line2" value="{{street_line2}}" placeholder="Please insert.." />
+		</div>
+	</div>
+
+	<div class="editBillModal_input_blk">
+		<div class="editBillModal_input_single">
+			<label for="city" class="modal_base_titie"><translatable>City</translatable></label>
+			<input type="text" id="city" value="{{city}}" placeholder="New Jersey" />
+		</div>
+
+		<div class="editBillModal_input_single">
+			<label for="zip_code" class="modal_base_titie"><translatable>Zip Code</translatable></label>
+			<input type="text" id="zip_code" value="{{zip_code}}" placeholder="07054" />
+		</div>
+	</div>
+
+	<!-- select area  -->
+	<div class="createAudience_select_wrapper_single">
+		<h5 class="modal_base_titie mb_8"><translatable>Country</translatable></h5>
+		<select class="chosen-select select_country" id="select-country-billing-info" data-placeholder="Please select..">
+			<option value=""></option>
+		</select>
+	</div>
+
+	<!--
+	<div class="createAudience_select_wrapper_single">
+		<h5 class="modal_base_titie mb_8">Country</h5>
+		<select class="chosen-select select_country" data-placeholder="Please select.." style="display: none;">
+			<option value="1">Palestine</option>
+			<option value="2">Bangladesh</option>
+			<option value="3">America</option>
+			<option value="4">Spain</option>
+			<option value="5">Arab</option>
+			<option value="6">another..</option>
+		</select>
+		<div class="chosen-container chosen-container-single" title="" style="width: 0px;"><a class="chosen-single">
+				<span>Palestine</span>
+				<div><b></b></div>
+			</a>
+			<div class="chosen-drop">
+				<div class="chosen-search">
+					<input class="chosen-search-input" type="text" autocomplete="off" />
+				</div>
+				<ul class="chosen-results"></ul>
+			</div>
+		</div>
+	</div>
+	-->
+
+	<!-- button area  -->
+	<div class="editBillModal_btns_blk">
+		<button class="primary_btn btn_default set_bill_btn" id="btn-set-billing-address">
+			<translatable>Set Billing Address</translatable>
+		</button>
+		{{!--
+			<button class="primary_btn save_default_btn">
+				Save as Default
+			</button>
+		--}}
+		<button class="primary_btn cancel_editBillModal_btn" id="btn-cancel-edit-billing">
+			<translatable>Cancel</translatable>
+		</button>
+	</div>
+</div>

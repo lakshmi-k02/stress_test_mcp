@@ -1,0 +1,23 @@
+<div class="mo_alert_wrapper {{alert_type}} {{custom_class}}">
+    <div class="d-flex align-items-center justify-content-between">
+        <p>
+            <span>
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </span>
+            <span class="mo_alert_text">{{{message}}}</span>
+        </p>
+        {{#action_text}}
+            <button class="mo_glow_btn mo_glow_secondary_strong" id="{{action_btn_id}}">{{action_text}}</button>
+        {{/action_text}}
+        {{#more_info}}
+            <span class="alertMoreInfoToggleBtn" role="button">
+                <i class="fa-solid fa-caret-down"></i>
+            </span>
+        {{/more_info}}
+    </div>
+    {{#more_info}}
+    <div class="alertMoreInfoWrapper" style="display:none;">
+        {{{more_info}}}
+    </div>
+    {{/more_info}}
+</div>

@@ -1,0 +1,29 @@
+<div class="d-flex align-items-center ms-auto" style="gap:8px">
+    <span>
+        {{perPageText}}:
+    </span>
+    <div class="select_area"  style="width:65px;">
+        <select id="sel-rows-per-page" value="{{rowsPerPage}}" class="mo_bg_1">
+            <option value="5">5</option>
+            <option value="10">10</option>
+            <option value="20">20</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+            <option value="500">500</option>
+            <option value="1000">1000</option>
+        </select>
+        <span>
+            <i class="fa-light fa-chevron-down"></i>
+        </span>
+    </div>
+    <span class="me-3 ms-3">
+        {{pageStartRowNumber}}-{{pageEndRowNumber}} of {{totalNumberOfRows}}
+    </span>
+    <div>
+        <button class="mo_btn_1  {{^hasPrevious}}mo_disabled {{/hasPrevious}}" id="btn-page-bar-first-page" {{^hasPrevious}}disabled {{/hasPrevious}}><i class="fa-solid fa-backward-step"></i></button>
+        <button class="mo_btn_1 {{^hasPrevious}}mo_disabled {{/hasPrevious}}" id="btn-page-bar-prev-page" {{^hasPrevious}} disabled {{/hasPrevious}}><i class="fa-solid fa-angle-left"></i></button>
+        <button class="mo_btn_1 {{^hasNext}}mo_disabled {{/hasNext}}" id="btn-page-bar-next-page" {{^hasNext}}disabled{{/hasNext}}><i class="fa-solid fa-angle-right"></i></button>
+        <button class="mo_btn_1 {{^hasNext}}mo_disabled {{/hasNext}} pe-1" id="btn-page-bar-last-page" {{^hasNext}}disabled{{/hasNext}}><i class="fa-solid fa-forward-step"></i></button>    
+    </div>
+    
+</div>

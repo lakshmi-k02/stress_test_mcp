@@ -1,0 +1,11 @@
+<div class="audiences_survey_single_list audience_main_list audience_header_item mo_border_bottom_0" 
+    style="{{^showInActiveElements}}{{#hidden_as_inactive_audience}}display:none{{/hidden_as_inactive_audience}}{{/showInActiveElements}}" 
+    role="button" data-audience-id="{{id}}"
+    data-is-not-active="{{#hidden_as_inactive_audience}}true{{/hidden_as_inactive_audience}}{{^hidden_as_inactive_audience}}false{{/hidden_as_inactive_audience}}"
+    data-country="{{country_code}}"
+    data-status="{{status}}">
+    {{> audience-survey-header }}
+    <div id="audience-progress-list-area-{{id}}">
+    {{> audience-progress-area }}
+    </div>
+</div>

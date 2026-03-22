@@ -1,0 +1,101 @@
+<div class="audience_setting_status">
+    {{# is_feasibility_run_pending}}
+    <i class="fa-solid fa-triangle-exclamation status_survey_group_exists audience_not_feasible audience_error">
+        <div class="audience_hover_pill_area" style="display: none;">
+            <p class="pill_body_text">
+                <translatable>Changes made to your audience. Time for a fresh feasibility check!</translatable>
+            </p>
+        </div>
+    </i>
+    {{/ is_feasibility_run_pending}}
+    {{^is_project_internal_url_exists}}
+        {{^ is_recontact_with_links_exists}}
+            <i role="button" class="fa-solid fa-triangle-exclamation status_survey_group_exists audience_not_feasible audience_error">
+                <div class="audience_hover_pill_area" style="display: none;">
+                    <p class="pill_body_text">
+                        <translatable>The redirect link to the external survey is missing.</translatable>
+                    </p>
+                </div>
+            </i>
+        {{/ is_recontact_with_links_exists}}
+    {{/is_project_internal_url_exists}} 
+    {{# is_survey_group_exists}}
+    <i class="fa-light fa-users-slash status_survey_group_exists">
+            <div class="audience_hover_pill_area" style="display: none;">
+                <p class="pill_body_text">
+                    <translatable>Eliminations enabled</translatable>
+                </p>
+            </div>
+        </i> {{/ is_survey_group_exists}} {{# is_recontact_exists}}
+    <i class="fa-light fa-user-clock status_recontact_exists">
+            <div class="audience_hover_pill_area" style="display: none;">
+                <p class="pill_body_text">
+                    <translatable>Recontacts enabled</translatable>
+                </p>
+            </div>
+        </i> {{/ is_recontact_exists}} 
+
+        
+    {{# is_scheduled_audience_active}}
+        <i class="fa-light fa-user-clock status_scheduling_exists">
+            <div class="audience_hover_pill_area" style="display: none;">
+                <p class="pill_body_text d-flex flex-column" style="gap:12px;">
+                    {{#scheduled_activation_date}}
+                        <span><translatable>Auto Start Scheduled on </translatable> {{scheduled_activation_date}} </span>
+                    {{/scheduled_activation_date}}
+                    {{#scheduled_stop_date}}
+                        <span><translatable>Auto Stop Scheduled on </translatable> {{scheduled_stop_date}}</span>
+                    {{/scheduled_stop_date}}
+                    
+                </p>
+            </div>
+        </i> 
+    {{/ is_scheduled_audience_active}}
+    {{# has_soft_launch}}
+        <i class="fa-light fa-circle-quarter-stroke status_scheduling_exists">
+            <div class="audience_hover_pill_area" style="display: none;">
+                <p class="pill_body_text">
+                    <translatable>Soft Launch is enabled for</translatable> {{soft_launch_number}} {{soft_launch_type}}
+                </p>
+            </div>
+        </i> 
+    {{/ has_soft_launch}}
+    {{# is_delivery_date_exists}}
+        <i class="fa-light fa-calendar-days status_scheduling_exists">
+            <div class="audience_hover_pill_area" style="display: none;">
+                <p class="pill_body_text">
+                    <translatable>Delivery date enabled</translatable> {{formatted_delivery_date}}
+                </p>
+            </div>
+        </i> 
+    {{/ is_delivery_date_exists}}
+        {{# is_scheduling_exists}}
+    <i class="fa-light fa-calendar-users status_scheduling_exists">
+            <div class="audience_hover_pill_area" style="display: none;">
+                <p class="pill_body_text">
+                    <translatable>Completion Scheduling is enabled for</translatable> {{scheduling_request_completes_count}} <translatable>completes every</translatable> {{scheduling_interval}} {{scheduling_interval_type}}
+                </p>
+            </div>
+        </i> {{/ is_scheduling_exists}}
+    {{^ is_feasibility_run_pending}}
+        {{^ is_feasible }}
+        <i role="button" class="fa-solid fa-person-circle-exclamation status_survey_group_exists audience_not_feasible" id="audience_not_feasible-progress_area" data-audience-id="{{id}}">
+            <div class="audience_hover_pill_area" style="display: none;">
+                <p class="pill_body_text">
+                    {{> feasibility-message }}
+                </p>
+            </div>
+        </i>
+        {{/ is_feasible }} 
+        {{# is_feasible }}
+        <i class="fa-solid fa-person-circle-check status_survey_group_exists audience_is_feasible">
+            <div class="audience_hover_pill_area" style="display: none;">
+                <p class="pill_body_text">
+                    <translatable>Audience feasible!</translatable> <br />
+                    <translatable>Maximum completes available:</translatable> {{feasible_max}}
+                </p>
+            </div>
+        </i>
+        {{/ is_feasible }}
+    {{/ is_feasibility_run_pending}}
+</div>

@@ -1,0 +1,40 @@
+{
+  "credentials": {
+    "email": "prasan.k02@proton.me",
+    "password": "Ctl@1234"
+  },
+  "timing": {
+    "stepAttempts": 3,
+    "humanDelayMs": 450,
+    "humanDelayJitterMs": 200,
+    "settleDelayMs": 1100,
+    "typingDelayMs": 90,
+    "stepLoggingEnabled": true
+  },
+  "editExistingSurveyQuestion": {
+    "enabled": true,
+    "publish": false,
+    "preview": false,
+    "surveyName": "March 22 custom_survey",
+    "scenarioIds": [],
+    "scenarios": [
+      {"id":"open-end","questionText":"Describe your overall experience."},
+      {"id":"open-end","questionText":"Any suggestions for improvement?"},
+      {"id":"open-end","questionText":"What features would you like to see?"},
+      {"id":"open-end","questionText":"What made you choose this product?"},
+      {"id":"open-end","questionText":"What would make you recommend us more?"},
+      {"id":"open-end","questionText":"What frustrated you during usage?"},
+      {"id":"open-end","questionText":"What did you expect but didn’t find?"},
+      {"id":"open-end","questionText":"What is one thing we should fix immediately?"},
+      {"id":"open-end","questionText":"How can we improve support?"},
+      {"id":"open-end","questionText":"What is your favorite feature and why?"},
+      {"id":"open-end","questionText":"What is your least favorite feature and why?"},
+      {"id":"open-end","questionText":"How can we improve usability?"},
+      {"id":"open-end","questionText":"What improvements would increase usage?"},
+      {"id":"open-end","questionText":"What additional services would you like?"},
+      {"id":"open-end","questionText":"What problems did you face during onboarding?"},
+      {"id":"open-end","questionText":"How can we improve performance?"},
+      {"id":"open-end","questionText":"Any additional feedback?"}
+    ]
+  }
+}

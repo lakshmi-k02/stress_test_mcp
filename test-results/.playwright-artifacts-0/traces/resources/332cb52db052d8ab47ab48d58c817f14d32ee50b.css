@@ -1,0 +1,270 @@
+/* *************************** */
+/*component 1 : common header for all html file */
+.main_header_components {
+  padding-top: 40px;
+  padding-bottom: 24px;
+}
+
+/* *************************** */
+/* component 2: search input component  */
+.search_component {
+  position: relative;
+  font-size: 16px;
+  max-width: 100%;
+  flex-grow: 1;
+}
+
+.search_component {
+  display: inline-block;
+}
+
+.search_component input {
+  width: 100%;
+  padding: 9px 36px 9px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+}
+
+.search_component input:focus {
+  border-color: var(--bg-primary-default);
+}
+
+.search_component input::placeholder {
+  color: var(--text-disabled);
+}
+
+.search_component .fa-search {
+  position: absolute;
+  top: 50%;
+  left: auto;
+  right: 10px;
+  transform: translateY(-50%);
+  color: var(--text-placeholder);
+}
+
+/* *************************** */
+/* component 3: pill component  */
+
+.pill_components {
+  border-radius: 1000px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-default);
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  font-size: 12px;
+  font-weight: 400;
+  gap: 4px;
+  width: max-content;
+}
+
+/* *************************** */
+/* component 4: expand collapse button component  */
+
+.expand_collapse_btn_blk {
+  display: flex;
+  align-items: center;
+}
+
+.expand_collapse_btn_blk button {
+  padding: 8px 14px;
+  border-right: 1px solid var(--border-color);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 6px;
+  transition: 0.2s;
+  font-size: 12px;
+  font-weight: 400;
+  flex-shrink: 0;
+}
+
+.expand_collapse_btn_blk button:hover {
+  background: var(--hover-bg-shadow);
+}
+
+.expand_collapse_btn_blk button:last-child {
+  border-right: none;
+}
+
+/* *************************** */
+/* component 5: select unselect button component  */
+
+.select_unselect_btn_blk {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.select_unselect_btn_blk button {
+  padding: 8px 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 6px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  transition: 0.2s;
+  font-size: 12px;
+  font-weight: 400;
+  flex-shrink: 0;
+}
+
+.select_unselect_btn_blk button:hover {
+  background: var(--hover-bg-shadow);
+}
+
+
+/* *************************** */
+/* component 6: custom checkbox component  */
+
+.custom_check_components > input {
+  appearance: none;
+  position: relative;
+  max-width: 16px;
+  width: 100%;
+  padding: 0;
+  height: 16px;
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+}
+
+.custom_check_components > input:checked {
+  border-color: var(--bg-primary-default);
+}
+
+.custom_check_components > input:checked::after {
+  opacity: 1;
+}
+
+.custom_check_components > input::after {
+  content: "";
+  position: absolute;
+  background: url("../img/thumb/check-solid.svg");
+  background-repeat: no-repeat;
+  background-size: 57%;
+  background-position: center center;
+  border-color: var(--bg-primary-default);
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+
+/* *************************** */
+/* component 7: custom footer area component  */
+.custom_footer_area {
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
+
+/* *************************** */
+/* component 8: single_choice_btn  component  */
+
+a.single_choice_btn {
+  font-size: 12px;
+  background: none;
+  margin-left: 4px;
+  border-radius: 6px;
+}
+
+a.single_choice_btn:hover {
+  background: var(--hover-bg-shadow);
+}
+
+
+/* *************************** */
+/* component 9: custom navbar tab  component  */
+
+.custom_nav_wrapper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.custom_nav_wrapper li {
+  display: inline-block;
+}
+
+.custom_nav_wrapper li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 12px;
+  padding-bottom: 5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease-in-out;
+}
+
+.custom_nav_wrapper li a:hover {
+  border-bottom: 3px solid #000;
+  color: #000;
+}
+
+.custom_nav_wrapper li a.active {
+  border-bottom: 3px solid var(--bg-primary-default);
+  color: var(--bg-primary-default);
+}
+
+
+
+/* *************************** */
+/* component 10: chosen select  component  */
+
+
+.chosen_select_wrapper .chosen-container-single .chosen-single {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  padding: 0 0 0 8px;
+  height: 40px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background: var(--bg-default);
+  background-clip: padding-box;
+  box-shadow: none;
+  color: #444;
+  text-decoration: none;
+  white-space: nowrap;
+  line-height: 40px;
+}
+
+.chosen_select_wrapper .chosen-container-single .chosen-single div b {
+  background: url("chosen-sprite.png") no-repeat 0px 10px;
+}
+
+
+/* *************************** */
+/* component 11: large title  */
+.large_title{
+  font-size: 24px;
+  font-weight: bold;
+}
+
+
+
+/* *************************** */
+/* component 12: modified chosen  */
+
+.chosen-container-single .chosen-single {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  padding: 0 0 0 8px;
+  height: 40px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background: var(--bg-default);
+  background-clip: padding-box;
+  box-shadow: none;
+  color: #444;
+  text-decoration: none;
+  white-space: nowrap;
+  line-height: 40px;
+}
+
+.chosen-container-single .chosen-single div b {
+  background: url("chosen-sprite.png") no-repeat 0px 10px;
+}
+
+

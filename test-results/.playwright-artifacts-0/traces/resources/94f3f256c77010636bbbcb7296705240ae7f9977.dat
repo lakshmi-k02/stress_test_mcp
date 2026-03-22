@@ -1,0 +1,12 @@
+<div class="d-{{#hide}}none{{/hide}}{{^hide}}block{{/hide}} justify-content-center align-items-center p-5 w-100 spinner-container"{{#spinner_id}} id="{{spinner_id}}"{{/spinner_id}}>
+    <div class="d-flex justify-content-center align-items-center">
+        <dotlottie-player autoplay loop mode="normal"
+            src="assets-v3/lotties/loading-box.lottie"
+            style="width:300px; height:300px;">
+        </dotlottie-player>
+    </div>
+    <div class="surveyPrompt_loader_content" style="width:100%">
+        <h4 class="loadingMainText">{{loading_text}}</h4>
+        <p class="mo_text_blue">{{loading_sub_text}}</p>
+    </div>
+</div>

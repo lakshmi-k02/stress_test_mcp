@@ -1,0 +1,7 @@
+<div class="comments_list_item">
+    <div class="comment_text">
+        <p>{{{text}}}</p>
+    </div>
+
+    <p class="comments_person"><translatable>Comment added on</translatable> <span>{{date}}</span> <translatable>by</translatable> <span>{{user}} ({{email}})</span></p>
+</div>

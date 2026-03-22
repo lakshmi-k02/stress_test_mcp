@@ -1,0 +1,96 @@
+<li class="mo_survey_overview_answer_wrapper px-3 py-1 d-flex gap-2 answer_single_child" data-question-id="{{question_id}}" data-question-key="{{question_key}}" data-answer-key="{{answer_key}}" data-answer-id="{{id}}">
+    {{#is_new_ui}}
+        <div class="position-relative {{#selected}} mo_answer_blue_bg{{/selected}} {{#is_quota_achieved}} mo_answer_blue_bg {{/is_quota_achieved}}">
+            <span class="optional_answer{{#selected}} active{{/selected}} d-flex align-items-center gap-1" >
+                {{# is_age}}
+                    {{answer_text}}
+                {{/ is_age}}
+                {{^ is_age}}
+                    {{# is_custom }}
+                        {{answer_text}}
+                    {{/ is_custom }}
+                    {{^ is_custom }}
+                        {{#answer_text_en}}
+                            {{answer_text_en}}
+                        {{/answer_text_en}}
+                        {{^answer_text_en}}
+                            {{answer_text_locale}}
+                        {{/answer_text_en}}
+                    {{/ is_custom }}
+                {{/ is_age}}
+                {{#quota_percent}}
+                <span class="bamboo"></span>
+                {{^is_feasible}}
+                    <div class="audience_not_feasible_wrapper position-static d-inline">
+                        <p class="audience_not_feasible_container">
+                            <span class="audience_not_feasible">
+                                <i class="fa-light fa-user-slash fa-user-error" style="font-size:15px;"></i>
+                            </span>
+                        </p>
+                        <div class="audience_hover_pill_area" style="display: none;">
+                            <p class="pill_body_text">
+                                <b>{{feasible_max}}</b> completes available out of <b>{{quota_completes}}</b> requested
+                            </p>
+                        </div>
+                    </div>
+                    <span class="bamboo"></span>
+                {{/is_feasible}}
+                <span class="text-muted">{{quota_percent}}%</span>
+                {{/quota_percent}}
+            </span>
+            <div class="given_answer_progress" style="width:{{#is_quota_achieved}}0{{/is_quota_achieved}} {{^is_quota_achieved}}{{quota_progress_percentage}}{{/is_quota_achieved}}%"></div>
+        </div>
+    {{/is_new_ui}}
+    {{^is_new_ui}}
+        <div class="given_answer checking_answer_audience checking_answer_readonly{{#selected}} active{{/selected}} position-relative {{#is_quota_achieved}} quota_achieved {{/is_quota_achieved}}">
+            {{^hide_checkbox}}
+            <div class="answer_click_blk">
+                <span class="ban_answer"{{#selected}} style="display: none;"{{/selected}}>
+                    <i class="fa-light fa-ban"></i>
+                </span>
+                <span class="check_answer"{{^selected}} style="display: none;"{{/selected}}>
+                    <i class="fa-solid fa-square-check"></i>
+                </span>
+            </div>
+            {{/hide_checkbox}}
+            <span class="optional_answer{{#selected}} active{{/selected}}">
+                {{# is_age}}
+                    {{answer_text}}
+                {{/ is_age}}
+                {{^ is_age}}
+                    {{# is_custom }}
+                        {{answer_text}}
+                    {{/ is_custom }}
+                    {{^ is_custom }}
+                        {{#answer_text_en}}
+                            {{answer_text_en}}
+                        {{/answer_text_en}}
+                        {{^answer_text_en}}
+                            {{answer_text_locale}}
+                        {{/answer_text_en}}
+                    {{/ is_custom }}
+                {{/ is_age}}
+                {{#quota_percent}}
+                <span class="bamboo"></span>
+                {{^is_feasible}}
+                    <div class="audience_not_feasible_wrapper position-absolute d-inline">
+                        <p class="audience_not_feasible_container">
+                            <span class="audience_not_feasible">
+                                <i class="fa-light fa-user-slash fa-user-error" style="font-size:15px;"></i>
+                            </span>
+                        </p>
+                        <div class="audience_hover_pill_area" style="display: none;">
+                            <p class="pill_body_text">
+                                <b>{{feasible_max}}</b> completes available out of <b>{{quota_completes}}</b> requested
+                            </p>
+                        </div>
+                    </div>
+                    <span class="bamboo" style="margin-left:28px"></span>
+                {{/is_feasible}}
+                <span class="text-muted">{{quota_percent}}%</span>
+                {{/quota_percent}}
+            </span>
+            <div class="given_answer_progress" style="width:{{#is_quota_achieved}}0{{/is_quota_achieved}} {{^is_quota_achieved}}{{quota_progress_percentage}}{{/is_quota_achieved}}%"></div>
+        </div>
+    {{/is_new_ui}}
+</li>

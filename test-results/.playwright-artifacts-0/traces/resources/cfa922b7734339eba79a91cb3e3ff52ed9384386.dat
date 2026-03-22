@@ -1,0 +1,46 @@
+
+<div class="progressAudience_recommended_lists" id="audience_recommended_list">
+	<div class="d-flex mt-3">
+		<div class="d-flex" style="gap:32px; margin-left:12px;">
+			<div>
+				<span class="mo_text_sm_muted"><translatable>Feasible</translatable></span>
+				{{#is_feasible}}
+					<p class="mo_text_md mo_text_green"><translatable>Yes</translatable></p>
+				{{/is_feasible}}
+				{{^is_feasible}}
+					<p class="mo_text_md mo_text_red"><translatable>No</translatable></p>
+				{{/is_feasible}}
+				
+			</div>
+			{{^ tracker_feasibility_exists}}
+				<span class="mo_vertical_divider"></span>
+				<div>
+					<span class="mo_text_sm_muted"><translatable>Max completes</translatable></span>
+					<p class="mo_text_md">{{feasible_max}}</p>
+				</div>
+			{{/ tracker_feasibility_exists}}
+			{{# tracker_feasibility_exists}}
+				<span class="mo_vertical_divider"></span>
+				<div>
+					<span class="mo_text_sm_muted"><translatable>Max completes</translatable></span>
+					<p class="mo_text_md">{{feasible_max_with_tracker}}</p>
+				</div>
+				<span class="mo_vertical_divider"></span>
+				<div>
+					<span class="mo_text_sm_muted"><translatable>Max Wave Completes</translatable></span>
+					<p class="mo_text_md">{{feasible_max_per_wave}}</p>
+				</div>
+			{{/ tracker_feasibility_exists}}
+			<span class="mo_vertical_divider"></span>
+			<div>
+				<span class="mo_text_sm_muted">CPI</span>
+				<p class="mo_text_md">{{{currency_symbol}}}{{cpi}}</p>
+			</div>
+			<span class="mo_vertical_divider"></span>
+			<div>
+				<span class="mo_text_sm_muted"><translatable>Audience Cost</translatable></span>
+				<p class="mo_text_md">{{{currency_symbol}}}{{total_cost}}</p>
+			</div>
+		</div>
+	</div>
+</div>

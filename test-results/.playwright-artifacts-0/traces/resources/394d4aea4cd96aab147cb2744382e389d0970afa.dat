@@ -1,0 +1,211 @@
+{{#is_started}}
+<div class="designerOverview_header_progress_wrapper">
+    <div class="designerOverview_header_progress_left">
+        {{# show_in_survey}}
+            <p>
+                <span class="dohp_count">{{in_survey}}</span>
+                <translatable>active in survey</translatable>
+            </p>
+            <span class="bamboo"></span>
+        {{/ show_in_survey}}
+        <p>
+            <span class="dohp_count">{{completes}}</span>
+            <translatable>of</translatable>
+            <span class="dohp_number">{{requested_completes}}</span>
+            <translatable>Completes</translatable>
+        </p>
+
+        <div class="progress_bar">
+            <span class="progress-bar-fill" style="width: {{progress_percent}}%;"></span>
+        </div>
+    </div>
+</div>
+{{/is_started}}
+<div class="audiences_click_events">
+    <div class="audiences_survey_bottom_blk">
+        <div class="audiences_survey_bottom_blk_left_area">
+            {{# show_audience_metrics}}
+            <div class="results-audience-progress-area-container d-flex gap-2">
+                {{> results-audience-progress-area}}
+            </div>
+            {{/ show_audience_metrics}}
+            {{^ show_audience_metrics}} 
+            {{#is_started}}
+            <p>
+                {{# is_started_and_completes_exists}}
+                    <span class="pppp">{{conversion_rate}}%</span> <span>({{conversion_rate_since}}{{conversion_rate_percent}}%)</span> 
+                {{/ is_started_and_completes_exists}}
+                {{^ is_started_and_completes_exists}}
+                    <span class="pppp">-</span>
+                {{/ is_started_and_completes_exists}}
+                <span class="mo_slider_sub_title_description mo-fw-400 my-0"><translatable>Conversion</translatable><span>
+            </p>
+            <span class="bamboo"></span>
+            <p>
+                {{# is_started_and_completes_exists}}
+                    <span class="pppp">{{incidence_precentage_real}}%</span><span> ({{incidence_precentage_diff_sign}}{{incidence_precentage_diff}}%)</span> 
+                {{/ is_started_and_completes_exists}}
+                {{^ is_started_and_completes_exists}}
+                    <span class="pppp">-</span>
+                {{/ is_started_and_completes_exists}}
+                <span class="mo_slider_sub_title_description mo-fw-400 my-0">IR<span>
+            </p>
+            <span class="bamboo"></span>
+                <p>
+                    {{# is_started_and_completes_exists}}
+                        <span class="pppp">{{loi_real}} <translatable>min</translatable></span><span> ({{loi_sign}}{{loi_diff}} min)</span>
+                    {{/ is_started_and_completes_exists}}
+                    {{^ is_started_and_completes_exists}}
+                        <span class="pppp">-</span>
+                    {{/ is_started_and_completes_exists}}
+                    LOI
+                </p>
+            {{/is_started}}
+            {{^is_started}}
+                <p><span>{{requested_completes}}</span> <span class="mo_slider_sub_title_description mo-fw-400 my-0"><translatable>Requested Completes</translatable></p></span>
+                <span class="bamboo"></span>
+                <p><span>{{incidence}}%</span> <span class="mo_slider_sub_title_description mo-fw-400 my-0"><translatable>Estimated Incidence</translatable><span></p>
+                <span class="bamboo"></span>
+                <p><span>{{loi}} <translatable>min</translatable></span> <span class="mo_slider_sub_title_description mo-fw-400 my-0">LOI<span></p>
+            {{/is_started}}
+            {{^ is_audience_completed}}
+                <span class="bamboo"></span>
+                <p><span>{{field_duration}} <translatable>{{field_duration_type}}(s)</translatable></span> <span class="mo_slider_sub_title_description mo-fw-400 my-0"><translatable>Field Duration</translatable></span></p>
+            {{/ is_audience_completed}}
+            {{/ show_audience_metrics}}
+        </div>
+        <div class="audiences_survey_bottom_blk_right_area">
+            <p class="advance_result_right_wrapper d-flex progress_cpi_wrapper align-items-center" style="{{#is_started}}flex-direction: column{{/is_started}}">
+                <span class="text-uppercase">{{^ is_feasibility_run_pending}}{{{currency_symbol}}}{{cpi}}{{/ is_feasibility_run_pending}}{{# is_feasibility_run_pending}}-{{/ is_feasibility_run_pending}}</span> <span class="mo_slider_sub_title_description mo-fw-400 my-0">CPI<span></p>
+            {{^ is_audience_completed_or_finished}}
+            <span class="bamboo"></span>
+            <p class="advance_result_right_wrapper d-flex " style="{{#is_started}}flex-direction: column{{/is_started}}">
+                <span class="text-uppercase {{^ is_audience_completed_or_finished}}me-0{{/ is_audience_completed_or_finished}}">
+                    {{^ is_feasibility_run_pending}}
+                        {{{currency_symbol}}}{{total_cost}}
+                    {{/ is_feasibility_run_pending}}
+                    {{# is_feasibility_run_pending}}-{{/ is_feasibility_run_pending}}
+                <span class="mo_slider_sub_title_description mo-fw-400 my-0 mx-0"><translatable>Remaining Cost</translatable></span>
+            {{! <span class="survey_tooltip survey_tooltip--plus audience_open_tab audience_more_detail_toggle">
+                <i class="fa-solid fa-square-plus"></i>
+            </span> }}
+            {{/ is_audience_completed_or_finished}}
+            {{# is_audience_completed_or_finished}}
+                <span class="bamboo"></span>
+                <p class="d-flex"><span class="text-uppercase">{{{currency_symbol}}}{{total_spent}}</span><translatable>Total Spent</translatable></p>
+            {{/ is_audience_completed_or_finished}}
+        </div>
+    </div>
+
+    <div class="hide_bottom_audience_part" style="display: none;">
+        <div class="audienceQuestion_header">
+            <div class="audienceQuestion_header_left_wrapper">
+                <div class="aqh_single_item aqh_single_item_1">
+                    <span class="aqh_count">
+                        {{targeting_variables}}
+                    </span>
+                    <p class="aqh_text aqh_text_1">
+                        Targeting <br> Variables
+                    </p>
+                </div>
+                <div class="aqh_single_item">
+                    <span class="aqh_label">
+                        {{requested_completes}}
+                    </span>
+                    <span class="aqh_text">
+                        <translatable>Requested Completes</translatable>
+                    </span>
+                </div>
+                <div class="aqh_single_item">
+                    <span class="aqh_label">
+                        {{conversion_rate}} <span class="aqh_small_text">%</span>
+                        {{# is_started }}
+                        <span style="display:flex;align-items:center;color:{{conversion_rate_color}};">
+                            ({{conversion_rate_since}}{{conversion_rate_percent}}
+                            <span class="aqh_small_text" style="padding-left:4px">%</span>
+                            )
+                        </span>
+                        {{/ is_started }}
+                    </span>
+                    <span class="aqh_text">
+                        <translatable>Conversion</translatable>
+                    </span>
+                </div>
+
+                <div class="aqh_single_item">
+                    <span class="aqh_label">
+                        {{incidence_precentage_real}} <span class="aqh_small_text">%</span>
+                        {{# is_started }}
+                        <span style="display:flex;align-items:center;color:{{incidence_precentage_diff_color}};">
+                            ({{incidence_precentage_diff_sign}}{{incidence_precentage_diff}}
+                            <span class="aqh_small_text" style="padding-left:4px">%</span>
+                            )
+                        </span>
+                        {{/ is_started }}
+                    </span>
+                    <span class="aqh_text">
+                        <translatable>Estimated Incidence</translatable>
+                    </span>
+                </div>
+
+                <div class="aqh_single_item">
+                    <p class="aqh_label">
+                        <i class="fa-light fa-clock"></i>
+                        {{loi_real}} <span class="aqh_small_text">min(s)</span>
+                        {{# is_started }}
+                        <span style="display:flex;align-items:center;color:{{loi_percent_color}}">
+                            ({{loi_percent_since}}{{loi_percent}}
+                            <span class="aqh_small_text" style="padding-left:4px">%</span>
+                            )
+                        </span>
+                        {{/ is_started }}                        
+                    </p>
+                    <span class="aqh_text">
+                        LOI
+                    </span>
+                </div>
+                
+                <div class="aqh_single_item">
+                    <p class="aqh_label">
+                        <i class="fa-light fa-calendar-check"></i>
+                        {{field_duration}}
+                        <span class="aqh_small_text">{{field_duration_type}}(s)</span>
+                    </p>
+                    <span class="aqh_text">
+                        <translatable>Field Duration</translatable>
+                    </span>
+                </div>
+            </div>
+
+            <div class="audienceQuestion_header_right_wrapper">
+                <div class="aqh_single_item">
+                    <p class="aqh_label">
+                        {{! <i class="fa-light fa-dollar-sign"></i> }}
+                        {{cpi}}
+                        <span class="aqh_small_text">{{currency}}</span>
+                    </p>
+                    <span class="aqh_text">
+                        <translatable>Cost per Interview</translatable>
+                    </span>
+                </div>
+                
+                <div class="aqh_single_item">
+                    <p class="aqh_label">
+                        {{! <i class="fa-light fa-dollar-sign"></i> }}
+                        {{total_cost}}
+                        <span class="aqh_small_text">{{currency}}</span>
+                    </p>
+                    <span class="aqh_text">
+                        <translatable>Audience Cost</translatable>
+                    </span>
+                </div>
+
+                <div class="aqh_tab audience_close_tab audience_more_detail_toggle">
+                    <span class="survey_tooltip survey_tooltip--minus">
+                        <i class="fa-solid fa-square-minus"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

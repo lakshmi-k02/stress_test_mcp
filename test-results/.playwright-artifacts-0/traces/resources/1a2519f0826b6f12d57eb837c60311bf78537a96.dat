@@ -1,0 +1,24 @@
+<div class="dashboard_single_item_content" 
+    data-project-managers="{{project_managers}}"
+    data-is-archived="{{is_project_archived}}"
+    onclick="window.location.href='{{page.base_folder}}/?page=project-new&step=setup&project_id={{id}}';"
+    id="singleItem{{id}}" data-project-id="{{id}}" 
+    data-countries="{{countries}}" data-visible="true" role="button"
+    >
+    <div class="dashboard_click_audience">
+        <button class="open_dashboard_btn col-auto" data-project-id="{{id}}">
+            <i class="fa fa-square-plus"></i>
+            <i class="fa fa-square-minus" style="display:none"></i>
+            <span>{{count_audiences}} <translatable>Audience(s)</translatable></span>
+        </button>
+        <span class="bamboo"></span>
+        <h2 class="open_dashboard_header audience_name_label project_title_label mo-fw-400">
+            <a href="{{page.base_folder}}/?page=project-new&step=setup&project_id={{id}}" data-project-id="{{id}}" target="_self">{{name}}</a>
+        </h2>
+    </div>
+        {{> header-progress-area}}
+    <div class="dashboard_open_hide_blk">
+        <div class="audiences_survey_list_wrapper">
+        </div>
+    </div>
+</div>

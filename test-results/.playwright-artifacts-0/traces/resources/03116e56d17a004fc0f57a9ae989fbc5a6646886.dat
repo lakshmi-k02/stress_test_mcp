@@ -1,0 +1,163 @@
+<div class="container" id="survey-test-and-launch" style="display:none">
+    <div class="external_survey_footer_wrapper external_survey_test_and_launch_wrapper">
+        <div>
+            <p>
+                <translatable>Is your setup completed and ready to continue?</translatable>
+            </p>
+        </div>
+        <div
+            id="test-links-wrapper"
+            class="external_survey_wrapper external_survey_test_link p-2"
+            {{^project.survey_id}}data-tooltip-dropdown{{/project.survey_id}}
+            style="display:none">
+            {{# audiences_redirect_links }}
+            <div class="external_check_area w-100 d-flex gap-3 align-items-center flex-row mb-2" 
+                data-test-link-audience-id="{{id}}"
+                style="display:none">
+                <input 
+                    type="text"
+                    class="flex-fill"
+                    name="txt-test-link"
+                    id="test-link-{{id}}"
+                    data-audience-id="{{id}}"
+                    value="{{test}}"
+                    placeholder="{{test}}" />
+                <span role="button" data-copy-to-clipboard-from="test-link-{{id}}" 
+                    id="copy-test-link-{{id}}"
+                    to-copy="{{test}}"
+                    class="survey_tooltip copyToClipBoard" style="padding:15px">
+                    <i class="fa-light fa-copy"></i>
+                </span>
+                <a class="btn btn-dark btn_default" 
+                    id="open-test-link-{{id}}"
+                    onclick="window.open('{{test}}', '_blank');">
+                    <i class="fa-light fa-arrow-up-right-from-square"></i>
+                    <span><translatable>Open</translatable></span>
+                </a>
+                <span role="button" class="tooltip-dropdown-close">
+                    <i class="fa-light fa-x"></i>
+                </span>
+            </div>
+            {{/ audiences_redirect_links }}
+        </div>
+    {{#project.survey_id}}
+    <button 
+        class="primary_btn launch_btn offcanvas_open mo_glow_btn mo_glow_primary"
+        type="button"
+        id="publish-internal-survey">
+        <i class="fa-solid fa-upload"></i>
+        <span><translatable>Publish Survey</translatable></span>
+        {{# project.has_live_audience_in_project}}
+        <div class="audience_hover_pill_area" style="display: none;">
+            <p class="pill_body_text">
+                <translatable>You must pause the active audience before the survey can be published.</translatable>
+            </p>
+        </div>
+        {{/ project.has_live_audience_in_project}}
+        {{^ project.has_live_audience_in_project}}
+            {{# project.internal_error_exists}}
+                <div class="audience_hover_pill_area" style="display: none;">
+                    <p class="pill_body_text">
+                        <translatable>Draft Version has errors, please fix them before publishing.</translatable>
+                    </p>
+                </div>
+            {{/ project.internal_error_exists}}
+            {{^ project.internal_error_exists}}
+                {{^ project.has_unpublished_survey_changes}}
+                    <div class="audience_hover_pill_area" style="display: none;">
+                        <p class="pill_body_text">
+                            <translatable>The current survey version is already published.</translatable>
+                        </p>
+                    </div>
+                {{/ project.has_unpublished_survey_changes}}
+            {{/ project.internal_error_exists}}
+        {{/ project.has_live_audience_in_project}}
+    </button>
+        <div class="survey_Dots_event project_menu">
+            <button class="primary_btn mo_glow_btn mo_glow_primary internalSurveyTestBtn"
+                survey-id="{{project.survey_id}}"  type="button" id="test-survey-menu-trigger">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <span><translatable>Test Survey</translatable></span>
+            </button>
+            <ul data-tooltip-dropdown id="test-survey-menu" style="display:none" class="audience_menu_items mo_mui_menu d-none">
+                <li onclick="event.stopPropagation(); myFunction();" id="testAudienceListSelect">
+                    <div class="select_area select_area_1 aud_select_survey">
+                        <select id="select-audience-for-test">
+                        {{# audiences_redirect_links }}
+                            <option value="{{test}}" audience-id="{{id}}" {{#isSelected}}selected{{/isSelected}}>{{name}}</option>
+                        {{/ audiences_redirect_links }}
+                        </select>
+                        <span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </span>
+                    </div>
+                </li>
+                <li
+                    class="tooltip-dropdown-trigger" role="button" id="test-survey-internal-test-link" survey-id="{{project.survey_id}}" test-type="internal">
+                    <a>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        <span><translatable>Test Mode</translatable></span>
+                    </a>
+                </li>
+                <li class="tooltip-dropdown-trigger" role="button" id="test-survey-internal-live-link" survey-id="{{project.survey_id}}" test-type="live">
+                <a>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span><translatable>Live Mode</translatable></span>
+                </a>
+                </li>
+            </ul>
+       </div>
+    {{/project.survey_id}}
+    {{^ project.survey_id}}
+        <div class="survey_Dots_event project_menu">
+            <button class="primary_btn btn_default mo_glow_btn mo_glow_primary externalSurveyTestBtn" type="button" id="test-survey-menu-trigger"
+            data-audience-id="{{id}}"
+            data-test-link="{{test}}"
+            >
+                <i class="fa-light fa-arrow-up-right-from-square"></i>
+                <span><translatable>Test Survey</translatable></span>
+            </button>
+            <ul data-tooltip-dropdown id="test-survey-menu" style="display:none" class="audience_menu_items mo_mui_menu">
+                <li
+                class="tooltip-dropdown-trigger"
+                data-target-open-id="test-links-wrapper"
+                data-target-close-id="test-survey-menu"
+                data-link-type="live-link"
+                role="button"
+                name="test-survey-external"
+                >
+                    <a href="#">
+                        <span>
+                            <i class="fa-light fa-arrow-up-right-from-square"></i>
+                        </span>
+                        <span class="link_text"><translatable>Live Mode</translatable></span>
+                    </a>
+                </li>
+                <li
+                    role="button"
+                    name="test-survey-external"
+                    class="tooltip-dropdown-trigger"
+                    data-target-open-id="test-links-wrapper"
+                    data-target-close-id="test-survey-menu"
+                    data-link-type="test-link">
+                    <a href="#">
+                        <span>
+                            <i class="fa-light fa-arrow-up-right-from-square"></i>
+                        </span>
+                        <span class="link_text"><translatable>Test Mode</translatable></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    {{/ project.survey_id}}
+        <div id="launch-or"><p><translatable>or</translatable></p></div>
+        <button 
+            class="primary_btn launch_btn offcanvas_open mo_glow_btn mo_glow_primary"
+            type="button"
+            id="launch-audience"
+            data-url="{{page.base_folder}}/templates/tpls/project-audiences-costs.mustache">
+            <i class="fa-solid fa-rocket-launch"></i>
+            <span><translatable>Launch this Audience</translatable></span>
+        </button>
+    </div>
+</div>

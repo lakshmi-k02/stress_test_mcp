@@ -1,0 +1,39 @@
+
+<!--
+<div class="d-flex align-items-center">
+	<h5 class="mo_slider_sub_title me-2">Tracker Specifications</h5>
+	<span class="nav__line"></span>
+</div>
+<div class="mb-2">
+	<span class="mo_slider_sub_title_description">Tracker Specifications with the fields from project level feasibility.</span>
+</div>	
+-->
+<div class="progressAudience_recommended_lists">
+	<div class="d-flex mt-3">
+		<div class="d-flex" style="gap:32px;">
+			<div>
+				<span class="mo_text_sm_muted">Number of Waves</span>
+				<p class="mo_text_md">
+					{{number_of_waves}}
+				</p>
+			</div>
+			<span class="mo_vertical_divider"></span>
+			<div>
+				<span class="mo_text_sm_muted">Wave Duration</span>
+				<p class="mo_text_md">{{wave_duration}}</p>
+			</div>
+			<span class="mo_vertical_divider"></span>
+			<div>
+				<span class="mo_text_sm_muted">Elimination Period</span>
+				<p class="mo_text_md">{{elimination_period}}</p>
+			</div>
+			<!--
+			<span class="mo_vertical_divider"></span>
+			<div>
+				<span class="mo_text_sm_muted">Tracker Elimination Factor</span>
+				<p class="mo_text_md">{{tracker_elimination_factor}}</p>
+			</div>
+			-->
+		</div>
+	</div>
+</div>

@@ -1,0 +1,37 @@
+<div class="updateTable_wrapper">
+    <div class="table-responsive">
+        <table class="table tab" id="import-release-notes-csv-table">
+            <thead>
+                <tr>
+                    <th class="medium_th"><translatable>Category</translatable></th>
+                    <th class="medium_th"><translatable>Release Date</translatable></th>
+                    <th class="medium_th"><translatable>Title</translatable></th>
+                    <th class="medium_th"><translatable>Description</translatable></th>
+                </tr>
+            </thead>
+            <tbody>
+                {{#release_notes}}
+                    <tr>
+                        <td class="medium_th">
+                            <p>{{category}}</p>
+                        </td>
+                        <td class="medium_th">
+                            <p>{{release_date}}</p>
+                        </td>
+                        <td class="medium_th">
+                            <p>{{title}}</p>
+                        </td>
+                        <td class="medium_th">
+                            <p>{{description}}</p>
+                        </td>
+                    </tr>
+                {{/release_notes}}
+                {{^release_notes}}
+                    <tr>
+                        <td colspan="4" class="medium_th"><translatable>No release notes selected</translatable></td>
+                    </tr>
+                {{/release_notes}}
+            </tbody>
+        </table>
+    </div>
+</div>

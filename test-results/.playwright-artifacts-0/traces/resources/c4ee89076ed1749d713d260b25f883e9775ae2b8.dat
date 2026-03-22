@@ -1,0 +1,35 @@
+<span>
+	<h6 class="mo_fs_12 mo_text_2 mo-fw-400 mb-1">
+		CPI
+		{{#is_cpi_lower}}
+			<span class="audience_not_feasible pl-16">
+				<i class="fa-light fa-coins"></i>
+			</span>
+		{{/is_cpi_lower}}
+		{{^is_cpi_lower}}
+			<span class="audience_is_feasible pl-16" style="{{^admin_session}} display:none; {{/admin_session}}">
+				<i class="fa-light fa-coins"></i>
+			</span>
+		{{/is_cpi_lower}}
+	</h6>
+	{{#is_cpi_lower}}
+		<div class="audience_hover_pill_area audience_hover_pill_area_right" style="display: none;">
+			<p class="pill_body_text">
+				<strong>
+					CPI <translatable>is lower than recommended.</translatable>
+					<translatable>Recommended</translatable> CPI: {{cpi_system}}
+				</strong>
+			</p>
+		</div>
+	{{/is_cpi_lower}}
+	{{^is_cpi_lower}}
+		<div class="audience_hover_pill_area audience_hover_pill_area_right" style="display: none;">
+			<p class="pill_body_text">
+				<strong>
+					CPI <translatable>is higher than minimum recommended.</translatable>
+					<translatable>Recommended</translatable> CPI: {{cpi_system}}
+				</strong>
+			</p>
+		</div>
+	{{/is_cpi_lower}}
+</span>

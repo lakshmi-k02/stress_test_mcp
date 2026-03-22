@@ -1,0 +1,93 @@
+<div class="createAudience_html_file editAudience_html_file project_feasibility_wrapper">
+	<div class="">
+		<div class="Common_header_area m-0">
+			<div class="Common_header_wrapper">
+				<a href="#">
+					<i class="fa-light fa-pen-to-square"></i>
+					<translatable>Project Feasibility</translatable>
+				</a>
+				<span class="nav__line"></span>
+				<span class="survey_tooltip survey_tooltip--x">
+					<i class="fa-light fa-x"></i>
+				</span>
+			</div>
+		</div>
+	</div>
+	<div class="scheduling_item_container mt-3">
+        <div>
+            <p class="alert_message" role="alert" id="tracker-feasibility-validation-message" style="display:none"></p>
+        </div>
+		<div class="recontacts_main_header">
+			<p class="topic_title">
+				<span><i class="fa-light fa-circle-quarter-stroke"></i></span>
+				<translatable>Tracker Feasibility</translatable>
+			</p>
+			<div class="recontacts_pill_area" role="button" data-type="softlaunch">
+				<p class="pill_components" id="pill_components_tracker_feasibility" style="{{^trackerFeasibilityExists}}display:none{{/trackerFeasibilityExists}}">
+					<translatable>ENABLED</translatable>
+				</p>
+				<span>
+					<i class="fa-light fa-square" id="tracker-feasibility-un-checked" style="{{#trackerFeasibilityExists}}display:none{{/trackerFeasibilityExists}}"></i>
+					<i class="fa-solid fa-square-check" id="tracker-feasibility-checked" style="{{^trackerFeasibilityExists}}display:none{{/trackerFeasibilityExists}}"></i>
+				</span>
+			</div>
+		</div>
+		<p class="recontacts_header_text pb-2">
+			<translatable>Set limits on how many responses you collect per hour, day, week, or custom period to control the pace of data collection</translatable>
+		</p>
+		<div class="recontacts_tab softlaunch_input_container mt-2 mb-3" id="tracker-feasibility-input-container" style="{{^trackerFeasibilityExists}}display:none{{/trackerFeasibilityExists}}">
+			<div class="d-flex justify-content-between">
+				<div class="col-auto">
+					<h6 class="audience_setting_title"><translatable>Number of Waves</translatable></h6>
+					<div class="audience_input_blk">
+						<input id="txt-number-of-waves" type="number" value="{{number_of_waves}}" min="1" class="ai_2" placeholder="0" />
+					</div>
+				</div>
+				<div class="pate_divider"></div>
+                <div class="col-auto">
+					<h6 class="audience_setting_title"><translatable>Wave Duration</translatable></h6>
+					<div class="audience_input_blk">
+						<input id="txt-wave-duration" type="number" min="1" value="{{wave_duration}}" class="ai_2" placeholder="0" />
+						<h6 class="audience_setting_title"><translatable>Days</translatable></h6>
+					</div>
+				</div>
+                <div class="pate_divider"></div>
+                <div class="col-auto">
+					<h6 class="audience_setting_title"><translatable>Elimination Period</translatable></h6>
+					<div class="audience_input_blk">
+						<input id="txt-elimination-period" type="number" min="1" value="{{elimination_period}}" class="ai_2" placeholder="0" />
+                        <h6 class="audience_setting_title"><translatable>waves</translatable></h6>
+					</div>
+				</div>
+			</div>
+		</div>
+		<button class="mo_action_btn_1 mt-2" id="btn-adjust-feasibilities" style="{{^trackerFeasibilityExists}}display:none{{/trackerFeasibilityExists}}">
+            <i class="fa-light fa-calendar-days"></i><translatable>Update Feasibility</translatable>
+        </button>
+	</div>
+	<div id="project-feasibility-table-container">
+		{{> project-feasibility-table}}
+	</div>
+	<div class="mo_alert_wrapper mo_alert_warning" id="tracker-feasibilty-info-msg" style="{{^trackerFeasibilityExists}}display:none{{/trackerFeasibilityExists}}">
+		<div class="d-flex align-items-center justify-content-between">
+			<p>
+				<span>
+					<i class="fa-solid fa-triangle-exclamation"></i>
+				</span>
+				<span class="mo_alert_text"><translatable>Tracker wave feasibility is enabled and computed as: max completes / wave = max completes / (1 + number of elimination period number of waves)</translatable></span>
+			</p>
+		</div>
+	</div>
+	<div class="">
+		<div class="bottom_part_of_the_body mo_bg_transperant">
+			<div class="bottom_left_part_of_the_body">
+				<button class="primary_btn btn_default mo_action_btn_4" id="btn-project-feasibility-copy-to-clipboard" data-clipboard-target="#project-feasibility-table">
+					<translatable>Copy to clipboard</translatable>
+				</button>
+				<button class="primary_btn cancel_btn mo_action_btn_6" id="project-feasibility-close-button">
+					<translatable>Close</translatable>
+				</button>
+			</div>
+		</div>
+	</div>
+</div>

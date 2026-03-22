@@ -1,0 +1,272 @@
+<div class="audiences_survey_top_blk_right_area audience_status_change_btn">
+    {{> audience-settings-status }}
+    <div class="status-change-menu-wrapper">
+        <div class="survey_Dots_event ms-auto" data-audience-id="{{id}}">
+            {{# show_setup }}
+            <button class="mo_status_btn primary_btn audiences_setUp_btn tooltip-dropdown-trigger {{# hide_popup_menu }} pe-none {{/ hide_popup_menu }}">
+                <i class="fa-solid fa-gear"></i> <translatable>Pending Launch</translatable> {{^ hide_popup_menu }}<i class="fa-solid fa-chevron-down"></i>{{/ hide_popup_menu }}
+            </button>
+            {{/ show_setup }} {{# show_canceled }}
+                <button class="mo_status_btn primary_btn audiences_setUp_btn tooltip-dropdown-trigger {{# hide_popup_menu }} pe-none {{/ hide_popup_menu }}">
+                <i class="fa-solid fa-gear"></i> <translatable>Cancelled</translatable> {{^ hide_popup_menu }}<i class="fa-solid fa-chevron-down"></i>{{/ hide_popup_menu }}
+            </button>{{/ show_canceled }} {{# show_active }}
+            <button class="mo_status_btn primary_btn live_btn tooltip-dropdown-trigger {{# hide_popup_menu }} pe-none {{/ hide_popup_menu }}">
+                <i class="fa-solid fa-circle"></i>
+                <span><translatable>Active</translatable></span> {{^ hide_popup_menu }}<i class="fa-solid fa-chevron-down"></i>{{/ hide_popup_menu }}
+            </button>
+            {{/ show_active }} {{# show_paused }}
+            <button class="mo_status_btn primary_btn paused_btn tooltip-dropdown-trigger {{# hide_popup_menu }} pe-none {{/ hide_popup_menu }}">
+                <i class="fa-solid fa-circle-pause"></i>
+                <span><translatable>Paused</translatable></span> {{^ hide_popup_menu }}<i class="fa-solid fa-chevron-down"></i>{{/ hide_popup_menu }}
+            </button>
+            {{/ show_paused }} {{# show_suspended }}
+            <button class="mo_status_btn primary_btn suspended_btn tooltip-dropdown-trigger {{# hide_popup_menu }} pe-none {{/ hide_popup_menu }}">
+                <i class="fa-solid fa-warning"></i>
+                <span><translatable>Suspended</translatable></span> {{^ hide_popup_menu }}<i class="fa-solid fa-chevron-down"></i>{{/ hide_popup_menu }}
+            </button>
+            {{/ show_suspended }} {{# show_stopped }}
+            <button class="mo_status_btn primary_btn finished_btn tooltip-dropdown-trigger {{# hide_popup_menu }} pe-none {{/ hide_popup_menu }}">
+                <i class="fa-solid fa-square"></i>
+                <span><translatable>Stopped</translatable> {{^ hide_popup_menu }} {{# show_active_btn_on_stopped}} <i class="fa-solid fa-chevron-down"></i> {{/ show_active_btn_on_stopped}} {{/ hide_popup_menu }}</span>
+            </button>
+            {{/ show_stopped }} {{# show_completed }}
+            <button class="mo_status_btn primary_btn finished_btn tooltip-dropdown-trigger {{# hide_popup_menu }} pe-none {{/ hide_popup_menu }}">
+                <i class="fa-solid fa-badge-check"></i>
+                <span><translatable>Completed</translatable></span> {{^ hide_popup_menu }}<i class="fa-solid fa-chevron-down"></i>{{/ hide_popup_menu }}
+            </button>
+            {{/ show_completed }} {{^ hide_popup_menu }} {{^ show_stopped }}
+            <ul data-tooltip-dropdown style="display:none" class="change_status_ul {{#show_suspended}}disable_buttons{{/show_suspended }}" data-audience-id="{{id}}">
+                {{# show_suspended }}
+                    {{^ isLaunchAudienceDisabled}}
+                        <textarea data-audience-id="{{id}}" 
+                            translatable-attribute="placeholder" 
+                            placeholder="Please describe the changes made to the project to address poor performance in order to update the status." class="w-100 stopAppealReason mo_question_title_label"></textarea>
+                    {{/ isLaunchAudienceDisabled}}
+                {{/ show_suspended }}
+                <li class="audiences_id_date_text border-0">
+                    <translatable>Change status to:</translatable>
+                </li>
+                {{# show_canceled}}
+                <li>
+                    <!--{{^ isLaunchAudienceDisabled}}live_btn{{/isLaunchAudienceDisabled}}-->
+                    <div class="primary_btn_small pending_launch_btn w-100 offcanvas_open" data-url="{{page.base_folder}}/templates/tpls/project-audiences-costs.mustache" data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{ id }}', 'isInvokedFromMenu': true}">
+                        <span class="d-flex align-items-center" style="gap:6px;">
+                            <i class="fa-solid fa-gear"></i>
+                            <span><translatable>Pending Launch</translatable></span>
+                        </span>
+                        <div class="mo_slider_sub_title_description p-0 m-0"><translatable>Launch the project to go live, and start to collect responses.</translatable></div>
+                    </div>
+                </li>
+                <li>
+                    <!--{{^ isLaunchAudienceDisabled}}live_btn{{/isLaunchAudienceDisabled}}-->
+                    <div class="primary_btn_small live_btn w-100 offcanvas_open" data-url="{{page.base_folder}}/templates/tpls/project-audiences-costs.mustache" data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{ id }}', 'isInvokedFromMenu': true}">
+                        <span class="d-flex align-items-center" style="gap:6px;">
+                            <i class="fa-solid fa-circle"></i>
+                            <span><translatable>Active</translatable></span>
+                        </span>
+                        <div class="mo_slider_sub_title_description p-0 m-0"><translatable>Launch the project to go live, and start to collect responses.</translatable></div>
+                    </div>
+                </li>
+                {{/ show_canceled }}
+                {{# show_to_active}}
+                {{^ isLaunchAudienceDisabled}}
+                <li>
+                    <!--{{^ isLaunchAudienceDisabled}}live_btn{{/isLaunchAudienceDisabled}}-->
+                    <div class="primary_btn_small live_btn w-100 offcanvas_open" data-url="{{page.base_folder}}/templates/tpls/project-audiences-costs.mustache" data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{ id }}', 'isInvokedFromMenu': true}">
+                        <span class="d-flex align-items-center" style="gap:6px;">
+                            <i class="fa-solid fa-circle"></i>
+                            <span><translatable>Active</translatable></span>
+                        </span>
+                        <div class="mo_slider_sub_title_description p-0 m-0"><translatable>Launch the project to go live, and start to collect responses.</translatable></div>
+                    </div>
+                </li>
+                {{/ isLaunchAudienceDisabled}}
+                {{/ show_to_active}} 
+                {{# show_setup }}
+                <li>
+                    <div class="primary_btn_small cancelled_btn w-100 offcanvas_open" data-url="{{page.base_folder}}/templates/tpls/project-audiences-costs.mustache" data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{ id }}', 'isInvokedFromMenu': true}">
+                        <span class="d-flex align-items-center" style="gap:6px;">
+                            <i class="fa-solid fa-cancel"></i>
+                            <span><translatable>Cancelled</translatable></span>
+                        </span>
+                        <div class="mo_slider_sub_title_description p-0 m-0"><translatable>Audience won't launch or collect data.</translatable></div>
+                    </div>
+                </li>
+                {{/ show_setup }}
+                {{# show_to_paused}}
+                    <li>
+                        <div class="primary_btn_small paused_btn w-100" data-change-status="5">
+                            <span class="d-flex align-items-center" style="gap:6px;">
+                                <i class="fa-solid fa-circle-pause"></i>
+                                <span><translatable>Paused</translatable></span>
+                            </span>
+                            <div class="mo_slider_sub_title_description p-0 m-0"><translatable>Pause the project, suspending all data collection until it is resumed.</translatable></div>
+                        </div>
+                    </li>
+                {{/ show_to_paused}}
+                 {{# show_to_stopped }}
+                <li role="button">
+                    <div class="w-100 stopped_btn">
+                        <span class="d-flex align-items-center" style="gap:6px;">
+                            <i class="fa-solid fa-square"></i>
+                            <span><translatable>Stopped</translatable></span>
+                        </span>
+                        <div class="mo_slider_sub_title_description p-0 m-0"><translatable>Permanently stop the project, so no additional responses are collected.</translatable></div>
+                    </div>
+                </li>
+                {{/ show_to_stopped }}
+            </ul>
+            {{/ show_stopped }} 
+            {{# show_stopped }} 
+            {{# show_active_btn_on_stopped}}
+            <ul data-tooltip-dropdown style="display:none" class="change_status_ul">
+                <li class="audiences_id_date_text border-0">
+                    <translatable>Change status to:</translatable>
+                </li>
+                <li class="py-2">
+                    <div class="live_btn w-100 offcanvas_open change_to_activate_from_stopped" data-url="{{page.base_folder}}/templates/tpls/project-audiences-costs.mustache" data-audience-id="{{id}}" data-project-id="{{projectId}}">
+                        <span class="d-flex align-items-center" style="gap:6px;">
+                            <i class="fa-solid fa-circle"></i>
+                            <span><translatable>Active</translatable></span>
+                        </span>
+                        <div class="mo_slider_sub_title_description p-0 m-0"><translatable>Launch the project to go live, and start to collect responses.</translatable></div>
+                    </div>
+                </li>
+            </ul>
+            {{/ show_active_btn_on_stopped}}{{/ show_stopped }}
+            {{/ hide_popup_menu }}
+        </div>
+        {{^ hide_popup_menu }}
+        <div class="survey_tooltip_blk audience_menu_wrapper">
+            <div class="survey_Dots_event">
+                <span class="survey_tooltip survey_tooltip--Dots tooltip-dropdown-trigger">
+                    <i class="fa-light fa-ellipsis-vertical"></i>
+                </span>
+                <ul data-tooltip-dropdown style="display: none;" class="audience_menu_items mo_mui_menu">
+                    <div class="audiences_id_date_text d-flex justify-content-between align-items-center border-0 p-2 pt-3 mo_fs_14">
+                        <span class="ms-1" role="button" audience-id="{{id}}"> <translatable>Audience ID</translatable> {{id}}</span>
+                        <span role="button" class="audience-id-ref copyAudienceId ms-2" data-audience-id="{{id}}">
+                            <i class="fa-light fa-copy"></i>
+                        </span>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <span class="mo_nav__line"></span>
+                    </div>
+                    <li class="open_edit_audience_offcanvas offcanvas_open" role="button" 
+                            audience-id="{{id}}"
+                            data-url="{{page.base_folder}}/templates/tpls/project-audience-edit.mustache" 
+                            data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{ id }}'}">
+                        <a>
+                            <span>
+                                <i class="fa-light fa-pen-to-square"></i>
+                            </span>
+                            <span class="link_text"><translatable>Edit Audience Settings</translatable></span>
+                        </a>
+                    </li>
+                    <li 
+                        class="open_duplicate_question_offcanvas offcanvas_open" 
+                            role="button" 
+                            data-url="{{page.base_folder}}/templates/tpls/project-audience-duplicate.mustache" 
+                            data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{ id }}', 'isDuplicateAudienceSmart':true }">
+                        <a>
+                            <span>
+                                <i class="fa-light fa-copy"></i>
+                            </span>
+                            <span class="link_text"><translatable>Duplicate Audience</translatable></span>
+                        </a>
+                    </li>
+                    <div class="d-flex align-items-center">
+                        <span class="mo_nav__line"></span>
+                    </div>
+                    <li class="open_interlock_quota_offcanvas_new offcanvas_open" role="button" 
+                        data-url="{{page.base_folder}}/templates/tpls/project-audience-add-interlocked-quotas-enhanced.mustache" 
+                        data-audience-id="{{id}}" data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{ id }}'}">
+                        <a>
+                            <span>
+                                <i class="fa-light fa-shuffle"></i>
+                            </span>
+                            <span class="link_text"><translatable>Interlock / Nest Quotas</translatable></span>
+                        </a>
+                    </li>
+                    <div class="d-flex align-items-center">
+                        <span class="mo_nav__line"></span>
+                    </div>
+                    <li class="audience-feasibility-check" role="button" data-audience-id="{{ id }}">
+                        <a>
+                            <span>
+                                <i class="fa-light fa-user-check"></i>
+                            </span>
+                            <span class="link_text"><translatable>Feasibility Check</translatable></span>
+                        </a>
+                    </li>
+                    <li role="button" class="audience-feasibility-stats d-none" 
+                        data-url="{{page.base_folder}}/templates/tpls/feasibility-check-modal.mustache" 
+                        data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{ id }}'}">
+                        <a>
+                            <span>
+                                    <i class="fa-light fa-list-check"></i>
+                                </span>
+                            <span class="link_text"><translatable>Feasibility Stats</translatable></span>
+                        </a>
+                    </li>
+                    <!-- <li role="button"
+                        data-project-id="{{projectId}}"
+                        class="trackerFeasibilityBtn">
+                        <a>
+                            <span>
+                                    <i class="fa-light fa-list-check"></i>
+                                </span>
+                            <span class="link_text"><translatable>Tracker Feasibility</translatable></span>
+                        </a>
+                    </li> -->
+                    <div class="d-flex align-items-center">
+                        <span class="mo_nav__line"></span>
+                    </div>
+                    <li role="button" onclick="window.open('{{page.base_folder}}?page=project-new&step=results-new&project_id={{projectId}}&project={{ surveyId }}#{{ id }}', '_blank')">
+                        <a>
+                            <span>
+                                    <i class="fa-light fa-list-check"></i>
+                                </span>
+                            <span class="link_text"><translatable>Audience Metrics</translatable></span>
+                        </a>
+                    </li>
+                    {{# show_open_cpx }}
+                    <div class="d-flex align-items-center">
+                        <span class="mo_slider_sub_title_description me-2"><translatable>Admin Settings</translatable></span>
+                        <span class="mo_nav__line"></span>
+                    </div>
+                    <li role="button" onclick='window.open("https://admin-cp.cpx-research.com/index.php?page=survey-list&network=29&id=&status=&country=&extid={{ id }}&project_id=&submitdashboard=", "_blank")'>
+                        <a>
+                            <span>
+                                <i class="fa-light fa-arrow-up-right-from-square"></i>
+                            </span>
+                            <span class="link_text"><translatable>Open in CPX</translatable></span>
+                        </a>
+                    </li>
+                    {{/ show_open_cpx }} {{# show_expert_settings }}
+                    <li role="button" class="open_expert_settings_offcanvas offcanvas_open" data-url="{{page.base_folder}}/templates/tpls/expert-settings.mustache" data-arguments="{'projectId': '{{projectId}}', 'audienceId': '{{ id }}'}">
+                        <a>
+                            <span>
+                                <i class="fa-light fa-list-check"></i>
+                            </span>
+                            <span class="link_text"><translatable>Expert Settings</translatable></span>
+                        </a>
+                    </li>
+                    {{/ show_expert_settings }}
+                    <div class="d-flex align-items-center">
+                        <span class="mo_nav__line"></span>
+                    </div>
+                    <li role="button" class="delete_audience" data-audience-id="{{id}}">
+                        <a>
+                            <span>
+                                <i class="fa-light fa-trash-can" style="color: #d92653;"></i>
+                            </span>
+                            <span class="mo_text_danger"><translatable>Delete Audience</translatable></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        {{/ hide_popup_menu }}
+    </div>
+</div>

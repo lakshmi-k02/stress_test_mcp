@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-03-22T13:55:42.432Z",
+  "runStatus": "failed",
+  "totalDurationMs": 106779.762,
+  "totals": {
+    "tests": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "averages": {
+    "testDurationMs": 90433,
+    "appLatencyMs": 0
+  },
+  "tests": [
+    {
+      "title": "opens an existing survey and appends configured questions",
+      "file": "edit-existing-survey-question.spec.ts",
+      "project": "chromium",
+      "status": "failed",
+      "durationMs": 90433,
+      "appLatencyMs": 0,
+      "businessSteps": [],
+      "slowestStep": "No Step Metrics Captured",
+      "slowestStepMs": 0,
+      "timedOutSteps": 0,
+      "errorMessage": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('a[href*=\"project_id\"]').filter({ hasText: /March 22 custom_survey/i }).first()\nExpected: visible\nReceived: hidden\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('a[href*=\"project_id\"]').filter({ hasText: /March 22 custom_survey/i }).first()\u001b[22m\n\u001b[2m    42 × locator resolved to <a class=\"text-ellipsis\" href=\"?page=project-new&step=setup&project_id=468729\">March 22 custom_survey</a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\u001b[2m    - waiting for\" https://next.makeopinion.com/?page=project-new&step=setup&project_id=468729\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://next.makeopinion.com/?page=project-new&step=setup&project_id=468729\"\u001b[22m\n\u001b[2m    10 × locator resolved to <a class=\"text-ellipsis\" href=\"?page=project-new&step=setup&project_id=468729\">March 22 custom_survey</a>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<div class="progressAudience_tab_elements">
+    <p class="progressAudience_tab_list_title">
+        
+    </p>
+    <div class="pate_time_blk">
+        <div class="pate_single_time_blk d-flex align-items-center">
+            <p> {{count_completes}}</p>
+            <p>Requested Completes</p>
+        </div>
+        <div class="pate_divider"></div>
+        <div class="mo_pacing_status_text_wrapper" style="width:260px;">
+            <p class="mo_pacing_requested">
+                <i class="fa-light fa-check"></i>
+                Added
+            </p>
+        </div>
+    </div>
+</div>
