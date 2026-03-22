@@ -1,0 +1,47 @@
+{
+  "credentials": {
+    "email": "prasan.k02@proton.me",
+    "password": "Ctl@1234"
+  },
+  "projectSetup": [
+    {
+      "country": "United States",
+      "sampleSize": 200
+    },
+    {
+      "country": "India",
+      "sampleSize": 200
+    }
+  ],
+  "surveyLanguage": "English",
+  "timing": {
+    "stepAttempts": 3,
+    "humanDelayMs": 450,
+    "humanDelayJitterMs": 250,
+    "settleDelayMs": 1100,
+    "typingDelayMs": 90,
+    "stepLoggingEnabled": true
+  },
+  "createSurveyQuestion": {
+    "enabled": true,
+    "publish": true,
+    "preview": true,
+    "scenarioIds": [],
+    "scenarios": [
+      {
+        "id": "single-choice",
+        "questionText": "How are you feeling today?",
+        "answers": ["Happy", "Sad"]
+      },
+      {
+        "id": "multi-choice",
+        "questionText": "Which fruits do you like?",
+        "answers": ["Apple", "Banana", "Orange"]
+      },
+      {
+        "id": "open-end",
+        "questionText": "What would make this product more useful for you?"
+      }
+    ]
+  }
+}

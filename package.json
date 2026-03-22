@@ -1,0 +1,22 @@
+{
+  "name": "playwright-survey-stress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scalable Playwright + TypeScript framework for Survey Designer stress testing.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "node scripts/showLatestReport.js html",
+    "test:report:dev": "node scripts/showLatestReport.js html",
+    "test:report:business": "node scripts/showLatestReport.js business",
+    "test:report:paths": "node scripts/printLatestReportPaths.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.8.0",
+    "@playwright/test": "^1.53.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+playwright-report/
+test-results/
+reports/*.json
+reports/business/
+reports/html/
+reports/results/
+dist/
+data/test-data.json
