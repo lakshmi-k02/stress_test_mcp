@@ -1,0 +1,95 @@
+{
+  "config": {
+    "configFile": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/playwright.config.ts",
+    "rootDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 600000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reporters/businessReporter.ts",
+        {
+          "outputFolder": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/business/2026-03-22T03-26-49-267Z"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/html/2026-03-22T03-26-49-267Z",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/results/2026-03-22T03-26-49-267Z.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [],
+  "errors": [
+    {
+      "message": "SyntaxError: Unexpected token '/', \"// {\n//   \"... is not valid JSON",
+      "stack": "SyntaxError: Unexpected token '/', \"// {\n//   \"... is not valid JSON\n    at readTestDataFile (/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/utils/testData.ts:53:15)\n    at getTestCredentials (/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/utils/testData.ts:57:16)\n    at Object.<anonymous> (/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests/create-survey-question.spec.ts:11:39)",
+      "location": {
+        "file": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/utils/testData.ts",
+        "column": 15,
+        "line": 53
+      },
+      "snippet": "\u001b[90m   at \u001b[39m../utils/testData.ts:53\n\n\u001b[0m \u001b[90m 51 |\u001b[39m\n \u001b[90m 52 |\u001b[39m   \u001b[36mconst\u001b[39m raw \u001b[33m=\u001b[39m fs\u001b[33m.\u001b[39mreadFileSync(testDataPath\u001b[33m,\u001b[39m \u001b[32m'utf-8'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 53 |\u001b[39m   \u001b[36mreturn\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mparse(raw) \u001b[36mas\u001b[39m \u001b[33mTestDataFile\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 54 |\u001b[39m }\n \u001b[90m 55 |\u001b[39m\n \u001b[90m 56 |\u001b[39m \u001b[36mexport\u001b[39m \u001b[36mfunction\u001b[39m getTestCredentials()\u001b[33m:\u001b[39m \u001b[33mTestCredentials\u001b[39m {\u001b[0m"
+    },
+    {
+      "message": "Error: No tests found.\nMake sure that arguments are regular expressions matching test files.\nYou may need to escape symbols like \"$\" or \"*\" and quote the arguments.",
+      "stack": "Error: No tests found.\nMake sure that arguments are regular expressions matching test files.\nYou may need to escape symbols like \"$\" or \"*\" and quote the arguments."
+    }
+  ],
+  "stats": {
+    "startTime": "2026-03-22T03:26:49.281Z",
+    "duration": 66.3130000000001,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2026-03-22T03:53:39.262Z",
+  "runStatus": "passed",
+  "totalDurationMs": 1564479.588,
+  "totals": {
+    "tests": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "averages": {
+    "testDurationMs": 1547168,
+    "appLatencyMs": 1529366
+  },
+  "tests": [
+    {
+      "title": "creates survey questions from configured scenarios",
+      "file": "create-survey-question.spec.ts",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 1547168,
+      "appLatencyMs": 1529366,
+      "businessSteps": [
+        {
+          "stepNumber": 1,
+          "label": "Page load: open login page",
+          "durationMs": 3783,
+          "appLatencyMs": 3323,
+          "status": "passed"
+        },
+        {
+          "stepNumber": 2,
+          "label": "Enter email",
+          "durationMs": 3591,
+          "appLatencyMs": 14,
+          "status": "passed"
+        },
+        {
+          "stepNumber": 3,
+          "label": "Enter password",
+          "durationMs": 2285,
+          "appLatencyMs": 10,
+          "status": "passed"
+        },
+        {
+          "stepNumber": 4,
+          "label": "Login click to dashboard ready",
+          "durationMs": 2927,
+          "appLatencyMs": 1502,
+          "status": "passed"
+        },
+        {
+          "stepNumber": 5,
+          "label": "Start project",
+          "durationMs": 5044,
+          "appLatencyMs": 1296,
+          "status": "passed"
+        },
+        {
+          "stepNumber": 6,
+          "label": "Select project type",
+          "durationMs": 2035,
+          "appLatencyMs": 36,
+          "status": "passed"
+        },
+        {
+          "stepNumber": 7,
+          "label": "Create project",
+          "durationMs": 15619,
+          "appLatencyMs": 14944,
+          "status": "passed"
+        },
+        {
+          "stepNumber": 8,
+          "label": "Add audiences and open designer",
+          "durationMs": 1442979,
+          "appLatencyMs": 1442979,
+          "status": "passed"
+        },
+        {
+          "stepNumber": 9,
+          "label": "Designer ready and create questions",
+          "durationMs": 66199,
+          "appLatencyMs": 65262,
+          "status": "failed"
+        }
+      ],
+      "slowestStep": "Add audiences and open designer",
+      "slowestStepMs": 1442979,
+      "timedOutSteps": 1
+    }
+  ]
+}

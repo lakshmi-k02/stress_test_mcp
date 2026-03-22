@@ -1,0 +1,125 @@
+{
+  "credentials": {
+    "email": "prasan.k02@proton.me",
+    "password": "Ctl@1234"
+  },
+  "projectSetup": [
+    {"countryCode": "AF", "country": "Afghanistan", "sampleSize": 200},
+    {"countryCode": "AX", "country": "Aland Islands", "sampleSize": 200},
+    {"countryCode": "AL", "country": "Albania", "sampleSize": 200},
+    {"countryCode": "DZ", "country": "Algeria", "sampleSize": 200},
+    {"countryCode": "AS", "country": "American Samoa", "sampleSize": 200},
+    {"countryCode": "AD", "country": "Andorra", "sampleSize": 200},
+    {"countryCode": "AO", "country": "Angola", "sampleSize": 200},
+    {"countryCode": "AI", "country": "Anguilla", "sampleSize": 200},
+    {"countryCode": "AQ", "country": "Antarctica", "sampleSize": 200},
+    {"countryCode": "AG", "country": "Antigua and Barbuda", "sampleSize": 200},
+    {"countryCode": "AR", "country": "Argentina", "sampleSize": 200},
+    {"countryCode": "AM", "country": "Armenia", "sampleSize": 200},
+    {"countryCode": "AW", "country": "Aruba", "sampleSize": 200},
+    {"countryCode": "AU", "country": "Australia", "sampleSize": 200},
+    {"countryCode": "AT", "country": "Austria", "sampleSize": 200},
+    {"countryCode": "AZ", "country": "Azerbaijan", "sampleSize": 200},
+    {"countryCode": "BS", "country": "Bahamas", "sampleSize": 200},
+    {"countryCode": "BH", "country": "Bahrain", "sampleSize": 200},
+    {"countryCode": "BD", "country": "Bangladesh", "sampleSize": 200},
+    {"countryCode": "BB", "country": "Barbados", "sampleSize": 200}
+  ],
+  "timing": {
+    "stepAttempts": 3,
+    "humanDelayMs": 450,
+    "humanDelayJitterMs": 200,
+    "settleDelayMs": 80,
+    "typingDelayMs": 90,
+    "stepLoggingEnabled": true
+  },
+  "createSurveyQuestion": {
+    "enabled": true,
+    "publish": true,
+    "preview": true,
+    "scenarioIds": [],
+    "scenarios": [
+
+{"id":"single-choice","questionText":"How are you feeling today?","answers":["Happy","Sad","Neutral","Excited","Anxious"]},
+{"id":"single-choice","questionText":"How satisfied are you with product quality?","answers":["Very satisfied","Satisfied","Neutral","Dissatisfied","Very dissatisfied"]},
+{"id":"single-choice","questionText":"How satisfied are you with pricing?","answers":["Very satisfied","Satisfied","Neutral","Dissatisfied","Very dissatisfied"]},
+{"id":"single-choice","questionText":"How satisfied are you with delivery speed?","answers":["Very satisfied","Satisfied","Neutral","Dissatisfied","Very dissatisfied"]},
+{"id":"single-choice","questionText":"How easy is the app to use?","answers":["Very easy","Easy","Neutral","Difficult","Very difficult"]},
+{"id":"single-choice","questionText":"How reliable is the system?","answers":["Very reliable","Reliable","Neutral","Unreliable","Very unreliable"]},
+{"id":"single-choice","questionText":"How fast is the application?","answers":["Very fast","Fast","Average","Slow","Very slow"]},
+{"id":"single-choice","questionText":"How secure do you feel using the platform?","answers":["Very secure","Secure","Neutral","Insecure","Very insecure"]},
+{"id":"single-choice","questionText":"How intuitive is the UI?","answers":["Very intuitive","Intuitive","Neutral","Confusing","Very confusing"]},
+{"id":"single-choice","questionText":"How helpful are the features?","answers":["Very helpful","Helpful","Neutral","Not helpful","Useless"]},
+
+{"id":"single-choice","questionText":"How often do you use the product?","answers":["Daily","Weekly","Monthly","Rarely","Never"]},
+{"id":"single-choice","questionText":"Would you recommend us to others?","answers":["Definitely","Probably","Not sure","Probably not","Never"]},
+{"id":"single-choice","questionText":"How satisfied are you with onboarding?","answers":["Very satisfied","Satisfied","Neutral","Dissatisfied","Very dissatisfied"]},
+{"id":"single-choice","questionText":"How clear is the documentation?","answers":["Very clear","Clear","Neutral","Unclear","Very unclear"]},
+{"id":"single-choice","questionText":"How responsive is customer support?","answers":["Very responsive","Responsive","Neutral","Slow","Very slow"]},
+{"id":"single-choice","questionText":"How accurate are the results?","answers":["Very accurate","Accurate","Neutral","Inaccurate","Very inaccurate"]},
+{"id":"single-choice","questionText":"How customizable is the platform?","answers":["Highly customizable","Customizable","Neutral","Limited","Not customizable"]},
+{"id":"single-choice","questionText":"How visually appealing is the UI?","answers":["Very appealing","Appealing","Neutral","Unappealing","Very poor"]},
+{"id":"single-choice","questionText":"How easy is account setup?","answers":["Very easy","Easy","Neutral","Difficult","Very difficult"]},
+{"id":"single-choice","questionText":"How stable is the platform?","answers":["Very stable","Stable","Neutral","Unstable","Very unstable"]},
+
+{"id":"single-choice","questionText":"How good is mobile experience?","answers":["Excellent","Good","Average","Poor","Very poor"]},
+{"id":"single-choice","questionText":"How good is desktop experience?","answers":["Excellent","Good","Average","Poor","Very poor"]},
+{"id":"single-choice","questionText":"How intuitive is navigation?","answers":["Very intuitive","Intuitive","Neutral","Confusing","Very confusing"]},
+{"id":"single-choice","questionText":"How satisfied are you with updates?","answers":["Very satisfied","Satisfied","Neutral","Dissatisfied","Very dissatisfied"]},
+{"id":"single-choice","questionText":"How useful are notifications?","answers":["Very useful","Useful","Neutral","Not useful","Annoying"]},
+{"id":"single-choice","questionText":"How easy is it to find features?","answers":["Very easy","Easy","Neutral","Difficult","Very difficult"]},
+{"id":"single-choice","questionText":"How well does the app meet expectations?","answers":["Exceeds","Meets","Neutral","Below","Poor"]},
+{"id":"single-choice","questionText":"How consistent is performance?","answers":["Very consistent","Consistent","Neutral","Inconsistent","Very inconsistent"]},
+{"id":"single-choice","questionText":"How satisfied are you overall?","answers":["Very satisfied","Satisfied","Neutral","Dissatisfied","Very dissatisfied"]},
+{"id":"single-choice","questionText":"How likely are you to continue using?","answers":["Very likely","Likely","Neutral","Unlikely","Never"]},
+
+{"id":"multi-choice","questionText":"Which features do you use regularly?","answers":["Search","Notifications","Chat","Payments","Analytics"]},
+{"id":"multi-choice","questionText":"What devices do you use?","answers":["Mobile","Tablet","Laptop","Desktop"]},
+{"id":"multi-choice","questionText":"Which channels do you prefer?","answers":["Email","SMS","Push","Call"]},
+{"id":"multi-choice","questionText":"What issues have you faced?","answers":["Slow loading","Crashes","Login issues","Payment failures"]},
+{"id":"multi-choice","questionText":"What improvements do you want?","answers":["Better UI","More features","Speed","Stability"]},
+
+{"id":"multi-choice","questionText":"What do you like most?","answers":["Design","Performance","Features","Support"]},
+{"id":"multi-choice","questionText":"Which platforms do you use?","answers":["iOS","Android","Web"]},
+{"id":"multi-choice","questionText":"Where did you hear about us?","answers":["Ads","Friends","Social Media","Search"]},
+{"id":"multi-choice","questionText":"Which payment methods do you use?","answers":["Card","UPI","Wallet","Net Banking"]},
+{"id":"multi-choice","questionText":"What challenges do you face?","answers":["Navigation","Speed","Errors","UI issues"]},
+
+{"id":"multi-choice","questionText":"Which languages do you prefer?","answers":["English","Spanish","French","German","Other"]},
+{"id":"multi-choice","questionText":"What motivates you to use the product?","answers":["Convenience","Price","Features","Brand"]},
+{"id":"multi-choice","questionText":"Which notifications do you like?","answers":["Promotions","Updates","Reminders","Alerts"]},
+{"id":"multi-choice","questionText":"Which areas need improvement?","answers":["UI","Performance","Features","Support"]},
+{"id":"multi-choice","questionText":"What content do you engage with?","answers":["Videos","Articles","Images","Live sessions"]},
+
+{"id":"multi-choice","questionText":"What problems are you solving?","answers":["Work","Personal","Learning","Entertainment"]},
+{"id":"multi-choice","questionText":"Which integrations do you use?","answers":["Google","Slack","Teams","API"]},
+{"id":"multi-choice","questionText":"What features are missing?","answers":["Automation","Reports","Customization","Integrations"]},
+{"id":"multi-choice","questionText":"Which competitors do you use?","answers":["Product A","Product B","Product C"]},
+{"id":"multi-choice","questionText":"What frustrates you most?","answers":["Bugs","Slow speed","UI","Lack of features"]},
+
+{"id":"open-end","questionText":"What is the biggest issue you faced?"},
+{"id":"open-end","questionText":"What did you like the most?"},
+{"id":"open-end","questionText":"What can we improve?"},
+{"id":"open-end","questionText":"Describe your overall experience."},
+{"id":"open-end","questionText":"Any suggestions for improvement?"},
+
+{"id":"open-end","questionText":"What features would you like to see?"},
+{"id":"open-end","questionText":"What made you choose this product?"},
+{"id":"open-end","questionText":"What would make you recommend us more?"},
+{"id":"open-end","questionText":"What frustrated you during usage?"},
+{"id":"open-end","questionText":"What did you expect but didn’t find?"},
+
+{"id":"open-end","questionText":"What is one thing we should fix immediately?"},
+{"id":"open-end","questionText":"How can we improve support?"},
+{"id":"open-end","questionText":"What is your favorite feature and why?"},
+{"id":"open-end","questionText":"What is your least favorite feature and why?"},
+{"id":"open-end","questionText":"How can we improve usability?"},
+
+{"id":"open-end","questionText":"What improvements would increase usage?"},
+{"id":"open-end","questionText":"What additional services would you like?"},
+{"id":"open-end","questionText":"What problems did you face during onboarding?"},
+{"id":"open-end","questionText":"How can we improve performance?"},
+{"id":"open-end","questionText":"Any additional feedback?"}
+]
+  }
+}

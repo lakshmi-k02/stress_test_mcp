@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-03-22T03:26:49.349Z",
+  "runStatus": "failed",
+  "totalDurationMs": 66.3130000000001,
+  "totals": {
+    "tests": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "timedOut": 0,
+    "interrupted": 0
+  },
+  "averages": {
+    "testDurationMs": 0,
+    "appLatencyMs": 0
+  },
+  "tests": []
+}

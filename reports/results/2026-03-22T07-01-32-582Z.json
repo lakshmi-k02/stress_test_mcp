@@ -1,0 +1,180 @@
+{
+  "config": {
+    "configFile": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/playwright.config.ts",
+    "rootDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 600000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reporters/businessReporter.ts",
+        {
+          "outputFolder": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/business/2026-03-22T07-01-32-582Z"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/html/2026-03-22T07-01-32-582Z",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/reports/results/2026-03-22T07-01-32-582Z.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "create-survey-question.spec.ts",
+      "file": "create-survey-question.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Create survey question",
+          "file": "create-survey-question.spec.ts",
+          "line": 925,
+          "column": 6,
+          "specs": [
+            {
+              "title": "creates survey questions from configured scenarios",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 600000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[stress-ui] step logging enabled | attempts=3 | humanDelay=450ms | typingDelay=90ms\n"
+                        },
+                        {
+                          "text": "[stress-ui] email input attempt 1/3\n"
+                        },
+                        {
+                          "text": "[stress-ui] type -> email input: \"prasan.k02@proton.me\"\n"
+                        },
+                        {
+                          "text": "[stress-ui] pause 558ms before type into email input\n"
+                        },
+                        {
+                          "text": "[stress-ui] email input failed on attempt 1/3: locator.pressSequentially: Test ended.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: /e-?mail address/i })\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"text\" required=\"\" name=\"login_email\" aria-invalid=\"true\" aria-required=\"true\" data-focus-visible-added=\"\" placeholder=\"E-Mail Address\" class=\"w-100 focus-visible error\"/>\u001b[22m\n\u001b[2m  - elementHandle.type(\"prasan.k02@proton.me\")\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "[stress-ui] email input attempt 2/3\n"
+                        },
+                        {
+                          "text": "[stress-ui] email input failed on attempt 2/3: locator.waitFor: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "[stress-ui] email input attempt 3/3\n"
+                        },
+                        {
+                          "text": "[stress-ui] email input failed on attempt 3/3: locator.waitFor: Target page, context or browser has been closed\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-22T07:01:38.760Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/prasankarakavalasa/Desktop/Dev/makeopinion_stress_test/playwright-survey-stress/test-results/create-survey-question-Cre-15920-s-from-configured-scenarios-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "delay-report",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJzdGVwIjogImxvZ2luIHBhZ2UgcmVhZHkiLAogICAgImR1cmF0aW9uTXMiOiA0OTY0LAogICAgInN0YXR1cyI6ICJyZWFkeSIKICB9LAogIHsKICAgICJzdGVwIjogImVtYWlsIGlucHV0IChhdHRlbXB0IDE6IGxvY2F0b3IucHJlc3NTZXF1ZW50aWFsbHk6IFRlc3QgZW5kZWQuXG5DYWxsIGxvZzpcblx1MDAxYlsybSAgLSB3YWl0aW5nIGZvciBnZXRCeVJvbGUoJ3RleHRib3gnLCB7IG5hbWU6IC9lLT9tYWlsIGFkZHJlc3MvaSB9KVx1MDAxYlsyMm1cblx1MDAxYlsybSAgICAtIGxvY2F0b3IgcmVzb2x2ZWQgdG8gPGlucHV0IHR5cGU9XCJ0ZXh0XCIgcmVxdWlyZWQ9XCJcIiBuYW1lPVwibG9naW5fZW1haWxcIiBhcmlhLWludmFsaWQ9XCJ0cnVlXCIgYXJpYS1yZXF1aXJlZD1cInRydWVcIiBkYXRhLWZvY3VzLXZpc2libGUtYWRkZWQ9XCJcIiBwbGFjZWhvbGRlcj1cIkUtTWFpbCBBZGRyZXNzXCIgY2xhc3M9XCJ3LTEwMCBmb2N1cy12aXNpYmxlIGVycm9yXCIvPlx1MDAxYlsyMm1cblx1MDAxYlsybSAgLSBlbGVtZW50SGFuZGxlLnR5cGUoXCJwcmFzYW4uazAyQHByb3Rvbi5tZVwiKVx1MDAxYlsyMm1cbiB8IGF0dGVtcHQgMjogbG9jYXRvci53YWl0Rm9yOiBUYXJnZXQgcGFnZSwgY29udGV4dCBvciBicm93c2VyIGhhcyBiZWVuIGNsb3NlZCB8IGF0dGVtcHQgMzogbG9jYXRvci53YWl0Rm9yOiBUYXJnZXQgcGFnZSwgY29udGV4dCBvciBicm93c2VyIGhhcyBiZWVuIGNsb3NlZCkiLAogICAgImR1cmF0aW9uTXMiOiAxMjg1LAogICAgInN0YXR1cyI6ICJ0aW1lZF9vdXQiCiAgfQpd"
+                        },
+                        {
+                          "name": "business-step-report",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJzdGVwTnVtYmVyIjogMSwKICAgICJsYWJlbCI6ICJQYWdlIGxvYWQ6IG9wZW4gbG9naW4gcGFnZSIsCiAgICAiZHVyYXRpb25NcyI6IDQ5NzMsCiAgICAiYXBwTGF0ZW5jeU1zIjogNDUxNCwKICAgICJzdGF0dXMiOiAicGFzc2VkIgogIH0sCiAgewogICAgInN0ZXBOdW1iZXIiOiAyLAogICAgImxhYmVsIjogIkVudGVyIGVtYWlsIiwKICAgICJkdXJhdGlvbk1zIjogMTI5MiwKICAgICJhcHBMYXRlbmN5TXMiOiAwLAogICAgInN0YXR1cyI6ICJmYWlsZWQiLAogICAgImRldGFpbCI6ICJleHBlY3QudG9IYXZlVmFsdWU6IFRhcmdldCBwYWdlLCBjb250ZXh0IG9yIGJyb3dzZXIgaGFzIGJlZW4gY2xvc2VkIgogIH0KXQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "0d4f431df4fb969727fe-befc23d30cfd5462f924",
+              "file": "create-survey-question.spec.ts",
+              "line": 933,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-03-22T07:01:32.597Z",
+    "duration": 16770.212,
+    "expected": 0,
+    "skipped": 1,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
